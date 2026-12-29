@@ -97,18 +97,18 @@ flowchart LR
 
 #### 💻 Dev.to Articles
 <!-- DEVTO-POST-LIST:START -->
-- 🔹 **[Google Play Certification Made Easy with Our Compliant SDK](https://dev.to/mabualzait/google-play-certification-made-easy-with-our-compliant-sdk-34hp)** &nbsp;·&nbsp; <sub>`Nov 05, 2026`</sub>
-- 🔹 **[Global Dev Teams Get Boost: Resoltives Expands Engineering Suite](https://dev.to/mabualzait/global-dev-teams-get-boost-resoltives-expands-engineering-suite-3ek3)** &nbsp;·&nbsp; <sub>`Nov 05, 2026`</sub>
-- 🔹 **[Cracking the Code: Unlocking AI's Spark within Your Applications](https://dev.to/mabualzait/cracking-the-code-unlocking-ais-spark-within-your-applications-lbo)** &nbsp;·&nbsp; <sub>`Nov 01, 2026`</sub>
-- 🔹 **[GitHub Takes AI Coding to Next Level with Copilot Revamp](https://dev.to/mabualzait/github-takes-ai-coding-to-next-level-with-copilot-revamp-1n0o)** &nbsp;·&nbsp; <sub>`Nov 01, 2026`</sub>
+- 🔹 **[Code Sparks: Injecting AI into Your Applications](https://dev.to/mabualzait/code-sparks-injecting-ai-into-your-applications-5c2a)** &nbsp;·&nbsp; <sub>`Dec 20, 2026`</sub>
+- 🔹 **[Cracking Google Play: Ensure Compliance for Your Android App](https://dev.to/mabualzait/cracking-google-play-ensure-compliance-for-your-android-app-2pd9)** &nbsp;·&nbsp; <sub>`Dec 17, 2026`</sub>
+- 🔹 **[Injecting AI into Your Code: A Spark of Genius](https://dev.to/mabualzait/injecting-ai-into-your-code-a-spark-of-genius-3n98)** &nbsp;·&nbsp; <sub>`Dec 13, 2026`</sub>
+- 🔹 **[Level Up Your Skills: The Fundamentals Developers Need to Succeed](https://dev.to/mabualzait/level-up-your-skills-the-fundamentals-developers-need-to-succeed-3k7n)** &nbsp;·&nbsp; <sub>`Dec 13, 2026`</sub>
 <!-- DEVTO-POST-LIST:END -->
 
 #### 🚀 Future Forem Articles
 <!-- FUTURE-POST-LIST:START -->
-- 🚀 **[Google Play Certification Made Easy with Our Compliant SDK](https://dev.to/mabualzait/google-play-certification-made-easy-with-our-compliant-sdk-34hp)** &nbsp;·&nbsp; <sub>`Nov 05, 2026`</sub>
-- 🚀 **[Global Dev Teams Get Boost: Resoltives Expands Engineering Suite](https://dev.to/mabualzait/global-dev-teams-get-boost-resoltives-expands-engineering-suite-3ek3)** &nbsp;·&nbsp; <sub>`Nov 05, 2026`</sub>
-- 🚀 **[Cracking the Code: Unlocking AI's Spark within Your Applications](https://dev.to/mabualzait/cracking-the-code-unlocking-ais-spark-within-your-applications-lbo)** &nbsp;·&nbsp; <sub>`Nov 01, 2026`</sub>
-- 🚀 **[GitHub Takes AI Coding to Next Level with Copilot Revamp](https://dev.to/mabualzait/github-takes-ai-coding-to-next-level-with-copilot-revamp-1n0o)** &nbsp;·&nbsp; <sub>`Nov 01, 2026`</sub>
+- 🚀 **[Code Sparks: Injecting AI into Your Applications](https://dev.to/mabualzait/code-sparks-injecting-ai-into-your-applications-5c2a)** &nbsp;·&nbsp; <sub>`Dec 20, 2026`</sub>
+- 🚀 **[Cracking Google Play: Ensure Compliance for Your Android App](https://dev.to/mabualzait/cracking-google-play-ensure-compliance-for-your-android-app-2pd9)** &nbsp;·&nbsp; <sub>`Dec 17, 2026`</sub>
+- 🚀 **[Injecting AI into Your Code: A Spark of Genius](https://dev.to/mabualzait/injecting-ai-into-your-code-a-spark-of-genius-3n98)** &nbsp;·&nbsp; <sub>`Dec 13, 2026`</sub>
+- 🚀 **[Level Up Your Skills: The Fundamentals Developers Need to Succeed](https://dev.to/mabualzait/level-up-your-skills-the-fundamentals-developers-need-to-succeed-3k7n)** &nbsp;·&nbsp; <sub>`Dec 13, 2026`</sub>
 <!-- FUTURE-POST-LIST:END -->
 
 <br>
