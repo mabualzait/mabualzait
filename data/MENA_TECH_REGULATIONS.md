@@ -1,6 +1,6 @@
 # 🏦 MENA Banking IT, AI & Technology Regulations Archive
 
-> 🕒 **Last synced:** `2026-12-30 05:32 UTC` (`2026-12-30 09:32 Asia/Dubai`) &nbsp;•&nbsp; 📡 **Active feeds:** `10/10` &nbsp;•&nbsp; 📚 **Tracked items:** `200` (capped at 200 newest)
+> 🕒 **Last synced:** `2026-12-30 05:33 UTC` (`2026-12-30 09:33 Asia/Dubai`) &nbsp;•&nbsp; 📡 **Active feeds:** `10/10` &nbsp;•&nbsp; 📚 **Tracked items:** `200` (capped at 200 newest)
 
 Automated archive of IT, AI, cybersecurity, cloud, open banking, digital payments, and FinTech regulatory developments from MENA central banks and financial regulators. Built using the same automated regulatory-intelligence approach as [CIRA](https://github.com/mabualzait/CIRA).
 
