@@ -212,6 +212,31 @@ This paper introduces an automated, high-accuracy diagnostic framework for detec
 
 ---
 
+## 🏦 MENA Banking Technology & AI Regulation Pulse
+
+Live regulatory intelligence tracking IT, AI, cybersecurity, cloud, open banking, digital payments, and FinTech developments across MENA central banks and financial regulators — **DFSA (UAE-DIFC)**, **CBUAE (UAE)**, **SAMA (Saudi Arabia)**, **ADGM FSRA (UAE-ADGM)**, **CBB (Bahrain)**, **QCB (Qatar)**, **CBK (Kuwait)**, **CBO (Oman)**, **CBJ (Jordan)**, and **CBE (Egypt)**. Automatically synced twice daily via GitHub Actions and strictly filtered from general monetary, treasury, and administrative notices, powered by the same automated monitoring architecture developed for [CIRA](https://github.com/mabualzait/CIRA).
+
+<!-- MENA_TECH_REGULATIONS:START -->
+> 🕒 **Last synced:** `2026-12-30 05:32 UTC` (`2026-12-30 09:32 Asia/Dubai`) &nbsp;•&nbsp; 📡 **Active feeds:** `10/10` &nbsp;•&nbsp; 📚 **Tracked items:** `200`
+
+| Date | Regulator | Jurisdiction | Category | Announcement |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-25 | **CBUAE** | UAE | Cyber & Resilience | [Article (15) Protection of Data and Cybersecurity](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcU94OS1FX3RsNEIycVNkdUFyV1U2bWtxMkFkdEtqRVJTVlhZWkFWLThXc0Nkc19yUXZtZU0yR0JMSTBVLUZoVDdaRzJZZ2ZsNHhVSzA3dE5rY3JuNmJ4THNaVkI4U2V1SjVkbi1Va09aMFA1NEdjZHc2WTI5YjJkaFN2aTlyR0stcl9HdTZweGxGUQ?oc=5) |
+| 2026-12-25 | **SAMA** | Saudi Arabia | Digital Banking & Payments | [SAMA Issues the Updated Oversight Framework of the Payment Systems and Their Operators](https://news.google.com/rss/articles/CBMib0FVX3lxTE9OYWpCM3ZaRjByaU9jSS1ZT21kalZZcHl6ZXdnTV9MNC1lM2VBbEltd2ZORG9LUW1ENHRaLTZIMS1iWEMwRURTQmlXVk8yN0VCRm5Dd0NDSkJ4VzJQY2NrbDBkbm5Mc042MlB0d3gxbw?oc=5) |
+| 2026-12-23 | **CBJ** | Jordan | Cyber & Resilience | [Information Security Policy](https://news.google.com/rss/articles/CBMia0FVX3lxTE14MmNndDRFSERxcWo1a1ZGeUdsekZsSWNEbFF5YlA2MmpTYW1sYURISTlSbmhSSl9Yc2R4aWpSVHB4MndyVldscWdpbkRDTHEwTDVWUlRHbFVrSXY2bGhPYVNKM3FOVUttS1Vn?oc=5) |
+| 2026-12-22 | **CBUAE** | UAE | FinTech & Virtual Assets | [National Bank of Kazakhstan Joins Jisr Platform for Central Bank Digital Currencies](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNGx1eEtwaHVOdHFIZ05JUzdUYW5FRjdpOHF6WS1xaDFCdlFyLV9tNUxrcmVTYlpyXzZGdG5MeHJLMEJMa3VKLTdxeVphcXkxaFhCR3VFUmhWcEgxMi1LUkN6YzZBLWVPUUZrR19hcTJaVF9fYklQdDJrNEd6a18wQUs3al9CZGdWdHdzV2JxcXZqeThWZ2ww?oc=5) |
+| 2026-12-21 | **CBK** | Kuwait | Digital Banking & Payments | [CBK Announces the Pilot Launch of the National Unified Electronic Know Your Customer (eKYC) Platform](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPY2JSNEFqRC1JaVh6VThaNVpvQ2hKQmdNT1hySk44SUtpTzVPSFFzcG1Cd1BWVmdSS3ZwQlFEVURtY2luMXhKcndCRjg5Z0RFWV9vNnF0Ny1WSk1rbVNkM3pLdGJ3R0lJTWQzdUkyaTRzWS1hdmNwM1pIS3dUcmVINmQxRV9vTkRINzE2RV9yd3laN3dRNnh4SGg1ZXVfSFZBcExqRzd5YzF1Snd0WlpfZUhFUmF4SVpwOWxjalNMWUF1U3B6b1NqVnpEQmpMSndxQm5rSnJsQkJWTkNNT0tWRVVNRlpIMFc0SE45MmpadDAyV0RkU1Q5dWN3VHN1X0xzanJSV01OeThtcGc?oc=5) |
+| 2026-12-21 | **SAMA** | Saudi Arabia | FinTech & Virtual Assets | [Sandbox FinTech Application Assessment Tool](https://news.google.com/rss/articles/CBMisAFBVV95cUxObkxra3k3Q1NMRGhGZVRDRkV5dWVVcjJ6VVdpRkF0MnlvcC1rQ0xBU0lGQ1VacGJpZ3lZdzJVeDNabkNzajlaSG90bk1BOHp6Rm8zTnpzcno1MlhzQVlMVWd5TE5YSHVjUTB5eWFtN2luSVUtczdTNE1oUWlYUFFhd2JNem52c3lnR1FmaDYtMS1jYmdNbzZhTmJteTNYaFlpdGJHbnotOERkWlJHSWhnbA?oc=5) |
+| 2026-12-19 | **CBO** | Oman | FinTech & Virtual Assets | [CBO targets 2027 launch of digital currency pilot](https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FoaWE2cFFHQ1NLdnllTmV3aXdERy1OQXAyYkRKT2R2a2w0VHlFRVVUMl9SS2VYdUo1endTdEUtSVYxTjhlMVM3UXdzTmlJNnExUGpZTXFCY0ZKbFd5MWhwY0QzZHRYMk0wSWdUdUZWU0MwWUlBeE9iQkpVVTFYcGRTOUN2c3ZpVERLM3hhVE5mX2s?oc=5) |
+| 2026-12-15 | **QCB** | Qatar | Digital Banking & Payments | [Qatar Central Bank Issues Open Banking Regulation](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ua0Q4dTdENEE2bEJrdHNCY09DbkJ5d3ctTktlOTZoT1lzZ2dHV1NPTkpkT0JiOU5RV0Q3Z3JrdXNyc3FKaXBHUXlZSVpwN1BrM1RCR2E5YUQyaUNk?oc=5) |
+| 2026-12-15 | **QCB** | Qatar | Digital Banking & Payments | [Qatar Central Bank Announces the Introduction of Recurring Payments Through the Electronic Payment...](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uUnoxMG8tS2U0MFZwVkcwbnZSS1VGMktBeVNLcDhLRXJvRHU2MmNsOWZ6TnhleXJQYmk4TXNWTm1EajVPUGhmY2MtMklVOFV4Q1BzZUJlRHQ5VlFt?oc=5) |
+| 2026-12-11 | **DFSA** | UAE (DIFC) | AI & Data | [DFSA advances AI-enabled regulation with deployment of Agentic AI across regulatory functions](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSHRhdXYwaDQ1dzBSbGt4cHozNU9wVnI3d3ZhaVYxRVpySjNvTVFTYUZRZUI0VVVsUTktRDBpTElHNUtQNkI2MFJybExTU21KZXpleWlQY3BoQW93VnhlQ0ZsU2pjYXBsNWExQ0JhX0VmdzhRc3N0YVcyN1lUUy1wSF9qLVIwd0g1ZFNucDM4blMzU3MtTDlwWFJPTzRpUEJzc1MxZ1lZczRSOVNpWnlZ?oc=5) |
+
+📂 **[Full Archive (Markdown)](data/MENA_TECH_REGULATIONS.md)** &nbsp;•&nbsp; 🧾 **[Structured Archive (JSON)](data/mena_tech_regulations.json)** &nbsp;•&nbsp; ⚙️ **Inspired by [CIRA](https://github.com/mabualzait/CIRA)**
+<!-- MENA_TECH_REGULATIONS:END -->
+
+---
+
 ## 🥇 Honors & Global Recognition
 
 <table align="center" width="100%">

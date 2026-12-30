@@ -1,0 +1,4188 @@
+{
+  "updated_at": "2026-12-30T05:32:28+00:00",
+  "updated_at_utc": "2026-12-30 05:32 UTC",
+  "updated_at_dubai": "2026-12-30 09:32 Asia/Dubai",
+  "active_feeds": 10,
+  "total_feeds": 10,
+  "total_items": 200,
+  "readme_items_count": 10,
+  "feed_status": [
+    {
+      "id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "feed_type": "official_rss",
+      "official_portal": "https://www.dfsa.ae/news",
+      "status": "ok",
+      "fetched_count": 120,
+      "kept_count": 49,
+      "tracked_count": 24,
+      "used_fallback": true,
+      "error": null
+    },
+    {
+      "id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "feed_type": "google_news_rss",
+      "official_portal": "https://www.centralbank.ae/en/news-and-publications/news-and-insights/",
+      "status": "ok",
+      "fetched_count": 100,
+      "kept_count": 26,
+      "tracked_count": 23,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "feed_type": "google_news_rss",
+      "official_portal": "https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx",
+      "status": "ok",
+      "fetched_count": 100,
+      "kept_count": 33,
+      "tracked_count": 23,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "feed_type": "google_news_rss",
+      "official_portal": "https://www.adgm.com/media/announcements",
+      "status": "ok",
+      "fetched_count": 100,
+      "kept_count": 40,
+      "tracked_count": 24,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "feed_type": "google_news_rss",
+      "official_portal": "https://www.cbb.gov.bh/media-center/",
+      "status": "ok",
+      "fetched_count": 100,
+      "kept_count": 58,
+      "tracked_count": 12,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "feed_type": "google_news_rss",
+      "official_portal": "https://www.qcb.gov.qa/",
+      "status": "ok",
+      "fetched_count": 100,
+      "kept_count": 36,
+      "tracked_count": 35,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "id": "cbk",
+      "regulator": "CBK",
+      "authority": "Central Bank of Kuwait",
+      "jurisdiction": "Kuwait",
+      "feed_type": "google_news_rss",
+      "official_portal": "https://www.cbk.gov.kw/",
+      "status": "ok",
+      "fetched_count": 100,
+      "kept_count": 16,
+      "tracked_count": 8,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "id": "cbo",
+      "regulator": "CBO",
+      "authority": "Central Bank of Oman",
+      "jurisdiction": "Oman",
+      "feed_type": "google_news_rss",
+      "official_portal": "https://cbo.gov.om/",
+      "status": "ok",
+      "fetched_count": 102,
+      "kept_count": 5,
+      "tracked_count": 5,
+      "used_fallback": true,
+      "error": null
+    },
+    {
+      "id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "feed_type": "google_news_rss",
+      "official_portal": "https://www.cbj.gov.jo/",
+      "status": "ok",
+      "fetched_count": 100,
+      "kept_count": 41,
+      "tracked_count": 40,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "id": "cbe",
+      "regulator": "CBE",
+      "authority": "Central Bank of Egypt",
+      "jurisdiction": "Egypt",
+      "feed_type": "google_news_rss",
+      "official_portal": "https://www.cbe.org.eg/",
+      "status": "ok",
+      "fetched_count": 100,
+      "kept_count": 8,
+      "tracked_count": 6,
+      "used_fallback": false,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "8a405e815755854e",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Article (15) Protection of Data and Cybersecurity",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcU94OS1FX3RsNEIycVNkdUFyV1U2bWtxMkFkdEtqRVJTVlhZWkFWLThXc0Nkc19yUXZtZU0yR0JMSTBVLUZoVDdaRzJZZ2ZsNHhVSzA3dE5rY3JuNmJ4THNaVkI4U2V1SjVkbi1Va09aMFA1NEdjZHc2WTI5YjJkaFN2aTlyR0stcl9HdTZweGxGUQ?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2026-12-25T20:38:49+00:00",
+      "published_date": "2026-12-25",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "2fc3d3cbc6e77c88",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "SAMA Issues the Updated Oversight Framework of the Payment Systems and Their Operators",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OYWpCM3ZaRjByaU9jSS1ZT21kalZZcHl6ZXdnTV9MNC1lM2VBbEltd2ZORG9LUW1ENHRaLTZIMS1iWEMwRURTQmlXVk8yN0VCRm5Dd0NDSkJ4VzJQY2NrbDBkbm5Mc042MlB0d3gxbw?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-12-25T14:59:09+00:00",
+      "published_date": "2026-12-25",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "cd5c37af4a40d02a",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Information Security Policy",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14MmNndDRFSERxcWo1a1ZGeUdsekZsSWNEbFF5YlA2MmpTYW1sYURISTlSbmhSSl9Yc2R4aWpSVHB4MndyVldscWdpbkRDTHEwTDVWUlRHbFVrSXY2bGhPYVNKM3FOVUttS1Vn?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "published_date": "2026-12-23",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "information security"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b8e5464184660026",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "National Bank of Kazakhstan Joins Jisr Platform for Central Bank Digital Currencies",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNGx1eEtwaHVOdHFIZ05JUzdUYW5FRjdpOHF6WS1xaDFCdlFyLV9tNUxrcmVTYlpyXzZGdG5MeHJLMEJMa3VKLTdxeVphcXkxaFhCR3VFUmhWcEgxMi1LUkN6YzZBLWVPUUZrR19hcTJaVF9fYklQdDJrNEd6a18wQUs3al9CZGdWdHdzV2JxcXZqeThWZ2ww?oc=5",
+      "source_publisher": "مصرف الإمارات المركزي",
+      "published_at": "2026-12-22T12:22:28+00:00",
+      "published_date": "2026-12-22",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "CBDC"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "4901bdc4e4f53120",
+      "source_id": "cbk",
+      "regulator": "CBK",
+      "authority": "Central Bank of Kuwait",
+      "jurisdiction": "Kuwait",
+      "title": "CBK Announces the Pilot Launch of the National Unified Electronic Know Your Customer (eKYC) Platform",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPY2JSNEFqRC1JaVh6VThaNVpvQ2hKQmdNT1hySk44SUtpTzVPSFFzcG1Cd1BWVmdSS3ZwQlFEVURtY2luMXhKcndCRjg5Z0RFWV9vNnF0Ny1WSk1rbVNkM3pLdGJ3R0lJTWQzdUkyaTRzWS1hdmNwM1pIS3dUcmVINmQxRV9vTkRINzE2RV9yd3laN3dRNnh4SGg1ZXVfSFZBcExqRzd5YzF1Snd0WlpfZUhFUmF4SVpwOWxjalNMWUF1U3B6b1NqVnpEQmpMSndxQm5rSnJsQkJWTkNNT0tWRVVNRlpIMFc0SE45MmpadDAyV0RkU1Q5dWN3VHN1X0xzanJSV01OeThtcGc?oc=5",
+      "source_publisher": "بنك الكويت المركزي",
+      "published_at": "2026-12-21T07:33:17+00:00",
+      "published_date": "2026-12-21",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "API/eKYC/biometrics"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "ea12d7915132ebe6",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "Sandbox FinTech Application Assessment Tool",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObkxra3k3Q1NMRGhGZVRDRkV5dWVVcjJ6VVdpRkF0MnlvcC1rQ0xBU0lGQ1VacGJpZ3lZdzJVeDNabkNzajlaSG90bk1BOHp6Rm8zTnpzcno1MlhzQVlMVWd5TE5YSHVjUTB5eWFtN2luSVUtczdTNE1oUWlYUFFhd2JNem52c3lnR1FmaDYtMS1jYmdNbzZhTmJteTNYaFlpdGJHbnotOERkWlJHSWhnbA?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-12-21T02:52:16+00:00",
+      "published_date": "2026-12-21",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "e50d5a3941b4091b",
+      "source_id": "cbo",
+      "regulator": "CBO",
+      "authority": "Central Bank of Oman",
+      "jurisdiction": "Oman",
+      "title": "CBO targets 2027 launch of digital currency pilot",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FoaWE2cFFHQ1NLdnllTmV3aXdERy1OQXAyYkRKT2R2a2w0VHlFRVVUMl9SS2VYdUo1endTdEUtSVYxTjhlMVM3UXdzTmlJNnExUGpZTXFCY0ZKbFd5MWhwY0QzZHRYMk0wSWdUdUZWU0MwWUlBeE9iQkpVVTFYcGRTOUN2c3ZpVERLM3hhVE5mX2s?oc=5",
+      "source_publisher": "Muscat Daily",
+      "published_at": "2026-12-19T15:53:31+00:00",
+      "published_date": "2026-12-19",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "CBDC"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "88d5903626bf7b9c",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "SAMA’s Governor Speech at the Fourth Islamic Finance Conference Held at Effat University entitled ‘Blockchain and Smart Contracts and Islamic Financing’",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fMmtNeXAyaGg2TExoUWVpUXdYV1NZSWZaVVl1a1hzNmdoeUlLRFJaYXlUcGltY2Z2VVd4OTh5QngwMHhpQmtGeThLYW9QSkhHN2Z6Z1pacmN5ZFhkN09DSjg5Z1ZBYUVYaTk0aERsUFRsYUU?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-12-18T10:04:26+00:00",
+      "published_date": "2026-12-18",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "04d78377f8f0fed5",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Qatar Central Bank Issues Open Banking Regulation",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ua0Q4dTdENEE2bEJrdHNCY09DbkJ5d3ctTktlOTZoT1lzZ2dHV1NPTkpkT0JiOU5RV0Q3Z3JrdXNyc3FKaXBHUXlZSVpwN1BrM1RCR2E5YUQyaUNk?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2026-12-15T01:55:37+00:00",
+      "published_date": "2026-12-15",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "open banking/finance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "d1d9b651d8f1e13d",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Qatar Central Bank Announces the Introduction of Recurring Payments Through the Electronic Payment Gateway (QPay)",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uUnoxMG8tS2U0MFZwVkcwbnZSS1VGMktBeVNLcDhLRXJvRHU2MmNsOWZ6TnhleXJQYmk4TXNWTm1EajVPUGhmY2MtMklVOFV4Q1BzZUJlRHQ5VlFt?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2026-12-15T01:55:36+00:00",
+      "published_date": "2026-12-15",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "a0fdbd9be6e6a48c",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Qatar Central Bank Announces the Acceptance of Samsung Pay Transactions Through the Electronic Payment Gateway (QPay)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZDJzWlhjdzJLbW12RmdwTDFNQ0hiSVV4aUxxRGFjUnRmZHpTQ0tpem9VbDFmMmpxQVNscjl5ai1tajhRV2VNSGhhSTl1TmEzVVZtb2g4MTEwSDA?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2026-12-13T09:56:04+00:00",
+      "published_date": "2026-12-13",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology",
+        "payment rails"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "beafec062bfa8f45",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "DFSA advances AI-enabled regulation with deployment of Agentic AI across regulatory functions",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSHRhdXYwaDQ1dzBSbGt4cHozNU9wVnI3d3ZhaVYxRVpySjNvTVFTYUZRZUI0VVVsUTktRDBpTElHNUtQNkI2MFJybExTU21KZXpleWlQY3BoQW93VnhlQ0ZsU2pjYXBsNWExQ0JhX0VmdzhRc3N0YVcyN1lUUy1wSF9qLVIwd0g1ZFNucDM4blMzU3MtTDlwWFJPTzRpUEJzc1MxZ1lZczRSOVNpWnlZ?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "published_date": "2026-12-11",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "AI",
+        "AI governance/adoption"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "6c7d99d3d6faba0d",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "CBUAE and UAE Cyber Security Council Strengthen Financial Sector Readiness for Post-Quantum Cryptography",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTEwM2QzeHVPMHpNTWowVUhyUGdhb0tDN24zdUVLSmp2ZW5WM202ejFFNTkzaTJEcDlqcHZhbmpOZmVObnVWbC1idUFSRzFoRlJnSHEwclVCLXhxeEc2OUJ3bldnWGdxVUpfSmtxM0kxT0Rvc05Xem1XY2ZnV3FTaFd2WDhOVHJrLUJqZ2Q0c1owSUpKXy1yM3ZsY1gzVUExaTNpRGZMbVQ4NEdINGk4dnFWZEFPeXJmcU1rQVFoUW9iems0R0lobTRn?oc=5",
+      "source_publisher": "مصرف الإمارات المركزي",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "published_date": "2026-12-11",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "0859344ab3ccb7db",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "CBB and ARRAY Innovation Sign MoU to Develop AI-Powered SupTech Solutions",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWMzdERHNzR3ZnVHUFBvQURQWkFoOXNzN1JGLVpQanVZTEVOa0RSektnelY3SUdJLUN2cVA0dlBDRXZPZ2g2OEVKTGNoQVhCbU43RW5xX2ZCYkJCUFZmdnlCYlBkUHpZX2xkWjNCSFJ3VHZXTVMyR0ZfenhBVGJJWDVUYWI5TzRfWkRhUGFYblZlUjNZb2w1Q1Bpb0VhNXphdko4dkYySFAyekhTVDZJ?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "published_date": "2026-12-11",
+      "categories": [
+        "AI & Data",
+        "RegTech & SupTech"
+      ],
+      "matched_keywords": [
+        "AI",
+        "AI governance/adoption",
+        "RegTech/SupTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "7902f4f09b310268",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "ADGM’s FSRA Advances Digital Asset Framework Through Key 2026 Regulatory Reforms",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY09fMzBQeldYZ0wweExrNTFISU5sSTJua3lBcHJ5RS1kSmlqelNJSGZsbGF6NVQzSkFCWmtZYTkwZG94eFdNWk9DdHNWeFlFMGEwQ0JZSUtCS0htUHJZRWJ5Zm9IQkpXQlg2V2pnMzdETjJPYU1sWXBGakNsbmVJVVpVVTRqNDhTekVkMGM3RHI3Z2F2NHdIS0gyM3oyZURoZTVWcWJza2pOZlFhVDVCdHVuemRVM0dheWlEWQ?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2026-12-09T08:30:53+00:00",
+      "published_date": "2026-12-09",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "0039454d7a8564fa",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "CBB Governor at the Third Edition of FS Horizons: Artificial Intelligence to Unlock Growth Opportunities in the Financial Services Sector | CBB",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYXRmWUtKa2FnNnBjNXFkZl9QaUFlb29OV2ZZMGxMV0hLY3RHS0RRRTFOQ0VlcFBubTBPR2hMd0FUclFnVENUVlJoMzFuNXFkdGlTSkFfM0RBU3diUXdvZFRjeFNGOWdjQlRySm1Da25aOThyM29jRkYwZWM2b2lNTDJkZ3VDWHVkc2lXV3lhWkdjMkk2SkVFb3c2WF90SW1SSERGbmwwTlQ4WVpLV0R4WXppNUhqSkMwUFc5ODZxMVhMbEh5SmtPSVFJcUZ5dkhUVjJ1NmxJWHoybzVSR2xPQXFUNkxiZXdKQVJHSUQ4NERmaDN1LTFFeE5BcHNYRm5YVnB3?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "published_date": "2026-12-08",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "c28472851457c83d",
+      "source_id": "cbe",
+      "regulator": "CBE",
+      "authority": "Central Bank of Egypt",
+      "jurisdiction": "Egypt",
+      "title": "Central Bank of Egypt Launches the Second Version of the Egyptian Financial Cybersecurity Framework (EG-FinCSF v2.0)",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1Z4OTB2dFVab3ZobGVES3BrQms2VTlzSTdhU0wxcTM4cGpqOEZHdUlPUEZ4cXpCMzBpVmlPMHpDbUlXUzdBdGprcnVaX3VTWUFMTzJOLVp4bXV5UG82dTd1c0VpSFpaTUs5TFlkQ2hwYjJCaVo2ajlkN0trSUZIQWgyZU1OWXMxN2NleQ?oc=5",
+      "source_publisher": "البنك المركزي المصري",
+      "published_at": "2026-12-06T08:00:00+00:00",
+      "published_date": "2026-12-06",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f121ee11ea227918",
+      "source_id": "cbe",
+      "regulator": "CBE",
+      "authority": "Central Bank of Egypt",
+      "jurisdiction": "Egypt",
+      "title": "Governor of the Central Bank of Egypt, Minister of Communications and Information Technology, and Director of the Egyptian Military Academy Witness MoU Signing between MCIT and CBE to Boost Tech Capacity Building Under “Digilians” Presidential Initiati",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1FDZUFlUDhfN3c4S1plNXpLb1lieVdOa2NtQl9ZXy1ITlUtRTZJVng5NmQ1NGZja0N6S0kzNkhpS2hMZnNmeTVOM0lRZnMteEVOMmVaUnpnV2VpaGpoZVNMRTlsOEk1RnFZSTFXZEZwWDZqQVd2Qk50R3ZnVDQyamhOUXFBdFk?oc=5",
+      "source_publisher": "البنك المركزي المصري",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "published_date": "2026-12-02",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "IT governance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "498b3beaf84f5c75",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "CBUAE Expands International Cooperation in Digital Payments as the Central Bank of Azerbaijan Joins the Jisr Platform",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVRwdWFFMG1QWURSUU81aFJIc3NpdVNZSmlZNFBoSGpqblp3T3c0cGp5Qk9GcTFSYjlyckZEM0ZVNDNHdm51RW9fLThnRldXU0FLNVNJS0tUSk5Eb2FZUVQ4MzVVZ3ZxMUVLZDRVdFJSZ2tDS1Q5Uk9EY19adDJoM1IxZ0NjelFEVkc2Z2hNUXdoeE5NbTd4YVpmQ1l1NFdacFFCdHB3WHJSMGNzQXdYTjd1UWpfTER6cUhmLWJKOGIwSWU4NWpoQVN6dWk5VnFJbzkzaTZ1RzVzdjBqekdSSUxKWkdERHdlUGc?oc=5",
+      "source_publisher": "مصرف الإمارات المركزي",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "published_date": "2026-11-30",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "df33cf77270b5879",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Bank of Palestine Global Secures ADGM Regulatory Authorisation Ahead of Planned Q1 2027 Digital Banking Launch",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZjZPLWI3SHZ5Z2p5TXpjZWgxaVJWeFEzX05COGJHSFl2WXBrU1lGTkxiMXMxcEw2OU1zc3BjeGxGWm5yMWNuNHRFLUFMQXlJVzg3NXJET05qa2M1UXYyLWIybWJWSXFwRTJFUnNIeERLTlIwYnJMSU50SWlISzRna3M0ckxaX0pjUU9VZV9wejU2eTRHZjhEYzZyeDZRbGYtT0szSFVLMF9BQjBjTmN5UEpKeXc2aFBwcXRLQ0J3Qk5vaDEydDJablJ0VmEyLU1Ld2duSE9kS2NtbmhjUGlBMGtoeklKZw?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "published_date": "2026-11-30",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "digital banking"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "7b318f19c002e6d9",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Qatar Central Bank Deputy Governor Participates in the Singapore FinTech Festival 2026",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvNlNQUEVhbWhLcUZmRUZQcVg5VXNDNWotbnB4UVhtbHB1dnVBUEluTjhSdjBnVzg1ZlhKODFGV3Yyd1lCZjdRaVA1d1hZNDFUQ2wtTzNKelBRQ1U?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2026-11-23T07:12:45+00:00",
+      "published_date": "2026-11-23",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "803e8025a84f4598",
+      "source_id": "cbo",
+      "regulator": "CBO",
+      "authority": "Central Bank of Oman",
+      "jurisdiction": "Oman",
+      "title": "CBO launches two new digital payment, collection services",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbkdFdkdtVjZ6MDJWVDRjNHI5UzVXZDl1YzZ1X0Q2UjZDNGREOENXVWZtOG1iZWNkcEVWcUI0anU5a2Fxa2Y0cHo3UG91VWxtcDdzRm1ZdDNuRkZNMG5lSHhRelBoWGEycDBna3ItaVlvbkEtTGVQTjZtMWlUbExHamx4YTFNdFpFbWI4VGZsNDRVYzV1RFF4WXBuTWo?oc=5",
+      "source_publisher": "Muscat Daily",
+      "published_at": "2026-11-21T08:00:00+00:00",
+      "published_date": "2026-11-21",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "39dbaf5e43507c3a",
+      "source_id": "cbo",
+      "regulator": "CBO",
+      "authority": "Central Bank of Oman",
+      "jurisdiction": "Oman",
+      "title": "CBO enhances Automated Clearing House system, launches two new electronic payment and collection services",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSUgzMmtJbGZ2enhUekUzN3hhWG1samRnb2JxMXh1aFZ6VGxFVjJodDJMZllSMDJTSlpxNWpVUWZQc19qRFdrWmZNWm5hUGkwMEtJa0dScks1bHJ1ZDNaVU56LWpFVk5lOGJMcDZjaUtiSGZ6ejl2ZHJaV2NxQ1dnMDkwYXpmMm1DYnNoQWZuZmV0QjQxMVo2VW1GZFFmb2Q4R1JFamppdzZXeXhLM3R3YlRyMFRGQUpYQTRUakhsd3EzNFZ6V2JhVzJENUEwOWdTbzUtcE13TG1RbDQ?oc=5",
+      "source_publisher": "Times of Oman",
+      "published_at": "2026-11-21T08:00:00+00:00",
+      "published_date": "2026-11-21",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "522b766c0c05fa58",
+      "source_id": "cbo",
+      "regulator": "CBO",
+      "authority": "Central Bank of Oman",
+      "jurisdiction": "Oman",
+      "title": "CBO adds two digital payment services",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjlKRHRpNklWcUNZT3h1X2hqdzlmcFl6Z0xuM0s5YjV2SF9CeEsxbkt2eDVkakpPaW41TG5WS29ZdUJud2F5b0ptTjcxR0dScW1UOExfY2JCSEUwanRrc0NSWi1vTGo1dFhDaDF1NWdFYXZtOUs0Y1QtQ1NHOXZ1WWNHRUZ4SU9PNHZtdXA1ZnU1cG5qS29Ld0JZZHpxbWPSAVpBVV95cUxOQ2ZNYXRGY1JFLS1vdWlLNzFybC1uNllQVl9ZeXVBYjcxNG5XOHlZSnFRMTZIVHJPU1ZDTlgxOGREOTc0YmV4SFJuWnluVTJ1QW9waVM4c3ozSXc?oc=5",
+      "source_publisher": "Oman Observer",
+      "published_at": "2026-11-21T08:00:00+00:00",
+      "published_date": "2026-11-21",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b7206b640e0a3ce6",
+      "source_id": "cbo",
+      "regulator": "CBO",
+      "authority": "Central Bank of Oman",
+      "jurisdiction": "Oman",
+      "title": "CBO reports surge in digital payments in 2025",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVWVrQkpoeTNKbkMyaDVJQk5QaTFpeWoyNC1oYVdNVE9qdTAzWkFqRXFqQkd5TnlobndGWk9UaGJhVkplZ1pVM3JDelRacVdkdk42am9SMTZfWVJqQm9XRDVVdkdBa3ZJOFpZenhCRnFxZjlrRzZmYVFtUnpYaEhpdjBJckNxUF9HcUZrWg?oc=5",
+      "source_publisher": "Times of Oman",
+      "published_at": "2026-11-15T08:00:00+00:00",
+      "published_date": "2026-11-15",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "ee6a87527cbb4f12",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "Project mBridge",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDhOMmFMMEdWT1ZxUGJ2TS03dnhhbGt4eU00R1M5RVQwdDVWaVFOOXdVeVB0eDFTMWNMRlZTWGVYQzNMSzdQcGgxTnNoS21sVTg1N013c2xHWmpYc3NMUUZjbl9zRVhFclloUHhudm9RWm5jMDkxQkRHTEtNV0xhQw?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-11-12T02:10:45+00:00",
+      "published_date": "2026-11-12",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "CBDC"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "06409b37c76c0e8a",
+      "source_id": "cbk",
+      "regulator": "CBK",
+      "authority": "Central Bank of Kuwait",
+      "jurisdiction": "Kuwait",
+      "title": "Imposing Penalties on a E-payment Service Provider Subject to the Supervision of the Central Bank of Kuwait",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcW5IUUJ6ZVU2QktwTDF0UUxIUm9FM2xGOW8talBtLWZScGx2bHNzZzNKVEVOdlBKQmlPRW1BeHplQWxCLUk0MG1hTndMRnVpU2x0ZXlmd09pcWd6bDAwNUkzcHZxTnM5SUNnc0syU1NMMmhjbkRIdkJUZkNrTUlGdHU2SGU?oc=5",
+      "source_publisher": "بنك الكويت المركزي",
+      "published_at": "2026-11-07T08:02:24+00:00",
+      "published_date": "2026-11-07",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "40ca618d78284127",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "PSR Amendment – Draft (Licensing and Regulating Payment Service Providers)",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRDl0Q0JDUXh3Mmo1OGxLb1RZT0hpOVRDNTJkUkVZX1M3MkdMalpDQ3VWOG44UGJBSVdmWWpDUElBLW0yOEFjSjBMY1lLMmp2X3B1dGczcHpCeWpmNGw4N1F1ZVBQZ2dONFVQVUVHU2h5X0EyRU5Nc1o3dnp6clhvV1h3R3I?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2026-11-05T17:11:30+00:00",
+      "published_date": "2026-11-05",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "2e329b1b56e70712",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "New DFSA AI Survey 2026 findings: AI adoption among DIFC financial services firms has more than doubled since 2024",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlhwNHB3NDhsb3Rma1RRWUJtbllvODJoUDJyamVpMXdGc3hJa2dtNFdOS0VLb3A2YVVQbEZFNmh5ZmNNY2xKM3Z3TjNUa2RvQ2FUQmZJdmhOOXpmQ0pBZ0dnMGsyMWpBbnh0RTlTeWFabEVqeFBVU2lGdG9VUEFuN2h6MTBrSFNieEdoTHBJd0ZjWGU0ZVZUaDBR?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2026-11-02T08:00:00+00:00",
+      "published_date": "2026-11-02",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "AI",
+        "AI governance/adoption"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "7afe18881396909f",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "DFSA and C:>DIR publish new paper on cyber resilience implications of frontier and agentic AI",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXFNallYU3hGa21VU1FuWmlEMzdIRzk4cHVLYU1OTm1fSmhYVWdRYWJodjNkLW1ZdmwtckRsX19zUmIzWkd6WlRRb2NZa1ZIVG1wcExhaGdmTmJUVkFONjJzcGcwMlpwTTRkMGtoQkNkNVc5N05NcHpZaXRsRjlHWkZZX2lHMmxFalA1S0xUSHR4UUhpZjE5TllWMmFvd0lMVEh1UjF5VWtmVXZOMTJv?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2026-10-30T07:00:00+00:00",
+      "published_date": "2026-10-30",
+      "categories": [
+        "AI & Data",
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "AI",
+        "AI governance/adoption",
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "bce4a5c19ab9208b",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Payment Systems Legislations",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeWQ4bkk2ZGE2anNXMEY3dzh5MDRhaGdvd3JnWjlJc1Y1SFFINnMwTzRRN1BOT0lrRUZDQlJuRkM4a0k2Vjk0Qm13MV94MFpZc2hTR1hpMEN1S1g4SVVfbVJyMUdYelIzZHJMd1dLTjY4Rk01VG1xUHM2RmVQdlVETA?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2026-10-15T12:43:06+00:00",
+      "published_date": "2026-10-15",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "9cf829664fcad045",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Aani Delivers a Transformational Leap in the UAE’s Digital Payments Landscape: 12.5 Million Users and Instant Transfers in 3 S",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOeS1nakw4NmhMX2YxU1dhNmMzUmFvMGJBV0M3cFVzY19BVFNCS1ZlNDNadkZZS3VXNk9adkpHaDA2QVE5UlN2YVVnQ21HYTFGQWx2cEtSbjc3SzRfanhrS2wxbWNLMnNObXMxeTlKZElYYmpqeEhVdXJPLUZObUROdWc2MWlVNE5BR092ODI4YXdnd28ycjNMZkhzb2owQldOWGQyLXNGVnVoemFlb1VHWGVwYk80dFgxZl9JQnUwcGUyUy1HOE04eXpSM2FSVGhiRXZtWnI4c1hPMzNBV2oyRGl3YmJHR2VKZ3dkbFU2bkI3UHRzWG83LTZVY2RMQllYbnZoVm1aUQ?oc=5",
+      "source_publisher": "مصرف الإمارات المركزي",
+      "published_at": "2026-10-13T16:09:51+00:00",
+      "published_date": "2026-10-13",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology",
+        "payment rails"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f90da774221bc562",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "CBB Governor Receives Tanami as Bahrain-Based FinTech Achieves Regional Success",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1FuazB1ZjlQLUNCZjdNZ29XM0k1R1lVdEZ2aDJVNV9SNktMRjN3dUFEZ20yWnQ3VnlyaUV6OVp2ZzQzSnhuN3AyUDRGRnE4UEpNUWFDTGoydV9yTldDY2ZDSk1MVWZTbld0ak12cmZoakpSUFMzUEpmVjE0WVNpSDJtUHM1b1I3NFFEXzZ2Ym1xN0JrTUhYb2NxdWRTVFNtXzBVVGVvV21sNUpuQ280Wk1QQU9ZbUU?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2026-09-23T07:00:00+00:00",
+      "published_date": "2026-09-23",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "688672e8f487b1ad",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "SAMA Licenses Fintech Consumer Microfinance Company",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5OXNpdzI3S1Q0TndNbjNsT0lSSEpqR2xfb0lUWkF6LXRDaEtldUpPZjlyc2JYVzgzTm1sQ0tDamN2OU1qXzI0S2xlb3hjZ1FLeUl0ZGxVSHdwZTUtZm5hVFloeHk2YWNzTUFqMTVB?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-09-20T06:56:36+00:00",
+      "published_date": "2026-09-20",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "dd6bb832b4dd046c",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "SAMA Holds Open Banking Forum with Banks",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OeTRJamVMSGRxRFlXY2NJWUNvNEFkai1tTlNBXzNHYjN4b0lPRG9nWmRpalc4dzVWcWo5T2ZxemlVdFhiMFA0TV9PMGRsR3lHTWVlam5td3k5d3NVU1JwbEZ2VmtsQWZ5SmVsT2FqRQ?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-09-17T07:00:00+00:00",
+      "published_date": "2026-09-17",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "open banking/finance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "8e2097b53caef7c2",
+      "source_id": "cbe",
+      "regulator": "CBE",
+      "authority": "Central Bank of Egypt",
+      "jurisdiction": "Egypt",
+      "title": "Central Bank of Egypt Launches the Fourth Edition of FinTech Got Talent 2026 Competition for University Students",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc29WYU5UcWRxak5BalVhVlpyQ2hyOWc2UGJtYWRPNGtTaUkyVkZRQXRoN0VRSHlwYjFtb0pMMU9KQU9sNUFpQUZMVUFtWFliY3JCeS1BbHRSRm1GM2VFclpLZl9tVWJyTnZEdlRrWjFRWjNyLTRVa2NBWlkwVnd2ZU54cjBfazdIcC1tQVQ1T01aRzQ?oc=5",
+      "source_publisher": "البنك المركزي المصري",
+      "published_at": "2026-09-13T07:00:00+00:00",
+      "published_date": "2026-09-13",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "e65ff6d09a01ec5a",
+      "source_id": "cbk",
+      "regulator": "CBK",
+      "authority": "Central Bank of Kuwait",
+      "jurisdiction": "Kuwait",
+      "title": "01.09.26 | Announcement | CBK Launches the Strategic Initiative Accelerator Program at the Innovation Hub Wolooj",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMzZkaElNcXQyVF9SRUh1clQ5VEtmNlpGR2pUT0VtZFlyeU5waGtDVUhaREczVF95OHZPWlhJSTRWZGwwR1dwSTNDa3k1ZFRwYTlDYmJ4SjNtb1VFbXJWRG9BRGllUk9xbkptWTdna19Ia0ZTTWxrXzVyb3NDY2RZOVl4cEYzSHVUcjd1WHMyODZQNEQ5M0Y3ckdVN0VRTVdJc3cyZ1ByM3lkcWxmc2VaVThpcS1ia2dVVFh3UFJPZzdDcF9lRnFwd19zVTZDY2lneTJRaFE2dWVhTS1pR0xlTjZZeUZSN1hXTS1zeXZDNi1SVEpNS2N0UTRBMnJ0XzJIWWFESDI3YjZITG1aejZJMw?oc=5",
+      "source_publisher": "بنك الكويت المركزي",
+      "published_at": "2026-09-01T07:00:00+00:00",
+      "published_date": "2026-09-01",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "regulatory sandbox"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "edbd326bb2ccbac0",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "CBB organizes Specialized Cyber Security Awareness Event in coordination with NCSC",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1pZVkgyRDl6WW5YWGlXTWpnWHJYUmlRYWlhZUhYcjFOTGd1WkpHUmRnTVVBdnlnR1YyeTV1VHBjNGFqbExITXFibnVBOXRlYkhCaU9MZ3EtVkVGZWtmRlBSZlVGY0V0aGtHS05xMm5yQlBtdUZSTnBMd08waVlJU1pnV3g0YXBIZFBOdm1qUFYxZ3VpR2VYd3RmbXUwWWVmWHpnQ1QzVEVpck1odjZaQnZHeExWYWpjN0ZR?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2026-08-31T07:00:00+00:00",
+      "published_date": "2026-08-31",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "32353159d26dc8eb",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Coinbase establishes its tokenization hub in Abu Dhabi, with Financial Services Permission from the Financial Services Regulatory Authority (FSRA)",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTEpyRzNGUDJNRjR0S0ppYktOTUdaNHF2RXQyY1k5QzVtV1ZxZ0RpRjdMYTFHSVFZS2VSU3V5MjRxcjNXZUZkVHdpbFpWZkRyOXJIRUx3cVFyeklWaXcwOWItc1BUYVJGNnJxdmc1c2dOTEhrYlk3bnBXVFpVelBxRjRyT3hQQmJ1Z2VORDFqVEFPelM0XzNGZm5kaWo1WnNIdXUyMWtoamFpbi1ibEJSdW50VzRKTzEzbE9GaTdsd0hOTWNENFVHQm4wLUtqcGo4ckZrellWUFZnaFZoU2FOYjZNMHBLNTFwOFZHRlN3WTRxcnl3MDFTd2xtZE9YT09PRklSOENlVG5FamM?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2026-08-11T07:00:00+00:00",
+      "published_date": "2026-08-11",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "35b3f38a35a6411b",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "SAMA Licenses Manasat Wasl Company for Communications and Information Technology to Provide Finance Aggregation Services",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DS1gyNDRjS1REcWw5X1Q5OF9uZUdha2pLMklTZDYxNVZxdF9UN0dNdG5mT2R6ZHdwYUZ5VFdSZmtmZHNFOWFsNWJodmJ3U2ppSlRXTHpMZjdzOTRUb184dnBnVHJEZm8xZ2FYUFVDYw?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-08-06T07:00:00+00:00",
+      "published_date": "2026-08-06",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "IT governance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "1ac96ce8e4f0f37a",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "SAMA Licenses Malaa Company for Information Technology to Provide Open Banking Services",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6SnBxaV9pbWZRZ3JZNTZ4d3Jld2lCdWNhVTlRZExLZG9PZ3pYN0xvN2ZBSzVnUnp4U0pGWWxsSXRoYTZCY21RR0NyZ2FrMkxEdFRQeUYwWHczS1Z2bmJPTUdkY1FzZWtUR3diUmc3dw?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-07-22T07:00:00+00:00",
+      "published_date": "2026-07-22",
+      "categories": [
+        "Cyber & Resilience",
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "IT governance",
+        "open banking/finance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "984595fff3b762ea",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "Open Banking in Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmOS0tYWk4WUpBWWVrTjZNaUNJaDkxYkNDU3RPNGh2ZEdjR2Vfb0dhMm4tM25wdWpSMmJGMEd6cFNJOXp3anZqYlZwNUU2RnkwOElHenVOSnI?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-07-10T19:28:18+00:00",
+      "published_date": "2026-07-10",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "open banking/finance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "12a8e824ec38d3d8",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "API - البنك المركزي السعودي",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0lhOW53TllWdzNTTlNYTWU2YUdXQjBiN2FSRUowVWpxemZhN2xheWRPMi1sTU8wd3JvdktPZE0tOEFxUjRxbVdrcnFEUXVaeWRxRGtTS0JnYUVHMDhrcUFQZnRoYlV2X3FLM2JCRnlPMDA5Ny1PUmJ3WUhBclljdnp4M3M4MVU?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-06-27T21:02:51+00:00",
+      "published_date": "2026-06-27",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "API"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "3b674cd06cc2ae4d",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Copper ME expands its ADGM footprint after receiving In-Principle Approval from FSRA for Virtual Asset Custody and Investment Services",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNU0lRT1U0bDdJWG9sdWhPXzZJVDU3Rl9kd3ZxYnhkQTFNYk5NRk5nbmxoZ1I1UHFlMTF6cEFBcmlBN0ZQTUx2S3pjX0tOWUVvM3Q5SEJ1STRTckpTQVRsMEIyVGJ2SjBkX0tPd2VWNi1HNkJ5MWcwbXRCZ3EyQTgycm1SOXN1UFNvcV9aVjBFeE1ITlVuX09RWE9pQnE5bUhvVlY3UE9qeVdyRWs2T09TanJMVm5uQzRCd3NIZWEyLW1xSVJONGhMa3JhOEtTc0dUbzNzc1hqUDFGZlh4a3J4SGs5dWJjb1h5NG8wQ2JnODByNTh3WTczMVo3dm1nVklUZ216VmVR?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2026-06-09T07:00:00+00:00",
+      "published_date": "2026-06-09",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "efacd81c5f13385f",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Retail payment systems",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WTG5vQTIwZFNEZklHaXBUVEQwOGlHZWNJSktFTVFsM0ZpTlY4RE43ZjdObnlNWkR1VGFuakl4VlpKLUFhYkJYcWVLbmJTSVFMSG5CMUhVRnN1b3BCRVZOSEtJY05SUGJlbXpZ?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2026-05-17T15:20:01+00:00",
+      "published_date": "2026-05-17",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "78474043d07d84f7",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "SAMA: E-Payments Account for 85% of Total Retail Payments in 2025",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqdVd6SGRvRTM5RXJzMjRWWlYwdmdFUXNidGdKTGZ5ZzRKUW9HY0NiNW43SXZFcjJwenZsR1hpeDZFMjFtTUFhbFJScnNkcUMwbDlOSERfMk5MeG91bnJHbU5Bblh4U1VRSEF0WGphRQ?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-04-12T07:00:00+00:00",
+      "published_date": "2026-04-12",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "344bc1da04f69b63",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "DFSA publishes Thematic Review report on Compliance Arrangements in fintech firms",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVExhbE04Z1VZUFVLQ01XYTRJNWUwVE80bXRzZk4yTDRueHpvbHlXYjhNUXk2SUZlSzdocm5SLWRYakpHWGtDQUFDaEI1SXFwUjZ0WGMwSzBIMVVEdEY3ZFFmb3p3Vng3WXNQdVdiVXNMRHdHZ3RtVnlEOVFVLUEwSTRUNjQxeXpnLThuSTZqaTFwU1B6dXhZVS1MOFNHRHZiNkE?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2026-04-10T07:00:00+00:00",
+      "published_date": "2026-04-10",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "df43e6f09abbac4a",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Article (16): Automated Communication Systems (robocalls) and Artificial Intelligence (AI-generated communications)",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTczTDFZc2hrQmNGOG9KanRYZTJzalFuZXNzQlhiTnRVZzJZeXlmOVlmbUV4UV9ka2pFTE9ZbXVnODU4UF9qR1VzSEtoUDJ0VEs4UzZxLU1PWl82bkNSemJkWFVhMy1nc0w5ZlNkTERvaTJhZXFad3JwdGZVd1FOTGlxcm5tZFJTaXU1RVRzbnUyWWtwZHI1b1dUc0VIODRlaUNaOERyZUpoVHZtTHZnRDFyZ3BnRy11V2FCaHdVWEluRFJVRFE?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2026-04-06T20:50:09+00:00",
+      "published_date": "2026-04-06",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "AI",
+        "artificial intelligence"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b990bd73521f49b6",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "4. Procedures for payment service providers license application",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1NaakYyc3JYT1JwLXRJdWNoRko5TXFlTHlnYXNOWm1FUEQ2Wm1MaTdkVDVQZWFJNlptMFI3QXBUbVBRLTR5ZU5KaFpXSExwb3NOT3FUbkx3bmswY0kzS1lvWDhVMUViLXhjdTQzbjBBTVJKSjlXRGgwYmRkYzFMV1Q5blhQN2Y5M0ZTeXM2ZGc4ODdz?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-03-26T00:35:24+00:00",
+      "published_date": "2026-03-26",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "e4ee3db799c212bc",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "CBUAE Develops World’s First Sovereign Financial Cloud Services to Strengthen Financial Sector Competitiveness",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWEtfWW5YYVJWc1g0ellZLWFCU2huN2NyR2dIeXc2Rk1YRjA1Vy1tbENtQk9YV01IYi1DbHp3bGhMWXJjVjFsc0lfZllXOVlrTTVhZWp2VllraDNDelhNMlAxS3IteGJrNF9saDhKcnpvS2JkOEdxM0JOVUtyYk1XTnN6LS04RENFY1BjNDN1TzBTOFRFT25UR1hwZ2diV1FTNlp0OE81NkFLRUpGREZwNlNPc1h6dEQ4RDF4aHZ6WTJiRnpkUWU4M0diV0dFb2RZaEM2b19RdHotWkdpN3dzbEx4ZnhIel9tNkd2dEUzUWUwSGlZUHJValJFMW56LTZOWENnRnZR?oc=5",
+      "source_publisher": "مصرف الإمارات المركزي",
+      "published_at": "2026-02-25T08:00:00+00:00",
+      "published_date": "2026-02-25",
+      "categories": [
+        "Cloud, Outsourcing & Third-Party"
+      ],
+      "matched_keywords": [
+        "cloud"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "47923a9545852795",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "FinTech - ADGM",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83cDY4TzJ6NjNRazAzSDUxSEs3ejMyUnRIcGZfaklWdUUxcFdEOEFaeExmaWQxRE9mRXM3RlVBN3prNUR0ZmRVU3lpQ2MtYXpxRG05aGp3?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2026-02-17T00:30:44+00:00",
+      "published_date": "2026-02-17",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "e6b494161708bab6",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Digital Assets",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82OUJrM1VKRnN6cmxnZHpYdTBUY0hMTVpSLWZ0cWY5MkNfZEpNUWJBNFJUSnhSMEVFSkxRdFVRcTFmd2ZRMEMzWVIwNWdQZG45b0dLZzVzU2l3WW80MWtz?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2026-02-16T11:38:52+00:00",
+      "published_date": "2026-02-16",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "853a7a26fdc87860",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Payment system infographics - December 2025(Report)",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGw5Ql9FRnRLUDJidF9hX2NINEtXeDk1N3VVVTBaT2hsdmFoZXlCSzVKN0laWmhFQzJDUGhaVmo4R2JscktZbWVJLVNZeXAyQWhHa3FIM2d3WURJWkMxQTZMSzJybjV6QjNFNk02bl9fTzBGM1BmaTZhZl9OM1F4ZXhmUnVrOEZVOEU0SE9TRzNNV0RiSncwcVh0VQ?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2026-02-01T02:09:19+00:00",
+      "published_date": "2026-02-01",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "c8e175b2f0369ef9",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "DFSA to host webinar on updated Crypto Token framework and DIFC’s digital assets ecosystem",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTDZ3TWRsZUhwYi1sY3RQTjVpZGNjYlM3emJUWFdjNXlNTkVvcGxVUHNoT1Y3cUhnVXJTOXo1bDNfcDNGMTBLazdOVXlvWUc1dmJVa2daUjg4TW5sdVY5d3VTWXI3Y0tTUFcwRXJnd1oxZWp3cHFyQkVxSEprZGRsLTRuRVN4MHpORlRYUFRfRjUzRDlIaUI4TDlJTzQ3VEFHaU01U1JUeEl0UmYz?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2026-01-13T08:00:00+00:00",
+      "published_date": "2026-01-13",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "e5f01886213a74d1",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "THE INDEPENDENT REGULATOR OF FINANCIAL SERVICES | Crypto Token Regulation",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1TNEdHWUtMeTBSbTMxR2pKUHpJQ1lIRkVMTDZoZzgyS2VFSk5jYTZuaXVIdXd3UmMwOUl2bDdEQQ?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2026-01-12T08:00:00+00:00",
+      "published_date": "2026-01-12",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f03f36040438d1de",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "The DFSA implements major updates to Crypto Token Regulatory Framework, enhancing market integrity and supporting innovation in DIFC | DFSA | THE INDEPENDENT REGULATOR OF FINANCIAL SERVICES",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObnV2Nm9wdXBDeDRyVE0xWVh2THQzNWNaVTIyd2pneW5GbHVHMVZDNmZ1amtiLXAtMVFseklEUTYySl9hRk15LXhybGxHSVU3cjFzei1BR1JFQmVraG1YWGNvenZXcE9BbThkczNrUFIyYWg2MFBDZVpOY3NwYnRFMWJmczYyb3VnTThpaGNqWW5RY3dOamlEVHMwZlpFMG1WelFsbk1LSkF3UWFQLTNiQzB5VmVHNElmTG5HTjhPWWNQSGZzdEJ0SjdwcG94ZjdUbTJwZ1FPTHB6YTVoc3Vv?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2026-01-12T08:00:00+00:00",
+      "published_date": "2026-01-12",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "387ed9e4c3fbae00",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Artificial Intelligence Framework for Banking Sector in Jordan",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDJGLWV6UmNBVzlrci1YMXV1VG1qSXYycDVMX1NmTTh1WHBaNFM1SFhCYUlJS2c2Q3Q1ZmtLaWx6RjN1X05seG1RMV9ibklxaElueWZ0bm4yMl9GUUY2TVFpR3dteVlHSHloaEpfZmoxRGMyUEJCQkw1c1VwUDQ5cWJHcnVHME9KOThZUnhIQQ?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2026-01-05T00:03:23+00:00",
+      "published_date": "2026-01-05",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "4c78495fffed55dc",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Circular to: All Banks Operating in the Kingdom Electronic Payment and Money Transfer Companies Payment Service Providers Partic",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WaUMtWWFZY3RXeWdUeHZIQWpnaDc0QlFCekpDVldCNDZQMnVxTU14cERmTV9FNFAxSDdKNnhRWTN6OUMtQTJrTnpHREJzTk95a0FIYnRFcHpWU1c0aURSY1dudGlmWl9FRkx0QjNZYWViNHJlM2dHdXYtOE4?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2025-12-19T05:51:24+00:00",
+      "published_date": "2025-12-19",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "c4b1dfb9d1b38ae6",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Payment system infographics -AR November 2025(Report)[39]",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdlZ5R2NyclphUTVqY2ZNZV8xQ0hKLWtCTUFLTUtIZzFMV1h3OGNLb09GeUNoaGk1RXJKV2NmY05DdTJZV0llTEM2NUhUTkxxdkpJZzJsYVZmUmRjVEFVWmk4dEhmWUZIWmlqaGp5VUFLdlFCS1cxai1zbExOVWJKRjhxdTRGMk9NNVJfcV9ZTFd1VWZQdmI2YnhPMU9oMWh2bjZHZXpwNE1BZXNf?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-12-16T23:24:02+00:00",
+      "published_date": "2025-12-16",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "4dca505c8f34ee51",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "DFSA issues updated rules on the regulation of Crypto Tokens in the DIFC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWRtQTdId0p5bXZpWENLZXRaN2gyTjF3b1FhM1pSLXBTTWd5N0Q3eHJ1ZlpueGZVMzdldVR2RjQ1S2FRbE9PbXl2SE5xeWt0SDdXQUNocWtJRXpxeVlrejJuelo0andTVlZGaTdoUFNFM3ZiWXBrM0pHY0JLT00zNDE1aFFEaVU?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-12-15T08:00:00+00:00",
+      "published_date": "2025-12-15",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "04b5366f3d903709",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Payment system infographics - April 2025-V1",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkRZWE9yVVNBSFNIZFZueFR3SGxtdHdoVENGVUFDY0NBdkVwU0lFS0RNaFpiT2lYb3p4bDZTQ2J6LVpIdmt5cmRKN0lkWkVPZWZjQjFEdEtoTEdHd2wyRlRMNEdOYTQ4ejhlcEgzbVdTLVJBOVhMOFpaZ0Q2Y2NjUGV0b0NqU1hISVZfaUVJZ3VSVEdl?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-12-11T17:23:38+00:00",
+      "published_date": "2025-12-11",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "913d1f0b6011ca38",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "ADGM FSRA Presents Key Enhancements to its Digital Assets Framework at Abu Dhabi Finance Week 2025",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVE1kR2xyc3NQTFRydGxPZHUtR19XdTIwQWNsVVZmeGpiMENpaXVnRHNNZlVYN3ZVT19HQjJWN1hpaWtIbXpYczBsTC1Jc2lCRkVJY1EtTUhSSE4tdlJyVUJoQVA3ZXdqM2xuM0FLLXhmNHQ3eWQ2R0hBZUhRVGNiZTdOYVljdjlacVBXaGNuTTU3clhLUHAzUDRVWms0WERXbk9MY21ZdWxIRGhGamt2WlhoRk9meEZfTWh4R3BqblNBS2JtcDVWUTFMLUVNY25MbDIyOEdB?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2025-12-10T08:00:00+00:00",
+      "published_date": "2025-12-10",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "1d39e9983e11356a",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Binance Becomes First Crypto Exchange To Secure a Global License Under ADGM Framework, Setting a New Standard in Digital-Asset Regulation",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcTRpYVoxMWZFYkF0X3VNMEhLdHBoY1Z4ZTRZQWloeWZrSVFuQ3JKZmVjYUswUmFaN3E1Z1lBTlBVdUhiVW1pYWxxZVFlNkNCa1pxal9NSzViR1dHM3UtR2dVcHlxVGZqTjdsQmFpVlR6LVE3RW9EcEZJbWpNR1BwUnNkNVMwM2l1LXpTSW9zbGlNYW1IbXFUZUtFRHo5WC1aaGwyQVhxVS1VYkFESzg1VEJwd18zeFZZV25HQXdwWXBDUlNYMklCLTd3S2ZrdXJ6bXotUjd2azlxdUJzbTV1b2ZPY2RLZkZnRjVNQ1hBNTN4VlF1Mms1OXdsSkIwMWFvenAxdXJsMVc?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2025-12-08T08:00:00+00:00",
+      "published_date": "2025-12-08",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "55f6b8ff619c2715",
+      "source_id": "cbk",
+      "regulator": "CBK",
+      "authority": "Central Bank of Kuwait",
+      "jurisdiction": "Kuwait",
+      "title": "CBK Launches the Cyber & Operational Resilience Framework for Local Banks and Financial Institutions",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQM0VtenR1RE4yYldQcVMtTlViREF4TUQ0TGNybXhOUmhiODh2WHcxMGU5MVV3Skg2TXE0ZmlZMG5QdF9wckpVY2ZoQzA2QVU3YXAzSDhnaDlXMDl5c0t5MkRrVm1KT3lTRlpCbWJ5ZENDRWpLOWFEX2UwRUFYS0U1WEhuRXM2bzhzRVUyNGRNTXZXTFloaG03bDQzNldEaTBmTnpnX0xJcWIxR2dQMDVqSFFNMXFWd3NGV3dJVkc1enQwYmZyUko3Yndzemt4a0REZ0hKRFdRU2NzNVhXbnBWY0RoQV9Qa2lrZENzT19WVHJlUEhPV0NBQ0dZdVdSZ2oyTXpMN1JudUt2bFE?oc=5",
+      "source_publisher": "بنك الكويت المركزي",
+      "published_at": "2025-12-03T08:00:00+00:00",
+      "published_date": "2025-12-03",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "operational resilience"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "78b5dbf5ff51d1f5",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Payment system infographics - October 2025(Report)",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZi1VTERqb2ZRbGdNSEVfOFZOUXdkWmdudFhKQVlhN2syUUtoZXJFNVd1dS1Wbm51QkdmSGREOHgtOXdxaEtoTUJLNWZ4LTNuVTBvYVBhVlNiYWNkMjAzemJmdzdnN2xlRVhkVlRHMi1RenR6bC1PWUdnY0VSdHQ3RE1vaXdrd05XZDBBenA3YWZpOXB4alNBNkd2MmowYWVGNFE?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-11-25T16:07:43+00:00",
+      "published_date": "2025-11-25",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "2eac8d7ee6f7685d",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "CBB Governor: AI is Reshaping the Future of Cross-Border Payments with Greater Speed, Efficiency and Security",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQX2kzeWxZUmdzbTlucEZSLUNjR1RiMVdTZHpRVnlDSVpKMUgxcEdmcXB5U2dSbHRfSG9hWWhGbnFIOWswS2I3T0VtcmhOcDNwTjlmcHo5RFQwbGEwckhJMnU2ZDJ6c29WS0NvaUo4UG9MRl9pSHNkRmd1M1BjRTVxbXlia0lpVERDZldlMG10YldUMk5HaTg4Q0V0NVBuaTN3dC14R3NncnY1ZllhczlaYkZMaVEtZ2U4dVhGRTdMMGJ3R3ZTVzV2ZjZ1bk96eV80MHdUSW5Cbm1DSktf?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2025-11-23T08:00:00+00:00",
+      "published_date": "2025-11-23",
+      "categories": [
+        "AI & Data",
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "AI",
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f36583693ce7dfa2",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Kristal.AI Middle East Limited",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOelRjUFlhR1EzbDNWa1d3NllyWE9pQ19JUDJ3SUlkSDFKbC13M0xjZnd0MGdKenp6SHZMNWJaSklkdTlEdGFaRU9MUFRoQTR4MUdVclMxaHpVUmpWSnVKaWZRUVJIblJ4NGJDbnZrb25qQURVeDRGSVFZMVFDdEZOa0Q5NGlXZ0R1MW1CSERkRDJhajl2MEw1TThPbTRLV0ZmcThJ?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2025-11-23T06:12:47+00:00",
+      "published_date": "2025-11-23",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "e8adc8d11a378540",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "DFSA hosts 2025 Annual Outreach for over 500 industry leaders – addressing governance, AI oversight, and compliance as the DIFC’s financial services ecosystem continues to grow and expand",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTERmUDBMQXhuSkxTZlB2WGVNdHhPRklpbFlhbnl4Q3R4bWY5ZkVHcVFLOUgtT3FJbDZPTS1JN3hhTXdzR2VQMmdxbWg5STR3ZDdoYVkxRC1mU0NIMVZLMnJXSTFRZGR3X19zQUpMc2d2VktsdXRHNDM2eVZyWHJ3d2hYZTJjcUY1Z250Zl9ER21VWko2eWtEaHNtckVzVnNlVFJQdFJOc2ROY2Y4aW9wZF83ZWVCaTVJbExud2dsWGh5SFdUdXVSVUpnNmtWODJlbW1LVzU2aEltcnktMEctaEVhUnhJYnJR?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-11-19T08:00:00+00:00",
+      "published_date": "2025-11-19",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "4a55ef5c179251ab",
+      "source_id": "cbe",
+      "regulator": "CBE",
+      "authority": "Central Bank of Egypt",
+      "jurisdiction": "Egypt",
+      "title": "Central Bank of Egypt Participates in the 12th Edition of the Digital Payments, Financial Inclusion, and Digital Banking (PAFIX) International Conference and Exhibition",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN3lfOGpKbk03WTQtLXozX1J5RU1jZEY5Zm1SVlpkeFhYb1FzZkxHQlRiZHFwb2YtTkUyalJsaGpsLU01Z2xYaktfRWh2azd4VTd3dFZmNDNJNXR2ejlVUlhYSjN6cFAtQzdPelc2Y2hRTmZ5cmVsVS1TUlU3NXVUd3pB?oc=5",
+      "source_publisher": "البنك المركزي المصري",
+      "published_at": "2025-11-16T08:00:00+00:00",
+      "published_date": "2025-11-16",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "digital banking",
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "d82b4bbdf8c00f70",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "THE INDEPENDENT REGULATOR OF FINANCIAL SERVICES | New DFSA AI survey: Generative AI adoption has nearly tripled within the DIFC in last 12 months as governance continues to develop",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVWFOcjNBWGlrVHFFSXFzbmNKb1J0NHNIc2k4dEo0RFI1b0c2Tkx5V2ZSZ242aFJsaG0tbDBHVEloVUFTQm9OVll5MXpnUVktd0pCcHpMVDhmbDBTX2pCdC1ZeUlyMjZlN05icXE1VDA2N1hZM0lnMy1hS0VlR2ZGdzZRMDBmT21oc2EwbEZsOFM5ZjRsZDZWVnJmUVU4OEhYb1NCWmtCVUVKb0d2bHZmOW5zZjd4cDdoZXVXb0gyQ1BmNWNNdGV2X2ZZRjQtLUF5SUdfTUwtVTg?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-11-12T08:00:00+00:00",
+      "published_date": "2025-11-12",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "AI",
+        "AI governance/adoption"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "9329cb132a9f1654",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "The BENEFIT Company and NIPL Partner to Link Instant Payment Systems Under Supervision of CBB and RBI",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd2dJdWVhWmdsbVBjZFJJWDcxdFpCZ0FKb3NBN0hQc2NrRkg3QnVXdmNmN1JrNDR4NVQ3NkVmcFVIV2hxZnNjRXdIM05GemJSeHFKYkN4SFBlSnBBb0xzcU1jejRVWnVONnZQRXRQdFpBMEhjOXZubkdtSVEyNHBhNjJfZGlnTS1vd0VDUExSNzhEY0dzZ1AxdW93RTF4cmhzS0NKQkZtS21FU0xqQTVPRHVPdVFLVkp0Wm5rdWhOdXFGN2V3dTVkcXl0andseHdsaURidA?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2025-11-04T08:00:00+00:00",
+      "published_date": "2025-11-04",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "524ea8284d871775",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "THE INDEPENDENT REGULATOR OF FINANCIAL SERVICES | Cyber Security and Resilience",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pRGkxYzFqdUV6cjBTc1VVeUE4YU44dV96UEZFVHNPTGw1MmtpeEdHQldBaTdtRDJ0aVNaU1FtbDJpRFNONkVkUkNBbU11STRaaEN1cnZLdVMxMUNoSGc?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-11-03T14:07:07+00:00",
+      "published_date": "2025-11-03",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "19adc5dc9b7c99a0",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "The DFSA publishes summary of Consultation Paper 168 – Enhancements to the Regulation of Crypto Tokens",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhoNVpTUUhialJucjJvcTVyTXlHaFNvWnVkZWUwaVdHYjQ4cGJCWGhvS2V1ejNsWHZnTGNEUzMxVFdiTVNqblRRWlEzNFZtcnNXT2hjaGRyV2pxM2QwbGp2RzItQVNESHhiSU8wYkR0M1kxMC14MHp1b2s1NzJqVGFYWEtqSXEzdGFxLVdQcWpvTEpFcnBWMUVYaE9iZ2ZnZ042WXVWVHVXVkVl?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-10-21T07:00:00+00:00",
+      "published_date": "2025-10-21",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "aeb95673ca8b752d",
+      "source_id": "cbk",
+      "regulator": "CBK",
+      "authority": "Central Bank of Kuwait",
+      "jurisdiction": "Kuwait",
+      "title": "Imposing a penalty on a e-Payment Service Provider Subject to the Supervision of the Central Bank of Kuwait",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrY3ZtemxnVGVSeVlwZzVaQUxhVWFta2ZKM2pRc1JaTk1TT2FTbXVjT2VrLWlGTlliUE00MzI2OHNKMnpwQzhIdW9JZVliZDhpT29XZTRpbXQ1ZlRaTHhpQ1RBcFYzY0JqTUlkT05Tai15Rll5S2dtOWRhYV9GUkU?oc=5",
+      "source_publisher": "بنك الكويت المركزي",
+      "published_at": "2025-10-13T07:00:00+00:00",
+      "published_date": "2025-10-13",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "a1ac991837acb2dd",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "FSRA of ADGM Publishes Proposed Regulatory Framework for the Staking of Virtual Assets",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcE1odnBSTmRHQXM1LUhQZ1FVWmxIYnNOZGFDdkFjbnRNR0ZzLTM0NXdpb2ZfRkFRamdnTWtXcFozcC1KdWNqZDZBTTRIeExqbm5PWnVweVk1UVIyX1lMWDZidVNBMEpfT0tZOVMxcmZVX2lWZm9BaGVPcE4xNklPMHc0cTFuaDZsMGtVVUdfMUU3SGRIckFCUzFZTWlLbWpQWVF2YzBWaw?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2025-09-30T07:00:00+00:00",
+      "published_date": "2025-09-30",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "61c36b40af5c6170",
+      "source_id": "cbe",
+      "regulator": "CBE",
+      "authority": "Central Bank of Egypt",
+      "jurisdiction": "Egypt",
+      "title": "Central Bank of Egypt Issues Governance and Internal Control Regulations, along with Fit and Proper Criteria for Key Officials of Payment System Operators and Payment Service Providers",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWFkVUg5ai1vTjZkeUNsN0hoTnM4dVExQnY1ZkhfQ1VGSmNsTk5fR3Mxd3JBWkhycGVYZXVvcjV3TjlxVkFXM1ZVYXdaLVMwOGJKQUVtS3k3T3pWVE9wc3RHSFZNcEM4ZnAwUWJkZk82TjZuQUdPd2l2Q1lCOEZodXdoY3dHOWJ2SkllS1BlM056OUp2QnNZYjZBb2lSSlFhdjZ1MU1QcDJHVTNiZjZKSzZWLTlPQjNEQUZtVQ?oc=5",
+      "source_publisher": "البنك المركزي المصري",
+      "published_at": "2025-09-01T07:00:00+00:00",
+      "published_date": "2025-09-01",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "196414a1ae7c000c",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Electronic Payments And Settlements Systems 2",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb0NtUU50b1VsZ1hBNlRndVFDRWhTMVZnQnBpS2Q3X1ZrblRfbEsxbFpiVl9fUExmd2hlN01VSzFqYjlTQU9JZzVsbnpTYU9vZ1RjUW5GZU83OENKSXUxNlg5QUhuYjdrNHIxNzlPR1FrM0lSU1R4clRYUURxeTFfMUFjcmc?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-08-11T02:49:04+00:00",
+      "published_date": "2025-08-11",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "99b169ad24cbe966",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "ADGM’s FSRA Issues Cyber Risk Management Framework",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHFGTXBwemRiU19RMktiakZJcG8tb3EtY3p4dDN5R0FNLVhmTm1kcmZnSGpGT3VPVE93SFpSR2RoWjlQeTNXZS1udTBybEtfd2ZObXR0c3JXRnBWSXV1THAxaWFfcUMyVW1RSW8tVUxBZWE4ZlVDTTI3OWpQRXRlSVRZaTdvSW83ZXR0TUpwR0szRzdl?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2025-07-29T07:00:00+00:00",
+      "published_date": "2025-07-29",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "40167db2963c32cf",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Payment system infographics - June 2025",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYlREb29tcUFOMmphRG9CamlmUzdzZ2h2UnFvM2JNY1haOWxMSGYtVW50MEtPbzVKbmMwa3h0dFczMnRSTjVaZ3dRRjdwYXpRaVZfWHRNNHVyRi1xV0FVYnJFRjdpdlVPQ3pWX1ZNZjZoNXFHNWFaZVVEc09PTTF5ZXRKczVNNWlKZlRMOTByUGtNU0lDcU9Vc0F6MGxDVzNNU0E?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-07-28T22:01:19+00:00",
+      "published_date": "2025-07-28",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "e53932241eb5a8fc",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Open Finance Regulation",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UeEt4Ym1yMmROODNYZFV0ZWFnZjhQRWQ1X004N1VvM2lXWjVPYjd6VzBTMWFsRUUxcEE0bktmSHNaTEpRNVItUUs0T25ibkFUQnB1YXN2R1h0aWFBbVJZMXJMejRCdzcwZm1wSVByR1JaVThNWjVrRA?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2025-07-10T07:00:00+00:00",
+      "published_date": "2025-07-10",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "open banking/finance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "61c09e91b4579b7b",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Financial Instruments and Payment Systems Sector",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbEgweV9UN3VpbU56MzZISC1KYU11QWVISlN1cWo0aTl3MkFIU0F6bngxSE5WTTlRX1RlajdQelRteXpzUlJNSGdON0piV3lwZHRqNElEdTRNSmdTbWlJOHlBTHAtbmd5eDhwRFR5dEtGWHpsMHp5NXZIVkVMNXJKekdvcFgyTG95ekctc1hWbVZVdlZHLWl4V1NIRnBfOUxxTzB1bjRVdTJMMWhwUlBJa0N1djJmTWsxVXQ4RkJCejg?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-07-08T23:01:19+00:00",
+      "published_date": "2025-07-08",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "fd42541135336ae7",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Qatar Central Bank Governor Meets with Scale AI Global Head of Growth",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWWm5kbmJCTWh4T1VXdXhrb1FXZTktcHpEeEs5V01Zdy16ZzJKYm5mek9pSVZTVlpzTlV0bWFHUWZLOFlHWUk0MkxfVV9VX0FiX3VCQUxUaXJBNl83WGVr?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-07-07T18:20:31+00:00",
+      "published_date": "2025-07-07",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b2a64f8d3259dc33",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Financial Technology",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xR0s3NV9Hb3VqOFVjeWR5RGJhTENXOGMwMzl4WGlDUUREZGFPQ0c3TGY5NV80V0RDU1NtdlNpYTFocEpYT21USkJpZmVrWnRzQlBCS21xZ3lTTVJSLWQzRF9ub2NqQ0E?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-07-04T23:23:06+00:00",
+      "published_date": "2025-07-04",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "916f9f8ba813f9a6",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "The National Awareness Campaign for Information Security",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNktHMHZ1b291LTNuU19PYThvWlpzTjNHaDVnNzBFc2phM3RJMjVxTTRVUWIwbEZWdVdfY2RaM3JpNWQ1U29jeXBIeFlqWFNlZURUSDM5bWM5WV9LTTJsWnhSbFNid3RzY3NaVi1lMkhOdWUzQ2JCQ29rTDB3THV6eWpzZ2xpOEMwbG9zRnB1czJ3eVU3OEIwZQ?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-07-02T01:36:13+00:00",
+      "published_date": "2025-07-02",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "information security"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "275c8256f1b2e747",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "New DFSA report explores regulatory insights into cybersecurity, Artificial Intelligence, and quantum risks",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZEZZcmd1Q0diSk1xTUxaM3FKQlVBRk1WRHltOFlZNVdsSmp0c2gxVDVYTzhFaFZKbVJ6aGhtWVMwZDVkalNpWTZzYkd4Qkk5cC1qQWxlWnB5dkoxd0NDUGFwbmlXWnR0R09QTGtPQ3d1QnhYSk9yamdzalBGZl8tcmR2Vzd6SENndE8xcVNjaktJaHFmNEI0VkxLclprTmJYUVJuWmlMeEdEV1RHd1dsdDk1QXBLRV9CSkhrV19YcjNFbms?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-06-30T07:00:00+00:00",
+      "published_date": "2025-06-30",
+      "categories": [
+        "AI & Data",
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "artificial intelligence",
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f514d479413d8aa7",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Distributed Ledger Technology (DLT) Guideline",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55REdIQno1WVY4Y2lOWGdza092amt4VXFFYTltdFlZZFJvdk44Z1NxVXJYeHZNOGZYUUhrTHUzSDRmSHRBQS1aY2NrUEp0X01nYWtmX29vRmFvdw?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-06-29T09:57:45+00:00",
+      "published_date": "2025-06-29",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization",
+        "CBDC/DLT/VASP"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "fead28a876575b76",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "The DFSA begins engagement with firms selected for its Tokenisation Regulatory Sandbox, reinforcing its commitment to responsible innovation in the DIFC",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZDdFdlkzWE02V1BYRzVYQzlYNFB1QzZ6WGV3Wmt3bHhWVnljbHZmSEloVWJqcVF6MndtSGdhR0FFeklVMGVSMjdwcGU5NEgwMDZhOGFtN3o5UGRYeWVrRFBIc2lQZ2RwVS1rMWhXN0Z6SlJHSU05TjRva0djQm5ueEVOWXItSFhjX29NOE9fdTdYVm1xNXNmWk1kN2ttWjVZS0x1OXg1V0NTVFFwQ19PRDFTcERWdWNldGQ1bXQ2VUk4NUhOdWNSRTVNNGhvdl9iSUNXNEtudmNHdzktSjZZenJpUlIxNlpp?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-06-16T07:00:00+00:00",
+      "published_date": "2025-06-16",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "regulatory sandbox",
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "ab8a5023bb7470bb",
+      "source_id": "cbe",
+      "regulator": "CBE",
+      "authority": "Central Bank of Egypt",
+      "jurisdiction": "Egypt",
+      "title": "Deputy Governor of the Central Bank of Egypt witnessed the Ceremony for Assigning the Management of the “Nclude” FinTech Fund to DPI",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDdXZHluWmZVMVlBQTQ4djl6dm4xUFEzRk1kY1ZFT1VTWGNyRlQwblN2a09ubHdTZ2dGZlJNdHJiX1N6LTEwZUJsZk9Qbm1oYVFMa28yeHpnQTgtVXhWZm9LVmJXYWNiWXd2aERLMzdMWm4zdEhCQl9aN1c3SHlDa1Utd3dpbnZXbVlHY1V0cHRReTNqbjRn?oc=5",
+      "source_publisher": "البنك المركزي المصري",
+      "published_at": "2025-06-12T07:00:00+00:00",
+      "published_date": "2025-06-12",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "7be52368e0518050",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "ADGM FSRA implements amendments to its Digital Asset Regulatory Framework",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVB2anczaDZJS3ZCbl9tdEdjdVd1MXNBeDE1MVAxbjZSeTRFcUYtcVBqUDgwelBwMS13T2ZLSEJPb3NXYk5TclBzRVBBR2ptZVZ2VHJmWXdaTGY0TDd1ZldqcHVVNXBUUF9Nb0txT3g2WTl1LUJfbGliUlBjVHh0Ti03QmRkMEtaX0ItUVVOY0h3Tk9ESWNrWl91STNUMlZjNU9ueGdtaF9feU90N1pvM1RqME4?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2025-06-10T07:00:00+00:00",
+      "published_date": "2025-06-10",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "48e8c40825ae7263",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "THE INDEPENDENT REGULATOR OF FINANCIAL SERVICES | 2025 Artificial Intelligence Survey",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1dQUDk3UU55UzVFeDQxVm45S1p5RXhDVUFJeEM0cWtxNlZGU3VtUE5KbDltLWF1MlFhazJCQnRwSHU1Q0xmUUpIeWlQNjJ5QVB2VzBoU1BsUXNEcEM1MXA0YW1jQTdaS2t0ak9JQ0VCNEdFb3dJZXg1UzJWNjRqbjUzU2ZmMzMxTWNmME9RZXpVS01FclR0c2daLTBlNHR0d2tkamE2a0pMRTBBTmdz?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-06-06T18:44:18+00:00",
+      "published_date": "2025-06-06",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b5dfb05c4427a4ce",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "The DFSA brings 18 Authorities together to discuss AI and cybersecurity risks at inaugural Regulatory College during Dubai FinTech Summit 2025",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQT1J0bjVQbHdwdk02U3A3UEF5MGFEdGpncHlBUi1JT1VVZGcza1ZEU3cxQlJmZ1h4RlVSUWpTbjdTV1dWc2VDR1FPR1dTd2Z0dWd6dUFpMDlzb2VQUmtuZlFXNVlBcEo2LTFYTUZEYkVkZjlTWUtSR1AwajlyQzRqVEdDcmM2YzlPelRhT1pjaFhQekFueGR0Q29ZNU9OWUUyT2lEN21aYVFYSUFrMEd6RmtoM05pT2hCamh2NzBxWmNXVFBaNjdkZUhZbFRVN0M3amcwcUdDUV9sbUlkZV95eU1ZMVc3dmM?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-05-13T07:00:00+00:00",
+      "published_date": "2025-05-13",
+      "categories": [
+        "AI & Data",
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "AI",
+        "cybersecurity",
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "6dffcb7c228b2a3a",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "THE INDEPENDENT REGULATOR OF FINANCIAL SERVICES | DFSA’s inaugural tokenisation regulatory sandbox attracts expression of interest from close to 100 firms, marking major milestone in DIFC’s fintech development",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcHlGSW10ekFmTXRhWGtZQzNBZGxYYlJfeE05aEQ4QUlsenlkbmRrV1NXcjlJYWo5ZldJNWREUGNGOHVta2k1WDhPNW56Rl82d3NNVjIxcGowX0lvaE50LVdURGFuSU8wOU5IME5pdE1XdGdCTDR6TFBmVlpiTkFXdEpQOEJRWUhpbDRqejFFUlY3Yk1ZMUlwWDk1dnFFQmFDWVVCNkpKc2lWN1dtUXhBMm1iaEpBNzdITHkydEUxYVVUSGlmd1ZGRHc1ZG9UekI2LVJRUEl6OUNNTVo5UnBFRTVNWUFPQUpq?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-05-12T07:00:00+00:00",
+      "published_date": "2025-05-12",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech",
+        "regulatory sandbox",
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "af332be8f2d4a458",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "A Machine Learning Approach to Nowcasting GDP with Limited Data Span: The Case of Jordan",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNS1Y1Y3NJZDdaai1oMEpxam9NYTczS2J0UlVwdF90UHZaZTNhU0MwNG00ZUplazRsUjcyU2tlQ0Zxa2g3WVpOOTJmamxrNjJlcDFzTjNpWm1fd085bHZ0Q2hCeGl6bDhWTl9IQ3FHNnBwbUdBNE5tZTV3NVVCT1hCdV9xVjkzUXRCMVBwUUprc0IwSDdSSThKbk1QR2h6U2FuSmNvcFBUZUc4R3N1aUJpOUdsTnhnLVJJTW05RHJyVGFXLVNqUGY4bE85bGUweXdmMFJiZXdsNTRjTGpQUEM1Ykh0SWdDU0Q3bEhDWVZn?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2025-05-08T06:47:16+00:00",
+      "published_date": "2025-05-08",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "machine learning"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "c8f0f5903d72dc48",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Payment system - February-V2-Eng",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLTNsdjhPVnFpYjRJRllQb2RPSjgza3JvZExyejJZNEk4MlBwNXFCV1Q0UjlGZ0NXbTVCYTdKRC1GaXhTNWR2bzFNVFNfaDl4UFhXSURZZ0Qwa3A2T0xhUFNPWlNMSlhDYWdzcGtZcVZ2UEFwOFViWFJNSkFyN1pKZEh4UEdkVmg5RWlBd1djcUdnMlk?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-05-05T02:55:04+00:00",
+      "published_date": "2025-05-05",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b118abd55992d617",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Payment Systems Statistics",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yVFMyN19DS0hESVZwbHVWbDRSVVRzSTQxUTR3SmRmanU3aWwyVFYteVhpaHI4cFYyUkdkZHZuUXpkTk9GRzJGMXJVM1hINzN5ZGZ4eTYzano4R2JIc2RuNVd6dER3Sng3dFpkSWlR?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-05-05T01:01:02+00:00",
+      "published_date": "2025-05-05",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "696b7e219662e6f4",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "The DFSA launches Innovation Testing Licence explainer guide to boost innovation in the DIFC",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbTROb0Jla0x2dm1pMmZNa2Q0OXBmRE5XdlpHRnZZYThhSHZoTUNSUEptVmpoWnF3VWxOM0hrbEJ5Q1NFQ2RiX1QxR1Z6MUJPNWxfVzBrVTFkSnV4bnYtLUxQa1RlTDNxOXpjSGpONHJDRmhDS0xfdnNKUzBSU1dTNGgzT2RSaHRsUUwxTUZTdlpGRVlUNFJVQkhxTUZ2ZVFOWmY1S2VR?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-05-01T07:00:00+00:00",
+      "published_date": "2025-05-01",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "regulatory sandbox"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "8ca19563ec7c7542",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Payment system - March",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjIzZnlWVVNuVDdPMDJaQmxEY054aUNIQ1BxT0JNbVM0NDE4NXNQMUZDdk5lODlfUV9KaEtDZW9CUkx2cFVhZll1aEFsa0JFZTk1NVBoSzIzTzNtRWFobms4QnhYV3F1WlpQWFM4dmRjTG9ZeXl6dnhvNGV5SG95ZHYyY1luQQ?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-04-23T18:26:17+00:00",
+      "published_date": "2025-04-23",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b07dac1fb7856aaf",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "DFSA to host webinar on navigating digital assets regulation in the DIFC",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbzMyMDM2VXc4TjRaSlpBYWNGQm1iRDNySjl6SUxyQWJURU5WcUFlWExWdlVheUxwd0JRWWlkLTl1R1dxeS1RVjJHbWgtbEdidXpXOG81cHVtdGlqZDd4OVdtTEhJWG81UVd2dE9pbktTMUR5SGhzbWdMakFiZlBOY1JzNHdEbWdEOHQ1dg?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-04-07T07:00:00+00:00",
+      "published_date": "2025-04-07",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "cc866b17266647fc",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "بسم هللا الرحمن الرحيم Circular to Electronic Payment and Money Transfer Companies Subject: Annual Report and",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkJLXzVZY1VzOGQyaGNYZl9MZUYxbXZlNGxFOWdYMmNyRFVGS2JQbzBKaWtIYTdocGE3R3d4a21IY1VpNlA4YXVNdU5yRG5QcjdZX2R0Z2RuekJ1U2FsLXVYNEo0dDA2LWtjdTJNVmM3M1Z3cWw4bkVhR1hDLVhCY3hBODVRdWlMX2NEMzRfajBGbHhCRUE?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2025-03-28T14:47:44+00:00",
+      "published_date": "2025-03-28",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "e2098a49ec817ace",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Cybersecurity Framework for Jordan Financial Sector",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zdEtmTXB5NDluQU9zWXduMzRHNEI0NGZTMzJBcVVMN1Y4ejdRblNqTTE3Q2hXR3ZQVG40SGJuZU96OU1YdG50VjAzeTJ0V2dzMEw0bjl6Nk5hRjE5UEx6U3NkTmUxS09CNFU0QlZB?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2025-02-11T21:08:17+00:00",
+      "published_date": "2025-02-11",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "a334a0e21404721d",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Cybersecurity Framework for the Financial Sector",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaU9DNHRvNUtTVy1lVEVjblNTS1JOVlhVZzYyZnFJX2hMSlAzMWF4Qkh1UXN3OXI2MVBnTG9TcDE2cDRUYnZEVnBaeEtyUldqUjdkVnF5ay1hOGpvbmNzZFEzQUh5dTRZZTRWcjdaTWROZDl3MzluS3drOTdWLUFsd0ctUFE3eTg?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2025-02-11T19:30:13+00:00",
+      "published_date": "2025-02-11",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "213fe536e3f499f1",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "Rules, Procedures and Instructions Regulating Saudi Payment Systems",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYVFzWHNXRzR6SklVYUdEM0l6UU9YZjdzYmFCNlNVNjVnRTctLV9IUXNCekQ5Y2ZYXzdIM2NEcUhQRmU3aTc4OUJMdUpvUzZibXBYZlVSQVZCNjRwNTBxakVjanhoWVEwbngzWHA4U1AyeDBKYWNSOG9uLVpkWEtsWWhKWnVaSUpFcUt3VFBqdTVrZUt2dmlFbUNmWHRjQlU?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2025-01-30T01:13:24+00:00",
+      "published_date": "2025-01-30",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "4ca8fc801f656e66",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "Information Technology Governance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUTlNFS3lzRlBReHZ1RnYzSnNDdHZ1YnZVZWRzOE1ZYlFpYVExTmZ1RUlyQnp6YjNkUzVGV1VXdlJiUm9tOW40N3NqOFE2ZWFKUjNNcmJLWjJwT3dNSjFsaENOWElIQlBtdEwwUDhZTVlDRW1xOEE?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2025-01-29T16:04:40+00:00",
+      "published_date": "2025-01-29",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "IT governance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "310dcc619c71d344",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "1.2 Definition of Information Technology Governance",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMW9WZURnYktsOVNORjBaMWNkUC1YSlhKTGFhaVdkUFlxdWFKOWF1UjdnWVJ4b0FxMzhLYlVISlZWLV9KeFVNUnppQURYQ3BvN1RnLWJTV2g2cjBHbF9zUF9SN3lPZ0lKd2R5YVI4UGdLSzNSdW93N2ZtOWl3QWFpNFNPNWFIUQ?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2025-01-29T14:59:07+00:00",
+      "published_date": "2025-01-29",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "IT governance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "0dec46910f53aa43",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "Data Privacy",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZcnQ4UF9ZdHg1eFZNNzNOcHNVU2VreEVrUTZyckxKRG5zSUhQdlB3NEF3ZHFRVG51NkxlUEVxemhKRWd4WXk3Z2tMN0k4OS1WejdYOGNyeDJvQQ?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2025-01-29T13:48:56+00:00",
+      "published_date": "2025-01-29",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "data protection"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "d6fe8d148b19671b",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "Article 23: Information Technology (IT) and Operational Requirements",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZGYyUDZNbExKNldxcG4tYXJkeklHYmh6bFJ5aTgzZk5uZmlNSElnOF9GU2lfWHR3VXlTYjY5a09xaVFWOTZoVGtYY3UweEd2UTU4TE8zWGk2cEVzMkdlcFdJd2tmSFhYdTM4ekdzMmx5ck44dTNaeDlMWldFV0QwSHRGOG5FWldQMnlyeFlVRWN3bDgxbGFETWl5TGVqZw?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2025-01-29T12:58:05+00:00",
+      "published_date": "2025-01-29",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "IT governance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "083df91e314275ac",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "2.4 Cyber Security Maturity Model",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSenctQXdyVGRhRWtrb0NMZlNCZUp1RXNuQUlKMVJGalV5UWpHTkVoSUNCQmJuMktJODlsYnVrVmJIeHkxamJOTEJuUml5SkRxWmVkX3lfWE9XZVh4QUQyMU0zTXpiWHZDcWhHOE12Mk5xY21T?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2025-01-29T12:23:15+00:00",
+      "published_date": "2025-01-29",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "c231408a8d105a70",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "2.12 Merchant Dispute Resolution for Prepaid Payment Services",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0hZWHVyeFpRS1ZuMUtMelE5cnpZd19YLUdKc3lYNGhfeVJybWtNVGhEcnRRVXIyczNpODdWRi14RXdhTG1FUk94SHdydGtNZE1kbV94bzdYV25hMENOc2Q1enZTXzU3dmJqUU9OTVZXSWE4bVNpc2RtcDRxbzh4ZllXdUVoeFpDcWxRME8tZi12dw?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2025-01-29T11:39:48+00:00",
+      "published_date": "2025-01-29",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "c0b700cb1ec53d7f",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "2-1-A Closed loop Prepaid Payment Services",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2UmxxMnhyNjItU1JGck1MaHdMdmc4ekVDMkhJNng5MkN0Q0ZFYnFaZHFLYkVCbFhRNkJob1pFbEpUUkdMOWRoelNQb3lyWHA2cmROR3ltT1BKaGstWVJRVWVEWExkN1lrZElIRldfZmF6LVBFSmhUQzZvWGg?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2025-01-29T11:37:57+00:00",
+      "published_date": "2025-01-29",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "9d7d21ccf51dd393",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "2.5.3 Monitoring of payment service activity",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBndE1jUGFPNGVjS2RlZS1wNzh4Y1RTRXJ2eFpSUFZZbDY1elNLQUlFeUNyX0I0ZzVOdmZOLTdXT3ZzRXBnYTJDQXZ4dmRqYjY2ZGJtdzdGTWdEWHp0Nnc3NFQtR0MzcjlNSWZhaUNPVk9WMWxKSDF2dFJUNA?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2025-01-29T11:37:06+00:00",
+      "published_date": "2025-01-29",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "d49ffd428a636d61",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "The DFSA co-leads report on consumer-facing AI’s transformative impact in financial services, offering key insights for global regulators",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0tudWx4dHgtc0lfbTUxelE3NmxVSU9YSGZtOTQ5R1pjYVBJR1h2QmtKdXBwOGdjMGdvQzczSFpWMXN3SjIyakpCUnl5WXV6V3dQQ1F6YmpnTzVDck9TR0VsQW80RmZYR0JSSGxwRUVfbTl1U3drTkc5UkFkS1FzX3FUcm9hS3dDcFVOZFVULTkxR2V4WkpWbjNHY0xjSHFKckZBR01zZUwyc3RPTHlkS3M1dDJxNHpvT1VNUU54cTdMWHZwMTM3NDNCTWtoNlYyNjNPbTc4a2p3TUtHS3F3?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2025-01-28T08:00:00+00:00",
+      "published_date": "2025-01-28",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "9c6791543bb0b27a",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Qatar Central Bank FinTech and Innovation Department Regulatory Sandbox Frequently Asked Questions (FAQ)",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TQVZuNlVvd094U19hajY3S0xZOWtvajFCTnR4dldQNUdadnhsNDRrVXhzbWJsY3FJa3NZSDAyMFJXNEhxbmtmMzlwQndPZFBfVkdVNGtFOUo4bm5CNzFsVkVqeG5XWmdkZFpxd21GSm1BRU9hUnh3ZmFYYTI?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2025-01-24T03:14:04+00:00",
+      "published_date": "2025-01-24",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech",
+        "regulatory sandbox"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "3ef47414d3d7c2a9",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "JO FINTECH Chaneel",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ieUJYTTBsbjVhTTF0d0dKTG8tQ0JxRm5LU29HaXRZWUZtWDZBVGZZVVRjRVQ4bGFZN0h2a3B0X2RXY1VLWjFnQng5RXp0ZG0zRExIVy03TmM1OXRRV2pj?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2025-01-14T04:54:05+00:00",
+      "published_date": "2025-01-14",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "d626133139d92450",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Digital Currency",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVM3cGhibFY3OG9xVVY0VHRETVpLcFJzcVJWcS1mMThUM2pWd051NnhQTndJQnFiQ1JfNUl5azJMdnNpVS1sRjI3R0tjX1AwZHV1aGVGOW9PajNnTXptT1FhWHhoWHJnYUNFWGh3TWt1LVdibkYzNTJQTTVRbXJjaHNiNVFBZHNOeEcyMlA3YkRWMDVieHc?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-12-27T00:07:16+00:00",
+      "published_date": "2024-12-27",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "CBDC"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "d9f2329dc09b4f4b",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "The FSRA of ADGM Grants IPA for Digital Assets DMA and OTC Trading to VersiFi",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ3ZnNVE5aGJ6SFk0d2RjQUYxd1J2Z1BPcTFfVS1VclpvbW9tRVVCdkQyeEc1NldNUEQyMXVzaEdORmRoZGFZdDFWbmI4cWdILS00d0kzZ3FscGV0ckFyNUlPY3FZazhXUktQbXJWaG8wYURsN2JFbnVCdy12M2Jlb0JhVURlUUNvYlRabS1fOFRkWW9tamNtVjJIMkFRSHhKX3RLaWRONmdjZzBaRVZLUFBNWkFhbG9GUWc?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2024-12-11T08:00:00+00:00",
+      "published_date": "2024-12-11",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "3e27468fabfbeba2",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "FSRA proposes amendments to its Digital Asset Regulatory Framework",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZEdfVzZGZjNsS3J1aFRpZTIyaU80QVAxYkVfNS1rMTlfM2hvaXBOOXhNNEdKcWFhbnU2bTg1XzRuTnpteFl4UkVsRl9uZVVwVGxKUi1nV3JlaXAzTXVLc2pIaV91OEMzZEdjZUhnYklyTE1Hd0NZc1k5YjBBdDRPdm9NZm9tRDE5Z1VXLU5qN2xnY01fc2hJLUJOOU14UVFMWUhEMG9KNm13VDQ?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2024-12-05T08:00:00+00:00",
+      "published_date": "2024-12-05",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "dc3e7e15bae70f84",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "FSRA introduces a regulatory framework to support the issuance of Fiat-Referenced Tokens in ADGM",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMm03eTRYT01LQ1daazYzdkRVUm80QTdMcUpENnRJU05Da3ltNmFMN2tzcmJST1U3OGFOTUNoR1N6NWdxb1dza0hJVEdiREVPWXlPUUlMcFhvQjRlR1psNDVzSUM2bUYxNkFYRlM4Z3VNRmttUmNNRi1udTRNVVBJcTJzdEFaSVFHbTFkT05wbmNBTDJoYXRNOG9sSDZYRVRRWnRBam9VNFI1bnFzVDJRY0NhS2gxdnZoYU5CY3FJM3VtSy1TSnFnc01PWWNsdGZmMzlN?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2024-12-05T08:00:00+00:00",
+      "published_date": "2024-12-05",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "2956a3d3e17186b0",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Financial Technology Supervision Management Department",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlRjWVZKdXNyaERLa2lPRHlxQ0xHclJ2VGxOZGhHS2xjTU45elJtTkhydm9DcmdYcTIyemF2U0F1Wl9nX0dCS1BkYXNFNFBQMmVzQmFnWDBhVkJLbVhjOURqa0ttQ1k0QW5GUGw2UDhDVF9tcDRabk1MNDN6dG44V1lNbk5QOVEwenAwV3ZsV19scm8?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-12-04T12:01:49+00:00",
+      "published_date": "2024-12-04",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "86e3c1ad74c62ad0",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Qatar Central Bank Issues the Regulatory Framework for Digital Banks",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PQ0d0cGlhcWdMajVtbGpUMTNTclNyZFRmeXFqWXdPS3pHQk9IeGNwUmRrT1F4MjhnR3d1c1Nta0lPSkpmU2Q0QXliLXZOT3Bnc0RjZTZ5OG9BWVVVaEFqVA?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-12-03T08:00:00+00:00",
+      "published_date": "2024-12-03",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "digital banking"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "6a47ae14f1bfe7a6",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Circular to Electronic Payment and Money Transfer Companies Subject: The Electronic Platform for Data Gathering and Analysis",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FNVFDcDVTcHIxVzBoaHdfOW9yVDBIT0Z2NnlfdzlBT0JtNHNrekM4UkJmblZjV193WlhUeTdiVEFqSzc3Zy1HSGFLbkF6TlRBeEo2cndjaXl2U1FXT2g2cUR2QVdqYlg0QWxiOXpTU3Q4Zw?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-12-03T07:49:23+00:00",
+      "published_date": "2024-12-03",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b1bafd5273147a20",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Circular to Electronic Payment and Money Transfer Companies/ Respectable Mobile Payment Service Providers",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqTHdVaGZKbHk0QTJNUzNBYkhtN3lEcllBVFo5SGlOSjBuaUtud0llOHJraVdJVUx6VUdCZEdUd3ppLS13OFIzODJxTjg1enZFWEs5TGFaWlhmZmxmekcxeUpiQUNLemk2ZzBrT200UzZsdw?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-12-03T07:22:07+00:00",
+      "published_date": "2024-12-03",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "746138d72eaf9c74",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "بسم هللا الرحمن الرحيم Circular to Electronic Payment and Money Transfer Companies After Greetings, Based on",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xVFpMNFFkaldnRVdqc0JwT1JiOThnZnZQUXdNdnZDVV81V0IzQjczN2xUU21jYXZ0aU0tOV9Id0RzNEd0VFluMnpybVJXWldMTzRtOGZ2dERXZFpWQmY4REJwRmVUX2tJbXRSX25fYUpSdw?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-12-03T06:41:18+00:00",
+      "published_date": "2024-12-03",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "3069e868d587e6f7",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "THE INDEPENDENT REGULATOR OF FINANCIAL SERVICES | Live from GITEX: DFSA and Moro Hub strengthen strategic partnership, reinforcing DFSA’s evolution in IT and cybersecurity operations",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYURWc3V3bGhjOHFyckJkSlB6Mi1ZX01JWE9ia2Via0U1MXE3TWhIN3lyUVNNR1UxNXRQSjZJVm5Hd1FFUUVmRnd1SExkN3FLTXJrbDJWa0kxTzZ0OTJYZjJJR0hxMzVJNjNTWnhWT0djdGthYklxY041M21NNnFyMmZJcGRQdHlWNzBTa1AyOGp6ZFpVQmtUSkRmNXp0bzNDX2VxUWNUM1ZkYk9wUlVSa2dHZTI3WjIxZWtmUEJfZEttNk1JMG1zM2gzZjV0VTZrMXdTUjB1QkZ2N3hTWXNR?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2024-10-16T07:00:00+00:00",
+      "published_date": "2024-10-16",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "5302276c637f855e",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Regulatory Framework of the Oversight and Supervision Policy on the National Payment System",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWlRHY3BZUDVRblhhNVpDZ0VkQ3E3ZzllZ3VRYnFuY2RRd0trakRoVEJZTmhWU21UQjhoTERPc0gzaEVpVXozakNTZVRIZnJRNnFoWlVHZDNWTzl3dzhHUUZsQmRHcFg4QjVpbVJaSFJaSzBMNDNpbmktY3R2Tml2OFZHOEhFVGI5cnJpUEZRWTluQQ?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-10-11T23:18:19+00:00",
+      "published_date": "2024-10-11",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "aaa636b11ce73ad6",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Article (42): Opening of Accounts and Maintaining Financial Balances in Digital Currency",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTDhlbzExTWFCMGhwZFVUOEgxX3AzdlV0dnZ0N1BjVkgtNnpCdG5PeWdrQnRPNnhRNEdVMlRvQ3hybUUwYU5SNlZDNy1INWk1aUYwSGR0enluSkZzTmZUbmMzQ2l1WlEyd2NaYkJMTC1VQ296ay1uT200V2ZJU0lSUmlLUEliQ1VKMU9HeWQ1Vk9IaWNBRXpMa2FDS0c5OGJSYW4xLTFQYnFiOW04RnNkbnZwazUtbmJFWDM5Q25vYmk?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2024-10-09T06:07:06+00:00",
+      "published_date": "2024-10-09",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "CBDC"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "98a8441d4deb34aa",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "CBB Supports Second Edition of Fintech Forward",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUUZjNUVRZWxFa3VYVnhiRkFOYkxlY29uZ1MzYTJHX1dQSHdjMEE3OTlKZk84WmkyekFReTZqdjhQaGtIeXhaQ283bE5RRDg5c0FpcWVvRGRia1k1b2FHcU0teWlSMk5TYVptV3ZNZ3RscFMtQmgwSG1ONzN3UFBhTEVOLUZaUl9DQjFR?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2024-10-02T07:00:00+00:00",
+      "published_date": "2024-10-02",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f7c91a8508340646",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "THE INDEPENDENT REGULATOR OF FINANCIAL SERVICES | New DFSA explainer: Regulation of Crypto Tokens",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50RFdSWk00MXlFajlVZ3hHcVRJdWtObnVsa2VlamNrRE9la00wRk5LUlRNX25HSFhZX01xSXJrSnVNLVd1OGcwMnZzdExCYy1fQTV3UGl5QkdMRE05ckZmUng1enljYlN0Umw1dnhnYnozTC0tSU8w?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2024-09-30T07:00:00+00:00",
+      "published_date": "2024-09-30",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "e5fadb8437a9ce13",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "The Fintech Communication Strategy",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUmxlS3RQLUhQQzJVNFFoQnRpSkwzWmNldkJuN1RwbmVVcTZXMklXQ2VwWFNmVTN4d1h6NmVHOVVoVjktbTYwMGdVcS1jcFppc1ZQU3NGZWtMMFpIVG5sYVF1LTE3dEpleDV3X1Rxclk1YWtMMk1qclA2aGF4cVhubUNHTjNCWVFZa1NNQjVEb3M5ZDVCWUpuU0lMaTAyNHc4X0c3dkRiU2JHMVJlVlp0X0gyendLUUdVNXdWRXMzR3pQaEZiZWtsZVdfNUt2b1dBZWN0b3gzbWFyT2tpT0JKZllXS2ZiSHJOUHQ2QkNJSzhJTk1ab201QS1TaWN5V29zRFlWVjhyWm1IN1JmSFNhVWdmZWw?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-09-21T06:56:54+00:00",
+      "published_date": "2024-09-21",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "d7f5ea104a91f433",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "ADGM issues alert concerning misleading claims made by New Financial Technology Ltd",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZG44LXZKM0pRUk4zbkJwWUJsekhSYjN3TGRUUVpCbE9ORG0wenY1LWJUR19KbHBoTFl5ejVGLTdXLXNVOWNZVmprUmNzZ3pHdHVFMmRaMjdHdm5OdzZMUzJKSjJ6TzZGdU4zSFg0Z1dxMC1pZGw0R21IR2JiWmpPVElTenY3Z0YySDlBeHd1aTRRMkh4d2hVRnFHQWJqVkZ1TkQ1czZpdGdiX1BkSXJVcjNPYktMSWtKd2ROT0lkbHlEdw?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2024-09-20T07:00:00+00:00",
+      "published_date": "2024-09-20",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "754c0e51b1f4d5ab",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "SAMA Announces Issuance of Second Release of Open Banking Framework",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wNmlIWXR3Vk5JRlp0cVFFV1V0WVlNdDh2aFk4YVJ4TEtLQmJ1dW4zSDVzSThDM3BmUlh4OWctUGl0UmJaaHVSdkNuNHBYbFdBMTZfdkVPVk1HRUZScTg2VGNhMW1sbERUUWltdGNxSQ?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2024-09-02T07:00:00+00:00",
+      "published_date": "2024-09-02",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "open banking/finance"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "17c4e84197726e37",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "CBJ unveils its support to the financial technology (FinTech) sector and stresses on ...",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORVh4bl9uU0RBQzJ1OXhXMVpzeEsxb1U0aWdjdHFDQW16X1Z5Nk9oeGN4VnA2UkdHOW1GdDBKU2NtQjRlRTFrdndPcUZKRVkxMm5hRVk2dGtoTV9ZNUV2MEVUS2ZXeUR2Mm5hRkZJWFdHM0VvSWpZM1lhR2N6WkF6SUtSVVUyY2IzSUxxTXRUd1pLNUVlRUNwTzVjLVEtSjNIcmdHU3hKX3F0ZDh0ZF9XMHQ1ZlAySFJDbVIxS0xISGljTUNG?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-08-25T14:03:12+00:00",
+      "published_date": "2024-08-25",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "ccaaea37ce1a795f",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Proposed Regulatory Framework for the issuance of Fiat-Referenced Tokens",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2dWWTFQV3VRQVpFbGlySkx5cEFCck40MFd2RnQ1M2hXM3lyYXZ6dUV3dWZmUVJ2UTY2dFBHMGpwMEk5OXBqWGhkUFhLVjBGZHR0NlJJTHlPcDRlN3ozWlVTNFJqSzhKSmlLNWFwR3ZxTHI0QW1VQ0tTTmpKZE9NQzZ2WDJtWXFlVHZnX1dENDFDMk0xa3p6WHAxTGt4ak5sSmVPLUdwZnBDY3dzY0t1TFNCTQ?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2024-08-20T07:00:00+00:00",
+      "published_date": "2024-08-20",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "7a983a01f42ddbcf",
+      "source_id": "cbk",
+      "regulator": "CBK",
+      "authority": "Central Bank of Kuwait",
+      "jurisdiction": "Kuwait",
+      "title": "Launching FinTech MBA Internal Scholarship Program for Kuwaitis in Cooperation with Gulf University",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeEpQYkNYdmY5RGZnRzcwQTFvUUl5ZDhBbG9KSUtzYndXLUxNMkx5ZDFsTlBRZEhsVkJsbENmLTFHSGhDQlpWU05SRnRwYjlXbnBmb2dwR0RlNWJRM3FXVFl4dUs0RVFHNWpBYnFqNG9vLWs4dWs0bzRCRXBiZ0w4VF9fZkpuaGlzcG9Ldzh3RWtUV0U3anlQRWxxRnNoMnhicHhOdnYyWFQzRXJVZ3AxaDRlUkJDbDlQaXA4ZWFsNVIzT1piS05LY1NfN3RWZzQ5VjNCN20zb3BNdzB4N0NyY0l1NVUzSWl3SlR5OWYtWFdoY1ZuM1NZYkdUNlN6V3h3bnZpaTdHZ3pJWlR0TDVv?oc=5",
+      "source_publisher": "بنك الكويت المركزي",
+      "published_at": "2024-08-18T07:00:00+00:00",
+      "published_date": "2024-08-18",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "6f9d3053910969ba",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "The Central Bank of Jordan’s measures regarding payment systems and enhancing the use of electronic payment services during th",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV3lyUGVLMkZfZ3hTbHd4SnBqbW9DRzgxc3FVRi1Bc0UwVkhVTGtTc1FMX095ZFB0ZDhCZHBPTDlVMEJnWVNzOGs1ak13Si1HWnhZNnpmUjVKdHpjSmhmRDhHc3ZVZ25XVXM5WDZfYXF2LU9kdVY3RGQ4Z3Y4cmd5ZlFRbWpxZDRsLV9GdjlkYnpYNEZMeGNjb3ZoMnlGVW80U3RVejkySXJHYy1OY2NKY0sxUnRRNXQ2cTdheFBtdjY?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-08-15T07:38:32+00:00",
+      "published_date": "2024-08-15",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "756644c2c6b0d0b1",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Large Scale Payment Systems",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYSEkyNGJLQUVvaDlHUk9uSERIbGZkTWZ0b2tUZE1DSWJhdExSU2lpd1o2T2duVkJBb2c5YTRvdC1JVVpENWZfd05PenJPaUNxbGhrbnY3N1E1YktURTdxcHlBWlhQSlB5Ylkw?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-08-02T19:02:41+00:00",
+      "published_date": "2024-08-02",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "5f0cfb401c57cec1",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Regulating the use of Distributed Ledger Technology by QCB Licensed Entities",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aaU5zeERuV29GbVpSRUpsTXl3WWNXSUZDSWVoWWNQZE5qREhXaWhiMWhza3ZJV1ZMTGo5XzRVM3JVXzJuM3Z0anNKWWpSSnJsaHF6V04zWUR2UFhGT25nYlJjRGRfY0pCWEt1WTIxYm0xOHVCbUJNaVlwY18yaFU?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-07-22T07:00:00+00:00",
+      "published_date": "2024-07-22",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "3eafbc49a745b403",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Article (21): Issuance and Redemption of Payment Tokens",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmQtRGJNYURPYlY0dlhXLVJfNWZXUk9TQVhjNVBLZHpxdlBIaUV5bjFXVEVMLUctQTRrREdnUzVnUVFVNkprbkZ0aWhva3AyX2xhQzhDRGRtU2JjU0RXdDhUNTNoaVFmb2FlLWhRVngwSzUzUGNkaVNCRmNEaFNpVkdFbmJONWVMNXdVa3lJckxPSU9Xd2ZPTw?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2024-06-25T19:23:23+00:00",
+      "published_date": "2024-06-25",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "051c8ef051cca22a",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Article (23) Safeguarding of Payment Tokens Held in Relation to the Performance of Payment Token Custody and Transfer",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOGhaZXlhR3MzTFBpMll2ZWhvdy1ucndMYktwY2pzSmRUdG1qS0x0Q3JfR1N0SE0xN2NGdVVTcU9maDEzYVZ2d3BiVGdZU0hlZ3Jhc0daVkhfRUoxLXRCTXBVZGY2Zm9EeVFWSzBRWGxpQ2hUQ292Y0tjQWhfMlpuem9LNTItWXgzSVpnbF9ReG10a1Z4SUtoZ1hEb3dNT21rUmU5TjdvVHUzRC1MaU4wT3FfNXBVQkFkdUhlQmdfeHU4VV94LTZ4TExNUnpFTzg?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2024-06-25T15:23:28+00:00",
+      "published_date": "2024-06-25",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "ae537424c11ddf92",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Laser Digital receives FSP from ADGM’s FSRA to provide services in both traditional and digital assets",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNFk3a1l6NE81X3lYOTh6MXMxbWswRlpZZ0tRSDRYcVpERnQ4NzV2RlJtWlNOclJHN1pjamVYbWlYU1h2RFZhYVhLZlVLWDd0X0lfU1FSdDJZbmhnYTcwN2UzbU42RTdRQ3lHV3pnYzBJNnVValFoemtvOHEwSmJyb2laRk90NXc5V19MRlJkcXdubzFla2xDUFctdWJGa1QtYTNpekJn?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "577cd83a18176140",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Mobile Payment Service (JoMoPay)",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uU3N4T1NZLXk1RlJQNkdyZGl4UGZIT0hzM0lXY2JPZ0ZMY3M1aEFJQnBNQmlZRUlEeTA0RWR1OEJLU2QwckIwMnRNSkRYZUl2aEZHdDhjd1Z2VVhCdDdhTUQ3QXpvWF9OcHZENldySQ?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-16T16:17:28+00:00",
+      "published_date": "2024-06-16",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "ac060cb069927754",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Regulatory SandBox (JoRegBox)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XZVdORTNJaEplYVk4NnBtaVRxaUQyQ0FSSTlJQmtqVkNuU2RCSXNManRNdGtlelJQLWtLZDNhVzV4VlVpa3BxY01IaDFSVkwzT3U2dTM4TFUydGxYNGxqb050RQ?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-16T12:37:40+00:00",
+      "published_date": "2024-06-16",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "regulatory sandbox"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "1622db365032cff7",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Components of Financial Technology and Innovation",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSTdrcWJKSGZqV0FzM3pQdWNEa21LUl9mVFpRLUZQS1MzZE5fdHY3M1VUUTJObXkzZWRIS2FNbHNJSE5MX3RZUnZCUmJOWHpTdktsLUZrOXlhelBpZFRCZU1BMi1iZmNXdFlnVE1saEhFWFdDUzVoLTM5RDVqSWpLVHhmNFkzQnNR?oc=5",
+      "source_publisher": "البنك المركزي الأردني",
+      "published_at": "2024-06-16T07:58:48+00:00",
+      "published_date": "2024-06-16",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "66797cd85e5265e1",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Cyber Security Advisory Reports",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YYW42WGEtRG1Pdm5vX0hvOUltUUpGT2lrekZjOUpaeGloWHhoR1VsMG1KYmZ1aTIwaDI5YnlDZ1RLamp5M0pDQk5ZOWt2Mml3RnVRYWFCWlBoOWhObkxIQmVabWhHc0ZoSGpWRXQ0bw?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-16T07:49:56+00:00",
+      "published_date": "2024-06-16",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "3e75eeeeff4fe6e8",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "(Cloud Computing Guideline)",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEVCQU1meEFqQ3Q1R1I4ZjBHczFBYmwtc1B2VWlvRW1sZU5obEZHbWNxTGJ0b0ZoR29NNkhuMXhsbVliV0sxODBLNXdZMTJjS0dDbDNmT2FwT3YwZFZ6Tk5YNm5PSWRsLUJPSjFBeHR4Y2hIUTdiWnFqOUV0dmlLc1J5Z3g5V3VUb2laaEJIekhGeVRmMDY1LWRZaXVLRUhF?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:53:09+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Cloud, Outsourcing & Third-Party"
+      ],
+      "matched_keywords": [
+        "cloud"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f55634f5d7e8cadb",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "FinTech Regulatory Sandbox",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSkJLVnpTYlB1Q2s5eDlfV0RDYjY4UWduQWlBV1dWcWFKV3hmcjAxdkZFUEZnMkdKZHdJdTR3SUxteUlwQXlzYUViUllXM0ViTnVfQjN4ZDBIUFVLODI2b3kxaWVxRWFnaFhxZGhuNWxucVloV19Fd2dYTHdpbzBESmdjNm9sU0pOSXA2Rm1PX253Qk5TRWktTm5BYklXbE1G?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:51:57+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech",
+        "regulatory sandbox"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "28f76e85f4f81cdb",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Compliance monitoring Instructions for Electronic Payment and Money Transfer Companies No. 4/ 2020 Issued Based on the Provisions of Paragraph",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnJheTBZNzhVUk9hMzJEWkQweDRlOWhoa2t1SVl1N3ZuQWRHMTY5LU1QMWV6WW5XVkwxdWc0V0RzaXhBMmtJN2lGLXJTX1BXNDV0MDY3SnhjM3hkbE9BblQ4b2dkU1FJUU9ja3dLdW85aHVucGxDbGJkWG1Cd1ZLaEVQaVFNOUs0b2RaS2dTMjZhaV9saFNEcGlqbzlDeDBx?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:42:13+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f47f0deec677a808",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Instructions for Dealing with the Agents of the Companies of Electronic Payment and Money Transfer Services No. (4 /2018) Issued based on",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGFRN1BjWTg3MVQ2X2htZFBKY0RCanBCWmo4azB2Q0JDa0hpSk5XQ2FkS2lMczNPQ0h3V2pHMU52MDFpZXNNY1dFVDlaOFJtdlNqMzU4cmRlclo2UVNTb0VKeHJHTG1BdXduYTBZbGRKenRPNXlFVFpfcGRIVEN4VEFUMTVvNm1QUWIwUlNnTjBSc2xJLVp5MFo0dDFGd18x?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:39:58+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "33257f8787f73b8a",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Instructions of The Settlements of NCP Files through Real Time Gross Settlement System in Jordan (RTGS-JO) for The E-payment Sys",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSjFHRTdyNnJ2MkpDOWRPTnAxcmdZRGlLdHl1U0M3S3oxcHN3aTVSaUxHT3g0RVMwWS1Da1NPWU9IS01ZeW9QdDdJTTdKUkJibUZfaGczNjRKTjFXR1V1Tnd1V3lrelBLUkthRWVEQ3NhRUtfUm93ODkwR0podDVYLWVfVUV6NEo4aHd6WXlYc2VDSVNCWkxwcGZNb3hUMk9j?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:38:58+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "59274308d7deb16a",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Instructions of Accreditation of International Electronic Payment Systems No. (3/2020)",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlhJQmtoUkI3aEdmVE1xRkxfMmZUV0NEeFNPVmNRRWV1U1RGSjkzQ2ppbk9SbFlnR25nS2Z1NW1CMnN0aEdVU3FNQld1eUN0a0kxeGVDelVRYk1iVFkxTHRfOWpYQXVNeE9MV1YyX1BGUEo5YmFiZWVkbjROWml2NHpWN2twZU0wWFk2MzBUMmI3dXZxWWhxTXZ0SmZGQ0J5?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:36:58+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f8a1b41d5e33c941",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Instructions to Permit Foreign Companies to Practice Electronic Payment and Money Transfer Services No. (5/2018) Issued based on the provisions of",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkh0Z0NnZXJGZm5MYm5mZ1pRSHZsSU0yMHRCWlplaUdRVkpjT09pYjc2bnlGby04Z21qNTNuSW9nelBQenVQWkZrMkpxWmNFV291RG5IRGhFS0pNa1lpb1ZPai1CTGI4ZWZtVElhWjNLdlJFcjNnQk01YjZIUnNpWkREVTlTM3FFVTlnMWV4Y2wzS2hjd1lLVmh4UXJ4Yl9s?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:35:53+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "952d61fa7e9e5888",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Technical & Technological Outsourcing Instructions for the Electronic Payment and Money Transfer Companies No. (9 /2018) Is",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlptd20ybEtXVjRSX0lUemIxZmVaQ1BwOG1pdV93SFhyUE9YQldORlFzUEdxTEl0Y1Z1bW1RTzg4RGQzSVA2SW5jOUFrc241dEpvQ2pTaGRXYWl0ZWo5SHZzZzJUSGRoOFFUQmNsR2xwc2g4VDd1eHRRYVNMVm9TLVlwQXRZOG9XQUwwdWhsZjZ1SklTNnZtVkppaUthNXVL?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:33:50+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f53286789193e276",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Circular to electronic payment and money transfer companies and banks operating in the Kingdom that provide electronic acquiring",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzRJUEU5SUZtUm1uX3ZXSlU0dGgyNk9hUlJEeWFXb3pDZlAzVTFXQUt4anlaRWRWYk1INUdvLVVrVzI5OVN5WndNMWJDUVNoTFEtdzJrZFJ2bW1GMGxNTVhuVHdJWGRMVjZ4UVdremJVdllsRm9XdDJ0c0RiRmRDTVA3dG1YN2d2NzhoSFBucEhybnpVUUNXMVpvaDFVbWZJ?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:31:44+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "d2f7afd5eba2148d",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Register of accredited international electronic payment systems in accordance with the provisions of Article (3/e) of the Electr",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSVlhdFdjQVBLRXhfVUY5Ym9TNWVWYTNwcThLdWQzbHpwbW9aSzdXLVMyc250SWd5d0VCN2dqdzBnQ21QWkVUM0hfaG5LSXFPajdOWFprb2tPbU9JSk8td29ESWw0WGE0Y3dxLWQ1aWlMZmYzSHNwQXJGQzlVcm4wQUhkN3VKTXk5dVpiVm5HeURtNHZOTnlwUDh4cGNSd0lMZFo4clk2RjM5Z1NtcF9SM0JBaGJGUnNWcjVtcDYwMWJuUUdLc1E?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:31:19+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "5b88c71ead5142b5",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "A guideline for \"Customer due diligence measures\" For electronic payment and money transfer companies",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUkJ3a0pyQWRnV2pZWWx0WGNrcWp1SGNQaVpXSkh0OTl2VHRwNlluN25mdldUVV9vWkVRXzA0OG9tQzBKbDZ2Y0I4SjRBZWg1ak4wTFN4NHVfZlRKcE5kVDZMdnh2dlFfVjZzUmtZSkRUZ0NOVE5VN0dEVnd1RFFGdDY1ejFTaTVGdDZhOUxiTTdEOUw0RmVUWHlRY0x1SV9QTnpibkhXOHVaX3g1Mnhid3JFWQ?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T13:18:07+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "78ca83e7f980a896",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Center for Financial Technology and Innovation",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFBuOEdIVWFYOVdVbnoxRV95ZHl0ZjBmcS1DNDZqOWF3Q0N0SDVDWTFFNDdST1NZV1pBNHNaaTdVT0ZsMzJYUkM4VEdOWXdfU1FuVHBCeWlCNzk4WTFlWHprdWk2SmJiZ2VldTk1OHNGSUI3X0czVG5lS2NWRjdBX1dzOHo?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T09:47:21+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f235a27bb18d0d73",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Fintech Vision",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zcm54a1FDU05PWHBKbjFXZWFhRHZEbU9MWjZXR0JJeDg5U0l5WjhJOVZVdkhzZFloY3MtcjVUYmJfNWdpUUtPRGFWY3RIZ3NrcHZpSlBobEdEZw?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T03:18:50+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "bfa7ec0b9cfbbd26",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Electronic Bill Presentment and Payment System (eFAWATEERcom)",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPamxJcWdJMmwzZzNYSlhla3NqSGpMWHF4RTNWWGFVRUo3VEtvMXY5THdUQklicnRVNUJ2TDhhckRZV0w4LUpOOVA3eE52eFFhRjd6bFplOGNnQW1rcjdCNktyZXQxYzRXNG1seTdrZkRjM0ZieDgxYVZEdXdZMF9sbXpkaVBXNWlnYnFNeXNiOWZ3MFBZTFE?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T02:36:22+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "dc81bf06fe790025",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Retail Payment Systems",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rYmhrdXNSaWhQNUJSQTdoQXNvd2wzcnoxSXlCdWJEOXhfOGFBbkdGdUZ3bEJEUWY4TkVWMk92RTBrOHFTeVcxd21hdGFWcVRQLUVnQTNvUFVTTTBpamgyX2ZPWm4?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T01:56:53+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "17749317d09b9908",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Payment Systems Statistics",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBybldzbF80NEtEdHhSbDYxUXNzdjFNdzdKRDE3U3RybDBWS21tLW1MS2xxRHE3NGkxYXlHSUVrSGtJeWN1RDhDOFhFSGcxb01nUFFDSmpzVm1PM1VpZ1Q1SU9YbHJKclVu?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T01:10:55+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "ea63dc43d54838ce",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Extending Working Periods of Payment Systems Managed by the Central Bank of Jordan",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa3p2N0JFemc1YThiUF9aZ04wckJwdzRvZzNIWmRKMVpvaFBVaXJ4OUM1ejNURXdQdjF2OS1WeHloODdvSFBrb1JsMUJ4a0NnMmlqRlZIYWJtR09fQXI2RzVEcG95ZXdSTElqZE1iSkxzLU9MVHdCTUFTNURRRTB5SDU3VU42aG0zdDdrVjlxQ2N6NU1YcDRGcllEaHJlVmE5YVpLVm1MQVRXejRLRkh6TGFqdHFXeDFwZzRuNA?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T00:55:13+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "94b54b503bd75f07",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "General Outlook on Payment Systems",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6T2ZhbUc5LVd4azBIMHE5SHB6V3dwV291SEQxaHdSQ3cwRkZxamlZNFRjRlF2alRxTlNUMGIyd0VuVnNUVzIzbXplTk5iMWJmdW5nUTFTeGNNc3drMHpfRlpIbDZSdFBnYkRlb1B5OFdjUTU1?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2024-06-14T00:20:14+00:00",
+      "published_date": "2024-06-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "6a8c8bf96821a99b",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "ADGM and the Bermuda Monetary Authority Sign a Digital Assets Memorandum of Understanding",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWFBLOXBxU2NkR2dFa3g0VVJjSHpNbXk4V1IwY2czcHhUU3ZrYWl4dDlNS19VVEVneGVBU2p4SHp0V2g3dlNYakpNcTkwRV91V2dEN3l3SGdkZlFlcm52YjZENDVHZzMzRXVpaVc2b0xTUTBBNk9aY1FYS2tfNkwtQ0RWMFVaSlVnZ2twSHp0Yk5VVWpraWt0NjRnS25JOUc2cEhscG9wa3U4UQ?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2024-06-10T07:00:00+00:00",
+      "published_date": "2024-06-10",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "040a954bd3aa4c26",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Electronic Payments And Settlements Systems 1",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZW1tNHRaMFJER2JtWld4dEtzTHN5c1NXdGFnMWdCQVNUbzZ1dEdXZGIyVHd1VE14Qm5iY3NXWXNjaWYzbHhqTEctT09LNXdsRDh2X2pzejNjZko1cHZsUG5fNUp4a3J5T09rclhuT1ByODFNQThUM0Z1NWNhRnA2MHJGZw?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-05-08T03:35:41+00:00",
+      "published_date": "2024-05-08",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "97936ed0804e0aeb",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "SUMMARY OF FINTECH SECTOR STRATEGY IN STATE OF QATAR",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBcXdGRHozWjdrYUNneFNiVy1zWk9GNjh4YVRJd2tjOEw3R0diVEItTktVMS1nWDdvM1FwQ0dFc0NEWXVLOUxhWXUyQXVMRXpwMlljbTlfS2RoZm95TkRsekxSWFRIVXFsbktOQmVWVlhqNnQ5MHc?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-05-03T04:37:10+00:00",
+      "published_date": "2024-05-03",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "4641f92bb97bb230",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Regulating the use of Cloud Computing by QCB-Licensed Entities",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSFhJTzJqamRVbENzNEZheDRyRjZJcUhCLXNNbDRBbXR5bG5hT1VmcmNaMENTaDVPNTZLT04wVmZ5bmlCV1l1UGlRZFB5ZVN5STdTOUEwV1d2TERSODdUVGo4cXhrZjFWX2dHYTdKVGotdVdCOTB4eHV1MVBvdVF3bVpIQXFOSmlKazNKdVYwYks?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-04-22T00:49:54+00:00",
+      "published_date": "2024-04-22",
+      "categories": [
+        "Cloud, Outsourcing & Third-Party"
+      ],
+      "matched_keywords": [
+        "cloud"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "67ead2c5f5e03b82",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Cyber Security Circular 2016",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaDdYYkIzZlFsR2wtNFQ4N1BYd2tTSFJ4NUFPN2hFemNoZUNrOUhfM0FDVHlfLUtKX25WQUNIUVpPa01DeTE5cXZRSXFqcDFPeG01dEJza3RjeWtOamNlbVVGbTJVVWRfNnhJemRTbXp6bjF6X01hb2FtSkNSRllhckF0NTFRUTlaaTFsbWNmT2otS2ZkQk44Y1ZsdDA?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-04-02T16:08:25+00:00",
+      "published_date": "2024-04-02",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "664e95fdd0aeedf2",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Information and Cyber Security Regulation for Payment Service Providers",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRUQwUlZQLUFmbkpHTFRRSGJZMWJtYlZkTzJBREZGZE5NZXp1cG4yWHNiTjlmMElxLWF2LXZOZHF5REJuaTlPY05RX2VPeFFpN1o0ZDFqTVpHY2V2SG5MdXNVRXIteDBqZTlkbm44d0JZdW9YNDdMS1BuT01RdTJZT1dqeUxIN0dlLVRFUVI5V0VhTnJyMWpqYTRGTnNhdlphVG1ST0dHRU5YQ3hkdVNhYmZrYzB2OGFtR1RN?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-03-31T05:40:56+00:00",
+      "published_date": "2024-03-31",
+      "categories": [
+        "Cyber & Resilience",
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "cybersecurity",
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "46d06ec5d571a8c0",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Insurance Sector Cyber Security Regulation",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2E1Umd4a2ZiT0t5S2U0LTZLRUd1RzBOWldHNWUzOUQyTk5SNHZ0ZHdjMlhXUERlUnMxcjdFdEtuRmpDZ05uT0VacmZzSzNOaFpTMGg0MmNiT1NDQS1jZlVQN2lGZVQtbVdZRnZrT01CdWRqQzJUeG1OeFpXdTN2OWxrVkstajFuOU9peGN5S2U2RE4wYnVobUJxVGlFN2k2Qi1YbWk1SkltMTQ?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-03-31T05:12:28+00:00",
+      "published_date": "2024-03-31",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f9f80db99ac03f69",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Information Security",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KVWZxejVoSTB4THp2d21SSkNCSWxIbmRlZjl6aW10bGNZeVdSbmNfS0VBeXVRckRVVjVXRE5xSVJZUjJEU2tmVk5lVmxqS0ZzSmN5eExNU2ppQVJkWmwxdGpLTVhrY1BJ?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-03-30T19:01:19+00:00",
+      "published_date": "2024-03-30",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "information security"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "bb35c6e29bf83ddd",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "Director of Fintech & Innovation Unit at CBB named in Women in FinTech Powerlist 2023",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDJZZHNFMDc3UUlObmJZNGh6N3lvR1M4ai1teGIycHdySy1KbVFnZW9HMzZ1WFNURmpxMU5PcktYVUcwVjNOU2xoakxIQlNvSFg0S044REpDcS1Hb0xHU1BUaGNHZVBneUNFYk1KeFlkM1ZvMURyejdkczJaMklWQ1pFanFxTC1ZYlZyakhyb0tta2g1WUJTNU05dmRhLV9iZmRjYWdMd1NjakV2cUtJOFotZU1NWHg4RXJieQ?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2024-03-11T07:00:00+00:00",
+      "published_date": "2024-03-11",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "a0d2479adf18bd40",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Banks and authorized payment service providers for Qatar Mobile Payment (QMP)",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOczNkSUhJdk9FLTNpOWs2WmRjdU10N1VObVRQXzlmeGdWVU1aSDg2LUxoc3dIX3B5bHV1MHc3ZGJ1eWtXX0VmY0QwQkhBM2JlWjBaa1NrYkRWd2RUYnpEOVNOWWxHaHJEcVdiaWU4bVhVcm92LXJkZDlZYks4S1lCaVlOaHdqYV9EdHNVZHdoYllJVzJBdzlYMjRQbzZiRnpIOTktenFsZ3lDZUZHZi1SV1N1Q2xQQ18xd1gtNkFhRExsdDJTakJ2ZWxzajhjMmc?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-02-19T21:02:16+00:00",
+      "published_date": "2024-02-19",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f3e54b8c784c54e1",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Qatar Central Bank will launch FAWRAN instant payment service",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03RldkeWVPc2s1VGxyMEZoVGl1aW9jQ3JOSU9Ec1hrZVNGa0tod2xSSGhtU3VOZWJweVJTVTdxOHZRNnI0ZFhhNjBOWFoyVC1Ic09Qd09sNHlHa2hpQkE?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-02-19T12:32:03+00:00",
+      "published_date": "2024-02-19",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology",
+        "payment rails"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "946f192e3a6482a9",
+      "source_id": "qcb",
+      "regulator": "QCB",
+      "authority": "Qatar Central Bank",
+      "jurisdiction": "Qatar",
+      "title": "Payment Services Regulation (Licensing and Regulating Payment Service Providers)",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWHRONUhTOTFtekcwLXVaMjNHUGYwVTExRmlfRmhnTmZUYkh4ZDBlcl9od1RHZDY0cnpQeUVoRC00YmdxU0k2Vmp6QXdDVlFrQ29NZkktZVNLaTdIUlg2R2IxbEhoTDhlZXBKZlU5RmRCRGJtYzk3ank3NXhieVBWZnhWSTlZckNLVGlxQw?oc=5",
+      "source_publisher": "Qatar Central Bank",
+      "published_at": "2024-02-13T05:26:51+00:00",
+      "published_date": "2024-02-13",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "f0bf94ef08055cae",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "IT Risk Management",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lLS1pOWgtVkdMblg2LW12NUJCRW55WmVSUmllb01oY2FSWWRiSzExTWFVTHR1TmRGRl9kQWJfWEw3MlBxTm94Q1VhM3dWbk1laWRjSU9FSzB0NUFWTV9wbXMzdTVwUXlT?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2024-02-01T07:25:43+00:00",
+      "published_date": "2024-02-01",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "operational resilience"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "e657b01d92f2ea31",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Guidance – Regulation of Virtual Asset Activities in ADGM (VER07.100625)",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSFRiRmZzbmU4VGVycjZEcU1fVklQSGJLR1RmckVPUEY5MzdERVRtd3pFbEFIM0ZNVU1SRDBIaVRyY3o3LUIxX29FbFJGRm1ZOGxaTElxdEVONF9hU01ERlVBSlF0RVpxdS01cXJTTXdVbTdwUlZBRzVaTHU0elZGbFI1ZFdRanV5LURBR0Z5LTEtSl85Q2dKNV91azNxM2R4b3JmR1JKdW5YNDRWVXR4c3B6SkpKX1B0VFFYQ0JoelEwLUR3?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2023-12-24T01:21:01+00:00",
+      "published_date": "2023-12-24",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "6703c4fb798b369c",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Article (14): Obligations Towards Retail Payment Service Users",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMVNXZDF4NUlZNWtEakpHQmlvOFVxZTdMTWtnXzhwRHZpaVhzZUNnU2dPZThRektmRmZFQ2daVXJYSHZBRHExWWRMTkRuZWZKdldVRklnNmpaZXprX3B4M2lBZDBXN1FOMFZVSElRS1VVbU95UHhvMU5GMmg1TEVNRlNMOHQxeWZ5QURtQWg5cEdoRlZzV19JOXJOZGZ3MEFrUXQ0TnJn?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-12-22T19:50:42+00:00",
+      "published_date": "2023-12-22",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "9ccf25c49d435c0f",
+      "source_id": "cbj",
+      "regulator": "CBJ",
+      "authority": "Central Bank of Jordan",
+      "jurisdiction": "Jordan",
+      "title": "Payment System in Jordan",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcEtSWEdKd0pEdGNGY1l6Z181OUlDUzVDVnBsRTExRUpiNUtCSmZBWEs5NmJiWDNZdVk2RFA5UFJhekJCdkhTVGpJTTk0MTR2YXFvajg4bUZQYU12NFVGSG5QZ29OY2otQ3hQWHhYUGFGM21DY0I1MGwxaFlpSU1pZ2lvaUhGNHU3TnhRRE5OQ3NGdXNUQjU2TXJrbmtyU2plMEE?oc=5",
+      "source_publisher": "البنك المركزي الاردني",
+      "published_at": "2023-12-17T08:00:00+00:00",
+      "published_date": "2023-12-17",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b80cb86816640c8e",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Strengthening Fintech Co-operation between the Hong Kong Monetary Authority and the Financial Services Regulatory Authority of Abu Dhabi Global Market",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMDV1RkZwSW9mR0JUM2t2THN4VFhkTWh6YXhPbFM0X2tWdXg4TnZ5dnNoMWNzYnpNM3RJUTdXN2FoNVBNUkhROWRYVEVfQy1pSzIzVVBZQW55elRrQzFKUy1Xa19HaDg0TGZvcTZMRmI5Z0NNZ3BsSHNGaDNUSE1ROFJPMF9DZHBxNVNNSWQ1VGJqWkdVRnMyX04wNHUtcW5RRmFsYzViOTJyMFBhaVA3N0JpQlRaOWtFejM1aXhaV3BWNlJjRVlwT09CdkIzQzBmTFE?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2023-11-22T08:00:00+00:00",
+      "published_date": "2023-11-22",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "09c22a63d3fabda0",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "Digital Asset Custody and Wallet Infrastructure Provider 'Liminal' Secures ADGM In-Principle Approval",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb0ZwWEt2dFNzdXZzSUM5ME5BMEY0TmpuSDF3aC1jOWFnNllkX3ZramJXVDRPaTE3ZUd0Qldna3RvNVhpQWF1cFpvQ3A5Tlgxb21BTHlYVjlzRDFCOVZwdUlmUEtwRU53SnhLd1B2ak1oaFRVNzhvRWlrRmtlUGluMlc1ZzhCQ2VkekUw?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2023-11-17T08:00:00+00:00",
+      "published_date": "2023-11-17",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "7b7250b5e5a11afc",
+      "source_id": "adgm_fsra",
+      "regulator": "ADGM FSRA",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "jurisdiction": "UAE (ADGM)",
+      "title": "ADGM and MBZUAI forge strategic collaboration to advance artificial intelligence for regulatory compliance",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3UtSkpDcW8xTWJSeXFnLV90bzltZUVMd045YmdYb1Zwc2duS1FHajl0a2IyT2lPd3NyV0VjNnlyeW9IYlltY3FFcTdOU1FmazNxd2ZZQ05tdlEtRjJIR3Mza25raGRYVVdUZFNqdEM2TFlmRWhLSTl3djRvanZjbGdCeHZPb1FpRjA2VUdDTWIwTW8zdGtTOXhZRmFfUWUtZ3dUSnVwWEpmR3hxVlpyZ2xBZEhRTTl0SE9zMzB3?oc=5",
+      "source_publisher": "ADGM",
+      "published_at": "2023-11-16T08:00:00+00:00",
+      "published_date": "2023-11-16",
+      "categories": [
+        "AI & Data"
+      ],
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b690ccf77a78b322",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "The DFSA’s Crypto Regime: one year on",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDYUdtaHBlMEY3RHRHYVZuSFJ6NVpCYUZkWTBDYXpwRng5QklIUmNJOFNON3JRZ3dDVDdyZVkwUDJ3ZE16dWFJWDlJanoyU215SXFnc2hJZEkxbndvZkNVY3ozTQ?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2023-11-01T07:00:00+00:00",
+      "published_date": "2023-11-01",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "080c4ca94f969178",
+      "source_id": "dfsa",
+      "regulator": "DFSA",
+      "authority": "Dubai Financial Services Authority",
+      "jurisdiction": "UAE (DIFC)",
+      "title": "Empowering cyber resilience with the DFSA’s Threat Intelligence Platform, report unveiled during GITEX GLOBAL 2023",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaTc3QlRVM1FNUGVUWWZEREx4NjRQejVVNW9peld4b2R6dTZxSnY0ejYzODloTXZaN1o2M2J1eGhIb056WmNpandwcW1QN1QxV3Z0TmcwaWR2UWJBVFRMVVltdWgybkp6WEN1ckViYWNPSmNxZVhLQklvY20wOVJkMUk2NXM3N2V0ZmgyUjJGcXpZVjBiaU1PY0N2bU42S2FPYzdwd2Q1dXo1SHBOVDl4YmxncUlBRmVfdFFXR1NwVkY5d3c0T2JR?oc=5",
+      "source_publisher": "DFSA",
+      "published_at": "2023-10-18T07:00:00+00:00",
+      "published_date": "2023-10-18",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "cybersecurity",
+        "information security"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "1c9f2264051706f6",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "Point of Sale (POS) and Payment Systems Statistics infographic for September 2023",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWFNGMzd2MFNvWnp3a1kxSEZGVDhjRHp0NjhvQU9uMEJBSG5DTnVYWHJyWUdTTEc3N3o2djN1UVo1VmwzcFFnQURCb2txZzNSUi1lUWJlUFBmUGlhcVl1OC1EODEyM3AzT3V3Wk81dG10YnJJMVU1QnI3TzllOXIyNl9Dajg2aVVLOVctTTQ2d3c4bUtwQjFNQXBRenlSdGozbUY0OWc5Qnd4ZVZGcWNubnZXMUlnelE?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2023-10-17T07:00:00+00:00",
+      "published_date": "2023-10-17",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "311b2b3d8e32a062",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Distributed Ledger Technology (DLT)",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTRSaVNNeXhOV3hrbVhVSTA4SUpCdk9kank1Ny1jQ3M0SEpBM0dyZE5HQmN4b3c2dV95ZmZyc05JejhjV1B6aGtHaUNFdjlJdkR5MXpGbEpJLVlfTzVtRnM2b3dXd0RxekxENTFpb0ZfbnBibldrV2tMcERId3JoLWlKbw?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-10-12T01:26:38+00:00",
+      "published_date": "2023-10-12",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization",
+        "CBDC/DLT/VASP"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "628c5a875400fcdb",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "3.1.3. Large Value and Retail Payment Systems Regulations",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmpzdkdkZGQtSmJUVTRlTmtEUlI2NUZRQWZLT1VBNGF6aG5SbUZVRkUyQzVmVGVBV0FwUV9RZU1nUmlUbTNkRTBMWUllRTJLc29TNmYzWW5ZZ2JfODktTjI0Mm9RV3QtMjhKQVlldXh0cGxfeHNrazdIVm0zeDh5ck9pekJrYm9OMThudHJSZHo0VWtyV0x5MWRKdUtWdTA?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-10-12T01:10:15+00:00",
+      "published_date": "2023-10-12",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "1917724c75f77f26",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Article (4): Data Reporting on Cross Border Transactions (SWIFT Cross-Border Payment Transactions)",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOTQ1SmkxT0I2U0N6am1kbFZkaWtHQTdPaFpVcVQwU24wLWszZmZnU1JjVGFrQzhGSFlJN3FteDQ4dlUtX0VQTU5BeEd1SFdmRlNuQWxodzRFc3p3WkNMN2NVdGsyZjR0NGpqc09udG5xbU5WTTJkN2pkcE96MnBKdW0zTm0tNVg0a2tMXy02S0ZmWHBMNDdyWFAwLS1vcl9ZdFNaRmxkNWpiMmVzVnI1S0lNZEYwSE9QZmxlenNXOGhfZzVJNWRjN3JDdjkwWVk?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-10-10T10:09:05+00:00",
+      "published_date": "2023-10-10",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "329a24e863c82bc0",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "4. Risks and Challenges Presented by Digital ID Systems",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcU9xdGNUWGhPZTVTQWU2eHBndnRvbGNNTFJpOVM3WDUydHZ0S2VuNmp1TUhrZ3FSQk9FTExRWTFwam5xTFQyNXNKT3JqZ1FZX09TUzBnWU11cm1DemItQWd6S3hwQmxLaWN5dEFjd1g0ZlR2d2NXdDFsRE1ZNms2Ynl0WExmbXNfQWtLVlZoQlVLa3l2TVQ1bF9uMA?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-10-02T15:10:01+00:00",
+      "published_date": "2023-10-02",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "API/eKYC/biometrics"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "9b09fdfefd0eccbe",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Large Value Payment Systems Regulation",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWE5VRHl1bE1WY2djdXYtRlVfQUdIT2FZV3l5LXZudjNJUHhZbFRfbV9ydnlQSkJvLVh5dEZLRE9XMXZZUndwYmpVZnFyVHpPZkVTTXNaOGxnNmkyc0hnYlM0MTFWVnhsaXZBNmR4RVEzZHpyUmNqMDFncmJtYkR2TThwZkNodzNUZUE?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-09-27T16:53:15+00:00",
+      "published_date": "2023-09-27",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "0a91bdcc3a384da5",
+      "source_id": "cbk",
+      "regulator": "CBK",
+      "authority": "Central Bank of Kuwait",
+      "jurisdiction": "Kuwait",
+      "title": "Central Bank of Kuwait: Innovation Hub %22Wolooj%22 Framework Document",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGYyMVhiUnV6YWtIbGJscjYtZk10OVV4SXAxOVBnelZqX0dXc0U4VWMzdmhnUjBnRnlsb1Q1N2ZEWlhlU05oeW5SRzl2ZHVaa3poSWxQVXdUUEFZcWJ1cDlwdnR4Y0ZzUjJqS1MzY0kyWS0ydjZXOXNKNXBtbmx3LXVDLVltWjJjOEJmNTdGWmx2QQ?oc=5",
+      "source_publisher": "بنك الكويت المركزي",
+      "published_at": "2023-09-26T11:31:28+00:00",
+      "published_date": "2023-09-26",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "regulatory sandbox"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "d11bf046e960faa6",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "Bank ABC goes live with instant blockchain payments for institutions with J.P. Morgan’s Coin Systems in partnership with the CBB | CBB",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNM0JWX2dTaDJwV0tFUDNrdWhVX1lsako5TmNyd3c2ODRqY2F1TU96ZS1HZmhwaVlCMVVNcWRwaGhTLTJKel9ZZndfOEZXb1lvYkduYTRteTBpeVVMQWlSSzJUcGtIS1hVNmZzaVE4dGRHbWhJNGRHQjV6NmpFeEpQSkhkZi1OaEpPTGF4MFhuRHltdTB3Z1lMX2MxY1cxTTdSdmhVamhuTElXaU0zZkVDd3l5R3I3UUVBbm5YTWRDOVlXZWFOMUMwRVpOT2gwLWFDaWNBSzhTdmhlM0RQM282QzlxaWRiWWpUdFk1Y1FwQWFJODFjM2c?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2023-09-25T07:00:00+00:00",
+      "published_date": "2023-09-25",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "virtual assets/tokenization"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "2e2d577d631934b9",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Annex II: Guidance on the Best Practices for Technology Risk and Information Security",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdktLcjNoOGI4M3FoVE1xSS1hV3phVi03bWJHcVFhQVE0UkxkMmo4R0VQZUF3WFl1d1VWRXlLTUkzRURPME5hU210Zmk2MUxzSVNNTzR4QVZEVG41Z0U4YmJZclNmWVJDdTNjVFB4SlVNcFRQTjNjSDlYQXFMOHRSemlxRl9FM1VURUx1UEphSVotUjFwRk94Z1J3dzcwcFBWOVB6M1B3QkVOTG82OEd1eG1OYmVJVEM5?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-09-08T19:23:38+00:00",
+      "published_date": "2023-09-08",
+      "categories": [
+        "Cyber & Resilience"
+      ],
+      "matched_keywords": [
+        "information security",
+        "operational resilience"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "835e633a48f77a17",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Cloud Computing",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6bk9fNFlkU1k2Wk8wQUQtWFY0OTFTLTg1eVFBMUhSbFZST1M1RGNCaUo0V2tQc3ZCRkdMLUw4cHlmR0ZxYl9kMk52ZUV6Q1pYczJHc1ltdnNCTXIyeXkzOFE5LTFLSHBzajlOZkdn?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-08-17T21:14:15+00:00",
+      "published_date": "2023-08-17",
+      "categories": [
+        "Cloud, Outsourcing & Third-Party"
+      ],
+      "matched_keywords": [
+        "cloud"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "2544f76f25f8fbe0",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "Point of Sale (POS) and Payment Systems Statistics infographic for July 2023",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFlPSjhUV2ZycDlXcjRrdlZIWWdTVjQ5YWFSMDUycXJmcHJSSm5ROGZ0el8tR0l3NzZUNGNDeTJIY3hGUzh3azBtcmJFUDdyUTZyYWt5ZGNpX0NuSHhQRmVseTlXM1RVQk93SGQ4VGJCbHRDVnBiZjFCalRxaFdpUEVqenJGUFJkeWRuNDQ5NzZnd2xvMFhVaVhwVllFQ0xBWWgzNlZMQUpVQ2psUkp5LQ?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2023-08-09T07:00:00+00:00",
+      "published_date": "2023-08-09",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "b19502b09a8a0daf",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Retail Payment Services and Card Schemes Regulation",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa09WVW9ZaDdEeXoxRFY4c3laeXkwd3QtTXA2bDhqUzRQVmZMa3h2S0RvZWt3QlRhRlFLWTEzMEoyRGpfOTEyY1VCTnloMFJIenZJaEFMT0I3dXV1QThfOTFJaTJ2NkRGZnYxT1VXd1VWMnRweGJORXRHbm9QSmlKR1ZMZXRNZnljMFNscWZzZVhvRS1RZm9YRGxyYw?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-07-10T19:47:45+00:00",
+      "published_date": "2023-07-10",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "916d0d3be3a4f795",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Binding Force of Electronic Signature and Documents",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnluWlhNNmtqQVlwa2ZTSkdIaEc2S3V2eEJEV2tidVJwVF9yeGZLd0djOS1XbGxuMktXM2lXZHh3WXBwUDQ3VjJic2dJeDE5YUxETkxiVVRHTHFSZzFudG5XdldvNDFEUEJBdXBKTVBIcldUVm02UGNteFJiS2JlemZBNGZpLVZyYnJGYmlJRDVjYUFhOHdv?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-07-10T18:15:37+00:00",
+      "published_date": "2023-07-10",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "API/eKYC/biometrics"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "7f528ab297938bbd",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "Outsourcing Regulation for Banks",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kMldLZWl6dTZsdEZYcEtxN3p4dlN3ZUhNbWVubFRTWjNaS3JaTUhRSmFoNW4wUXFkMkFvOVl2U3ZmbWZJeDlxREVwQ0EzQno4cGNtUkZZcnA3eTN2c24wTlQ1U1ZURE5seXowSmVJXzRpV2FnRlp3ekdoQVM?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-07-10T14:00:51+00:00",
+      "published_date": "2023-07-10",
+      "categories": [
+        "Cloud, Outsourcing & Third-Party"
+      ],
+      "matched_keywords": [
+        "outsourcing/third-party"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "c67b3d7ae4376911",
+      "source_id": "cbuae",
+      "regulator": "CBUAE",
+      "authority": "Central Bank of the UAE",
+      "jurisdiction": "UAE",
+      "title": "3.1.2. Retail Payment Services and Card Schemes Regulation",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUgza1otQ0dzMVJOT0NvWldHM3hvbWxSRG9Ra0hIQ0FTSTMxM0hkNXB3enJyM3FFalJ0T0hkbXE1cWdwd1Z1MUdhcmxvRzdsTm83RWpKRzByaFE2STJXZVNrckNGVUJxR1ZqWUN4YlVyQ0FPallNSEZjQkctZUFlQWVtWEF3WlFfOXgycnJfRV9VZjRpcWs1cEpEeDV3bGgw?oc=5",
+      "source_publisher": "Rulebook CBUAE",
+      "published_at": "2023-07-09T00:55:55+00:00",
+      "published_date": "2023-07-09",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "919e3e513f06344c",
+      "source_id": "cbb",
+      "regulator": "CBB",
+      "authority": "Central Bank of Bahrain",
+      "jurisdiction": "Bahrain",
+      "title": "Point of Sale (POS) and Payment Systems Statistics infographic for May 2023",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQnRxekxTcDJiV3BrSU9ZSHpGOThYVV9GT2JmdF9tYVFpLVlpTTkwbnZJaldOci1vQTcwZHhXNjhOdnhlckNxS2hjVTRNOW1xQnJqcTZ4d2VjbWJNMUN2cGZfdjdMRVJJc1BCT21sSlYweXJFZWpqSVpobzZEUENhLUprMjRZTzRyVU1DX3ZJY3ozVDloSTlWZjRkN1ROMkxmSkpyeElzRlhCSWxaZjIw?oc=5",
+      "source_publisher": "Central Bank of Bahrain",
+      "published_at": "2023-06-13T07:00:00+00:00",
+      "published_date": "2023-06-13",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "9fc2a721bb5304c4",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "SAMA Permits 3 New Fintech Innovators to Operate Under its Regulatory Sandbox",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wYUdKTy1LLVJQcDZYUWVqeWtsUXl5d3lIb2RlVkhORWdscDlZNUIyZmtxZnBCQmhQdjJSLTRDMlR0aVBtRWVZTUZJQ1R6YktMRmNUMHItempWVEJXSDJNM3VMQjk4c1pFUFljNURn?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2023-05-31T07:00:00+00:00",
+      "published_date": "2023-05-31",
+      "categories": [
+        "FinTech & Virtual Assets"
+      ],
+      "matched_keywords": [
+        "FinTech",
+        "regulatory sandbox"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    },
+    {
+      "id": "ee7757ba0061944a",
+      "source_id": "cbk",
+      "regulator": "CBK",
+      "authority": "Central Bank of Kuwait",
+      "jurisdiction": "Kuwait",
+      "title": "Instructions for Regulating the Electronic Payment of Funds May 2023",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGtycnVvSHhSUjhpNjk0MzBIWWRTYjFxUEdzRktLWGdCVlpHdTRyMUlfZThIUlROdl9PRmctNU1MRmtfaFVzTGxNamtjcExFUGcwUWo0WUtjTGxXeGVGcE56bHRlWjRQMkpvMFFuQV9MeHNQbHRzZzl3T19FN0JxWmtacWpKQWstMGEtMkx1eGpkdw?oc=5",
+      "source_publisher": "بنك الكويت المركزي",
+      "published_at": "2023-05-14T07:00:00+00:00",
+      "published_date": "2023-05-14",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2026-12-30T05:32:28+00:00"
+    }
+  ]
+}

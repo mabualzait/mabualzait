@@ -1,0 +1,51 @@
+name: Update MENA Tech Regulations
+
+on:
+  schedule:
+    # Run twice daily at 02:17 and 14:17 UTC (06:17 and 18:17 Asia/Dubai)
+    - cron: "17 2 * * *"
+    - cron: "17 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-mena-tech-regulations
+  cancel-in-progress: false
+
+jobs:
+  update-mena-tech-regulations:
+    name: Sync MENA Banking IT & AI Regulations
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Sync MENA tech regulations
+        run: python scripts/update_mena_tech_regulations.py
+
+      - name: Commit and push updates
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/mena_tech_regulations.json data/MENA_TECH_REGULATIONS.md
+          if git diff --cached --quiet; then
+            echo "No MENA tech regulation changes to commit."
+            exit 0
+          fi
+          git commit -m "🤖 Auto-update MENA tech regulations [skip ci]"
+          git pull --rebase origin main
+          if ! git push origin HEAD:main; then
+            echo "Push race detected; rebasing and retrying once..."
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
