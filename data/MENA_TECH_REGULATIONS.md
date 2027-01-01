@@ -1,6 +1,6 @@
 # 🏦 MENA Banking IT, AI & Technology Regulations Archive
 
-> 🕒 **Last synced:** `2026-12-31 20:55 UTC` (`2027-01-01 00:55 Asia/Dubai`) &nbsp;•&nbsp; 📡 **Active feeds:** `10/10` &nbsp;•&nbsp; 📚 **Tracked items:** `200` (capped at 200 newest)
+> 🕒 **Last synced:** `2027-01-01 09:48 UTC` (`2027-01-01 13:48 Asia/Dubai`) &nbsp;•&nbsp; 📡 **Active feeds:** `10/10` &nbsp;•&nbsp; 📚 **Tracked items:** `200` (capped at 200 newest)
 
 Automated archive of IT, AI, cybersecurity, cloud, open banking, digital payments, and FinTech regulatory developments from MENA central banks and financial regulators. Built using the same automated regulatory-intelligence approach as [CIRA](https://github.com/mabualzait/CIRA).
 
@@ -8,6 +8,7 @@ Automated archive of IT, AI, cybersecurity, cloud, open banking, digital payment
 
 | Date | Regulator | Jurisdiction | Category | Announcement |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-31 | **SAMA** | Saudi Arabia | Digital Banking & Payments | [Emphasizing the Importance to Be Prepared to Link with Open Banking Service Providers](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDlUbnpiVTV5ZDUtRHBTel9aQjFpX3JYQklTTVZtM1hJd0o1OXdkOTFxTzR1UDB1dUdKMS1ESVU3VEE1d3ZoNW5BTHc3OGlQcm94ZlZlSktFOGU2MFRfRGJTMlFkbmE4WDVIRnZVWG5iWmt5U3hINWFURldCblUzaDdNVmxKNHNuOU93XzZPRTkxUTNtdFB5TnZacE1yb0JrR3hjSw?oc=5) |
 | 2026-12-30 | **CBUAE** | UAE | Digital Banking & Payments | [Aani Delivers a Transformational Leap in the UAE’s Digital Payments Landscape: 12.5 Million Users and Instant Transfers in 3 S](https://news.google.com/rss/articles/CBMihwJBVV95cUxPOGUtYkxuN2ZLM0FVNXlxOGE0Njh4ZmxkdXZPU1Y3TVRpaGpNVFBqb2NEbHQ5MUh2S0EydVVIcFk2dWJqWVlrUktpRXZSUzZ0VXNQancxRXE4QmJIQjFQUF84NFdCRFJxQ3duaWpTZUlLcFY0XzhKYk5kcVlTRnd1Zk1pZVJURDZnMVNNeGxwWTYyWFk5WV96U0ZGU1hzUmNnemxyNmxoS0JSSG1tY0syVU1ua1I3TFhCU1dfd1VSMUhyQ0dIRDVLbU5PUjVyUDlJbUo0b0x1RXNvUTl2LTFsLVZsc2J1TGx4aEQzM05YVWxiLVlrRHF2R3J3WUxSRnh2RkZ5U0Vhbw?oc=5) |
 | 2026-12-25 | **CBUAE** | UAE | Cyber & Resilience | [Article (15) Protection of Data and Cybersecurity](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcU94OS1FX3RsNEIycVNkdUFyV1U2bWtxMkFkdEtqRVJTVlhZWkFWLThXc0Nkc19yUXZtZU0yR0JMSTBVLUZoVDdaRzJZZ2ZsNHhVSzA3dE5rY3JuNmJ4THNaVkI4U2V1SjVkbi1Va09aMFA1NEdjZHc2WTI5YjJkaFN2aTlyR0stcl9HdTZweGxGUQ?oc=5) |
 | 2026-12-25 | **SAMA** | Saudi Arabia | Digital Banking & Payments | [SAMA Issues the Updated Oversight Framework of the Payment Systems and Their Operators](https://news.google.com/rss/articles/CBMib0FVX3lxTE9OYWpCM3ZaRjByaU9jSS1ZT21kalZZcHl6ZXdnTV9MNC1lM2VBbEltd2ZORG9LUW1ENHRaLTZIMS1iWEMwRURTQmlXVk8yN0VCRm5Dd0NDSkJ4VzJQY2NrbDBkbm5Mc042MlB0d3gxbw?oc=5) |
@@ -183,6 +184,7 @@ Automated archive of IT, AI, cybersecurity, cloud, open banking, digital payment
 | 2024-03-31 | **QCB** | Qatar | Cyber & Resilience | [Insurance Sector Cyber Security Regulation](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2E1Umd4a2ZiT0t5S2U0LTZLRUd1RzBOWldHNWUzOUQyTk5SNHZ0ZHdjMlhXUERlUnMxcjdFdEtuRmpDZ05uT0VacmZzSzNOaFpTMGg0MmNiT1NDQS1jZlVQN2lGZVQtbVdZRnZrT01CdWRqQzJUeG1OeFpXdTN2OWxrVkstajFuOU9peGN5S2U2RE4wYnVobUJxVGlFN2k2Qi1YbWk1SkltMTQ?oc=5) |
 | 2024-03-30 | **QCB** | Qatar | Cyber & Resilience | [Information Security](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KVWZxejVoSTB4THp2d21SSkNCSWxIbmRlZjl6aW10bGNZeVdSbmNfS0VBeXVRckRVVjVXRE5xSVJZUjJEU2tmVk5lVmxqS0ZzSmN5eExNU2ppQVJkWmwxdGpLTVhrY1BJ?oc=5) |
 | 2024-03-11 | **CBB** | Bahrain | FinTech & Virtual Assets | [Director of Fintech & Innovation Unit at CBB named in Women in FinTech Powerlist 2023](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDJZZHNFMDc3UUlObmJZNGh6N3lvR1M4ai1teGIycHdySy1KbVFnZW9HMzZ1WFNURmpxMU5PcktYVUcwVjNOU2xoakxIQlNvSFg0S044REpDcS1Hb0xHU1BUaGNHZVBneUNFYk1KeFlkM1ZvMURyejdkczJaMklWQ1pFanFxTC1ZYlZyakhyb0tta2g1WUJTNU05dmRhLV9iZmRjYWdMd1NjakV2cUtJOFotZU1NWHg4RXJieQ?oc=5) |
+| 2024-03-10 | **CBE** | Egypt | Digital Banking & Payments | [Payment Systems and Services Oversight Framework](https://news.google.com/rss/articles/CBMiggJBVV95cUxPbHZMNEJWQkNQWVFySHFaenRESUNIdkoyQjBqU0Z6N21zaVAtTEZGMEQ1anBIZGpBWUdyNXdwTHZNSEl3U2xJUVhLR1d6bFdiYnhtb3BPY3YwSm96d00wWEgxZWxUUlBwdEc2VjJEU0NVRWtfS3EyajZQaE1JaWJvY2ZZeXpjRlhKdnRHN0hHMlR1UU5LVGpWTkFMNHhYMGp0bzdCUXN3a2ROUV9vMzNzbklESVBsaW9DMi1lYUlGOU1zTm1JbHFTNUxGellKWTVqSFhFMUZvUnIxeTNPSFBQTXBUR3FPRXozNXpwTXRIX1ptZm01LVFhaVhldFY5Zk16cVE?oc=5) |
 | 2024-02-19 | **QCB** | Qatar | Digital Banking & Payments | [Banks and authorized payment service providers for Qatar Mobile Payment (QMP)](https://news.google.com/rss/articles/CBMizwFBVV95cUxOczNkSUhJdk9FLTNpOWs2WmRjdU10N1VObVRQXzlmeGdWVU1aSDg2LUxoc3dIX3B5bHV1MHc3ZGJ1eWtXX0VmY0QwQkhBM2JlWjBaa1NrYkRWd2RUYnpEOVNOWWxHaHJEcVdiaWU4bVhVcm92LXJkZDlZYks4S1lCaVlOaHdqYV9EdHNVZHdoYllJVzJBdzlYMjRQbzZiRnpIOTktenFsZ3lDZUZHZi1SV1N1Q2xQQ18xd1gtNkFhRExsdDJTakJ2ZWxzajhjMmc?oc=5) |
 | 2024-02-19 | **QCB** | Qatar | Digital Banking & Payments | [Qatar Central Bank will launch FAWRAN instant payment service](https://news.google.com/rss/articles/CBMiXkFVX3lxTE03RldkeWVPc2s1VGxyMEZoVGl1aW9jQ3JOSU9Ec1hrZVNGa0tod2xSSGhtU3VOZWJweVJTVTdxOHZRNnI0ZFhhNjBOWFoyVC1Ic09Qd09sNHlHa2hpQkE?oc=5) |
 | 2024-02-13 | **QCB** | Qatar | Digital Banking & Payments | [Payment Services Regulation (Licensing and Regulating Payment Service Providers)](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWHRONUhTOTFtekcwLXVaMjNHUGYwVTExRmlfRmhnTmZUYkh4ZDBlcl9od1RHZDY0cnpQeUVoRC00YmdxU0k2Vmp6QXdDVlFrQ29NZkktZVNLaTdIUlg2R2IxbEhoTDhlZXBKZlU5RmRCRGJtYzk3ank3NXhieVBWZnhWSTlZckNLVGlxQw?oc=5) |
@@ -206,23 +208,21 @@ Automated archive of IT, AI, cybersecurity, cloud, open banking, digital payment
 | 2023-09-08 | **CBUAE** | UAE | Cyber & Resilience | [Annex II: Guidance on the Best Practices for Technology Risk and Information Security](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdktLcjNoOGI4M3FoVE1xSS1hV3phVi03bWJHcVFhQVE0UkxkMmo4R0VQZUF3WFl1d1VWRXlLTUkzRURPME5hU210Zmk2MUxzSVNNTzR4QVZEVG41Z0U4YmJZclNmWVJDdTNjVFB4SlVNcFRQTjNjSDlYQXFMOHRSemlxRl9FM1VURUx1UEphSVotUjFwRk94Z1J3dzcwcFBWOVB6M1B3QkVOTG82OEd1eG1OYmVJVEM5?oc=5) |
 | 2023-08-17 | **CBUAE** | UAE | Cloud, Outsourcing & Third-Party | [Cloud Computing](https://news.google.com/rss/articles/CBMibkFVX3lxTFB6bk9fNFlkU1k2Wk8wQUQtWFY0OTFTLTg1eVFBMUhSbFZST1M1RGNCaUo0V2tQc3ZCRkdMLUw4cHlmR0ZxYl9kMk52ZUV6Q1pYczJHc1ltdnNCTXIyeXkzOFE5LTFLSHBzajlOZkdn?oc=5) |
 | 2023-08-10 | **CBE** | Egypt | Cyber & Resilience | [The Central Bank of Egypt Shares its Pioneering Cybersecurity Experience to the Ghanaian Counterpart](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT2hCN3VlSUdvWlJvTEVYc2pxWjBCRUV5WUJOQmVPTC1aZXNXQjZSdE44a2NsQUIyYkpOSmdJNHhEb1dBcC1jZWYxZ2FLQkRESXVLTC1pTEhCQXlfSmtXNktCbkEzWXJSWmc5NWhXanNqYzQ4aGRKTjN5bm1IRkQ0UW5GRGFYd3I1LUg5SXpjcm9rOThEY0NMX3Vfemo3d2plaHhVR0k2b1ROZjBpSFZvZzMyUUtvaWR4Qmp2d3VLS3NLZFdHbFBkWm1Ub09GZG9sYkZkaEtUS3NYcmlWNmhKYmJic3VWWlE0YlJHRFNkVFd4YWI4NkFmSkJn?oc=5) |
-| 2023-08-09 | **CBB** | Bahrain | Digital Banking & Payments | [Point of Sale (POS) and Payment Systems Statistics infographic for July 2023](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFlPSjhUV2ZycDlXcjRrdlZIWWdTVjQ5YWFSMDUycXJmcHJSSm5ROGZ0el8tR0l3NzZUNGNDeTJIY3hGUzh3azBtcmJFUDdyUTZyYWt5ZGNpX0NuSHhQRmVseTlXM1RVQk93SGQ4VGJCbHRDVnBiZjFCalRxaFdpUEVqenJGUFJkeWRuNDQ5NzZnd2xvMFhVaVhwVllFQ0xBWWgzNlZMQUpVQ2psUkp5LQ?oc=5) |
-| 2023-07-10 | **CBUAE** | UAE | Digital Banking & Payments | [Retail Payment Services and Card Schemes Regulation](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa09WVW9ZaDdEeXoxRFY4c3laeXkwd3QtTXA2bDhqUzRQVmZMa3h2S0RvZWt3QlRhRlFLWTEzMEoyRGpfOTEyY1VCTnloMFJIenZJaEFMT0I3dXV1QThfOTFJaTJ2NkRGZnYxT1VXd1VWMnRweGJORXRHbm9QSmlKR1ZMZXRNZnljMFNscWZzZVhvRS1RZm9YRGxyYw?oc=5) |
 
 ## 📡 Monitored MENA Regulators & Feed Status
 
 | Regulator | Authority | Jurisdiction | Feed Type | Official Portal | Status | Fetched | Kept | Tracked |
 | :--- | :--- | :--- | :--- | :--- | :---: | ---: | ---: | ---: |
-| **DFSA** | Dubai Financial Services Authority | UAE (DIFC) | Official RSS | [Portal](https://www.dfsa.ae/news) | ✅ OK (fallback) | 120 | 50 | 25 |
-| **CBUAE** | Central Bank of the UAE | UAE | Google News RSS | [Portal](https://www.centralbank.ae/en/news-and-publications/news-and-insights/) | ✅ OK | 100 | 25 | 21 |
-| **SAMA** | Saudi Central Bank | Saudi Arabia | Google News RSS | [Portal](https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx) | ✅ OK | 100 | 33 | 23 |
+| **DFSA** | Dubai Financial Services Authority | UAE (DIFC) | Official RSS | [Portal](https://www.dfsa.ae/news) | ✅ OK (fallback) | 120 | 51 | 25 |
+| **CBUAE** | Central Bank of the UAE | UAE | Google News RSS | [Portal](https://www.centralbank.ae/en/news-and-publications/news-and-insights/) | ✅ OK | 100 | 25 | 20 |
+| **SAMA** | Saudi Central Bank | Saudi Arabia | Google News RSS | [Portal](https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx) | ✅ OK | 100 | 34 | 24 |
 | **ADGM FSRA** | ADGM Financial Services Regulatory Authority | UAE (ADGM) | Google News RSS | [Portal](https://www.adgm.com/media/announcements) | ✅ OK | 99 | 39 | 24 |
-| **CBB** | Central Bank of Bahrain | Bahrain | Google News RSS | [Portal](https://www.cbb.gov.bh/media-center/) | ✅ OK | 100 | 56 | 12 |
+| **CBB** | Central Bank of Bahrain | Bahrain | Google News RSS | [Portal](https://www.cbb.gov.bh/media-center/) | ✅ OK | 100 | 56 | 11 |
 | **QCB** | Qatar Central Bank | Qatar | Google News RSS | [Portal](https://www.qcb.gov.qa/) | ✅ OK | 100 | 37 | 36 |
 | **CBK** | Central Bank of Kuwait | Kuwait | Google News RSS | [Portal](https://www.cbk.gov.kw/) | ✅ OK | 100 | 16 | 7 |
-| **CBO** | Central Bank of Oman | Oman | Google News RSS | [Portal](https://cbo.gov.om/) | ✅ OK (fallback) | 102 | 5 | 5 |
-| **CBJ** | Central Bank of Jordan | Jordan | Google News RSS | [Portal](https://www.cbj.gov.jo/) | ✅ OK | 100 | 41 | 40 |
-| **CBE** | Central Bank of Egypt | Egypt | Google News RSS | [Portal](https://www.cbe.org.eg/) | ✅ OK | 100 | 8 | 7 |
+| **CBO** | Central Bank of Oman | Oman | Google News RSS | [Portal](https://cbo.gov.om/) | ✅ OK (fallback) | 101 | 5 | 5 |
+| **CBJ** | Central Bank of Jordan | Jordan | Google News RSS | [Portal](https://www.cbj.gov.jo/) | ✅ OK | 100 | 37 | 40 |
+| **CBE** | Central Bank of Egypt | Egypt | Google News RSS | [Portal](https://www.cbe.org.eg/) | ✅ OK | 100 | 9 | 8 |
 
 ## 🔍 Filtering & Classification Methodology
 

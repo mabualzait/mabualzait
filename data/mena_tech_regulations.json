@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T20:55:38+00:00",
-  "updated_at_utc": "2026-12-31 20:55 UTC",
-  "updated_at_dubai": "2027-01-01 00:55 Asia/Dubai",
+  "updated_at": "2027-01-01T09:48:09+00:00",
+  "updated_at_utc": "2027-01-01 09:48 UTC",
+  "updated_at_dubai": "2027-01-01 13:48 Asia/Dubai",
   "active_feeds": 10,
   "total_feeds": 10,
   "total_items": 200,
@@ -16,7 +16,7 @@
       "official_portal": "https://www.dfsa.ae/news",
       "status": "ok",
       "fetched_count": 120,
-      "kept_count": 50,
+      "kept_count": 51,
       "tracked_count": 25,
       "used_fallback": true,
       "error": null
@@ -31,7 +31,7 @@
       "status": "ok",
       "fetched_count": 100,
       "kept_count": 25,
-      "tracked_count": 21,
+      "tracked_count": 20,
       "used_fallback": false,
       "error": null
     },
@@ -44,8 +44,8 @@
       "official_portal": "https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx",
       "status": "ok",
       "fetched_count": 100,
-      "kept_count": 33,
-      "tracked_count": 23,
+      "kept_count": 34,
+      "tracked_count": 24,
       "used_fallback": false,
       "error": null
     },
@@ -73,7 +73,7 @@
       "status": "ok",
       "fetched_count": 100,
       "kept_count": 56,
-      "tracked_count": 12,
+      "tracked_count": 11,
       "used_fallback": false,
       "error": null
     },
@@ -113,7 +113,7 @@
       "feed_type": "google_news_rss",
       "official_portal": "https://cbo.gov.om/",
       "status": "ok",
-      "fetched_count": 102,
+      "fetched_count": 101,
       "kept_count": 5,
       "tracked_count": 5,
       "used_fallback": true,
@@ -128,7 +128,7 @@
       "official_portal": "https://www.cbj.gov.jo/",
       "status": "ok",
       "fetched_count": 100,
-      "kept_count": 41,
+      "kept_count": 37,
       "tracked_count": 40,
       "used_fallback": false,
       "error": null
@@ -142,13 +142,33 @@
       "official_portal": "https://www.cbe.org.eg/",
       "status": "ok",
       "fetched_count": 100,
-      "kept_count": 8,
-      "tracked_count": 7,
+      "kept_count": 9,
+      "tracked_count": 8,
       "used_fallback": false,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "c9278cda59cb7915",
+      "source_id": "sama",
+      "regulator": "SAMA",
+      "authority": "Saudi Central Bank",
+      "jurisdiction": "Saudi Arabia",
+      "title": "Emphasizing the Importance to Be Prepared to Link with Open Banking Service Providers",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDlUbnpiVTV5ZDUtRHBTel9aQjFpX3JYQklTTVZtM1hJd0o1OXdkOTFxTzR1UDB1dUdKMS1ESVU3VEE1d3ZoNW5BTHc3OGlQcm94ZlZlSktFOGU2MFRfRGJTMlFkbmE4WDVIRnZVWG5iWmt5U3hINWFURldCblUzaDdNVmxKNHNuOU93XzZPRTkxUTNtdFB5TnZacE1yb0JrR3hjSw?oc=5",
+      "source_publisher": "البنك المركزي السعودي",
+      "published_at": "2026-12-31T12:21:14+00:00",
+      "published_date": "2026-12-31",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "open banking/finance"
+      ],
+      "summary": "",
+      "fetched_at": "2027-01-01T09:48:09+00:00"
+    },
     {
       "id": "b87defca0e2ad8d5",
       "source_id": "cbuae",
@@ -168,7 +188,7 @@
         "payment rails"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "8a405e815755854e",
@@ -208,7 +228,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "cd5c37af4a40d02a",
@@ -228,7 +248,7 @@
         "information security"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "b8e5464184660026",
@@ -248,7 +268,7 @@
         "CBDC"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "4901bdc4e4f53120",
@@ -268,7 +288,7 @@
         "API/eKYC/biometrics"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "ea12d7915132ebe6",
@@ -288,7 +308,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "e50d5a3941b4091b",
@@ -308,7 +328,7 @@
         "CBDC"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "88d5903626bf7b9c",
@@ -328,7 +348,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "04d78377f8f0fed5",
@@ -348,7 +368,7 @@
         "open banking/finance"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "d1d9b651d8f1e13d",
@@ -368,7 +388,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "a0fdbd9be6e6a48c",
@@ -389,7 +409,7 @@
         "payment rails"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "beafec062bfa8f45",
@@ -410,7 +430,7 @@
         "AI governance/adoption"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "6c7d99d3d6faba0d",
@@ -430,7 +450,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "0859344ab3ccb7db",
@@ -453,7 +473,7 @@
         "RegTech/SupTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "7902f4f09b310268",
@@ -473,7 +493,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "0039454d7a8564fa",
@@ -493,7 +513,7 @@
         "artificial intelligence"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "c28472851457c83d",
@@ -513,7 +533,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f121ee11ea227918",
@@ -573,7 +593,7 @@
         "digital banking"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "7b318f19c002e6d9",
@@ -593,7 +613,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "803e8025a84f4598",
@@ -613,7 +633,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "39dbaf5e43507c3a",
@@ -633,7 +653,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "522b766c0c05fa58",
@@ -653,7 +673,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "b7206b640e0a3ce6",
@@ -673,7 +693,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "ee6a87527cbb4f12",
@@ -693,7 +713,7 @@
         "CBDC"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "06409b37c76c0e8a",
@@ -713,7 +733,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "40ca618d78284127",
@@ -733,7 +753,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "2e329b1b56e70712",
@@ -754,7 +774,7 @@
         "AI governance/adoption"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "7afe18881396909f",
@@ -777,7 +797,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "bce4a5c19ab9208b",
@@ -797,7 +817,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "1470c646eb9b57ff",
@@ -817,7 +837,7 @@
         "CBDC"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "dee1150dbd2c4adc",
@@ -857,7 +877,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "688672e8f487b1ad",
@@ -877,7 +897,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "dd6bb832b4dd046c",
@@ -897,7 +917,7 @@
         "open banking/finance"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "8e2097b53caef7c2",
@@ -917,7 +937,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "2dc22c35a5637414",
@@ -937,7 +957,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "e65ff6d09a01ec5a",
@@ -957,7 +977,7 @@
         "regulatory sandbox"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "edbd326bb2ccbac0",
@@ -977,7 +997,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "32353159d26dc8eb",
@@ -997,7 +1017,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "35b3f38a35a6411b",
@@ -1017,7 +1037,7 @@
         "IT governance"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "1ac96ce8e4f0f37a",
@@ -1039,7 +1059,7 @@
         "open banking/finance"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "984595fff3b762ea",
@@ -1059,7 +1079,7 @@
         "open banking/finance"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "12a8e824ec38d3d8",
@@ -1079,7 +1099,7 @@
         "API"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "4a0005df9e235b9f",
@@ -1099,7 +1119,7 @@
         "artificial intelligence"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "3b674cd06cc2ae4d",
@@ -1119,7 +1139,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "efacd81c5f13385f",
@@ -1139,7 +1159,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "78474043d07d84f7",
@@ -1159,7 +1179,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-30T05:33:54+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "344bc1da04f69b63",
@@ -1179,7 +1199,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "df43e6f09abbac4a",
@@ -1200,7 +1220,7 @@
         "artificial intelligence"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "b990bd73521f49b6",
@@ -1220,7 +1240,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "e4ee3db799c212bc",
@@ -1240,7 +1260,7 @@
         "cloud"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "47923a9545852795",
@@ -1260,7 +1280,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "e6b494161708bab6",
@@ -1280,7 +1300,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "853a7a26fdc87860",
@@ -1300,7 +1320,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "c8e175b2f0369ef9",
@@ -1320,7 +1340,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "e5f01886213a74d1",
@@ -1340,7 +1360,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f03f36040438d1de",
@@ -1360,7 +1380,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "387ed9e4c3fbae00",
@@ -1380,7 +1400,7 @@
         "artificial intelligence"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "4c78495fffed55dc",
@@ -1400,7 +1420,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "c4b1dfb9d1b38ae6",
@@ -1420,7 +1440,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "4dca505c8f34ee51",
@@ -1440,7 +1460,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "04b5366f3d903709",
@@ -1460,7 +1480,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "913d1f0b6011ca38",
@@ -1480,7 +1500,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "1d39e9983e11356a",
@@ -1500,7 +1520,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "55f6b8ff619c2715",
@@ -1520,7 +1540,7 @@
         "operational resilience"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "78b5dbf5ff51d1f5",
@@ -1540,7 +1560,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "2eac8d7ee6f7685d",
@@ -1562,7 +1582,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f36583693ce7dfa2",
@@ -1582,7 +1602,7 @@
         "AI"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "e8adc8d11a378540",
@@ -1602,7 +1622,7 @@
         "AI"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "4a55ef5c179251ab",
@@ -1623,7 +1643,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "d82b4bbdf8c00f70",
@@ -1664,7 +1684,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "524ea8284d871775",
@@ -1684,7 +1704,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "19adc5dc9b7c99a0",
@@ -1704,7 +1724,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "aeb95673ca8b752d",
@@ -1724,7 +1744,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "a1ac991837acb2dd",
@@ -1744,7 +1764,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "61c36b40af5c6170",
@@ -1764,7 +1784,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "196414a1ae7c000c",
@@ -1784,7 +1804,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "99b169ad24cbe966",
@@ -1804,7 +1824,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "40167db2963c32cf",
@@ -1824,7 +1844,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "e53932241eb5a8fc",
@@ -1844,7 +1864,7 @@
         "open banking/finance"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "61c09e91b4579b7b",
@@ -1864,7 +1884,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "fd42541135336ae7",
@@ -1884,7 +1904,7 @@
         "AI"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "b2a64f8d3259dc33",
@@ -1904,7 +1924,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "916f9f8ba813f9a6",
@@ -1924,7 +1944,7 @@
         "information security"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "275c8256f1b2e747",
@@ -1946,7 +1966,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f514d479413d8aa7",
@@ -1967,7 +1987,7 @@
         "CBDC/DLT/VASP"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "fead28a876575b76",
@@ -2008,7 +2028,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "7be52368e0518050",
@@ -2028,7 +2048,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "48e8c40825ae7263",
@@ -2071,7 +2091,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "6dffcb7c228b2a3a",
@@ -2113,7 +2133,7 @@
         "machine learning"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "c8f0f5903d72dc48",
@@ -2133,7 +2153,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "b118abd55992d617",
@@ -2153,7 +2173,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "696b7e219662e6f4",
@@ -2173,7 +2193,7 @@
         "regulatory sandbox"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "8ca19563ec7c7542",
@@ -2193,7 +2213,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "b07dac1fb7856aaf",
@@ -2213,7 +2233,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "cc866b17266647fc",
@@ -2233,7 +2253,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "e2098a49ec817ace",
@@ -2253,7 +2273,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "a334a0e21404721d",
@@ -2273,7 +2293,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "213fe536e3f499f1",
@@ -2293,7 +2313,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "4ca8fc801f656e66",
@@ -2313,7 +2333,7 @@
         "IT governance"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "310dcc619c71d344",
@@ -2353,7 +2373,7 @@
         "data protection"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "d6fe8d148b19671b",
@@ -2373,7 +2393,7 @@
         "IT governance"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "083df91e314275ac",
@@ -2393,7 +2413,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "c231408a8d105a70",
@@ -2413,7 +2433,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "c0b700cb1ec53d7f",
@@ -2433,7 +2453,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "9d7d21ccf51dd393",
@@ -2453,7 +2473,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "d49ffd428a636d61",
@@ -2473,7 +2493,7 @@
         "AI"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "9c6791543bb0b27a",
@@ -2494,7 +2514,7 @@
         "regulatory sandbox"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "3ef47414d3d7c2a9",
@@ -2514,7 +2534,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "d626133139d92450",
@@ -2534,7 +2554,7 @@
         "CBDC"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "d9f2329dc09b4f4b",
@@ -2554,7 +2574,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "3e27468fabfbeba2",
@@ -2594,7 +2614,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "2956a3d3e17186b0",
@@ -2614,7 +2634,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "86e3c1ad74c62ad0",
@@ -2634,7 +2654,7 @@
         "digital banking"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "6a47ae14f1bfe7a6",
@@ -2654,7 +2674,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "b1bafd5273147a20",
@@ -2674,7 +2694,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "746138d72eaf9c74",
@@ -2694,7 +2714,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "3069e868d587e6f7",
@@ -2714,7 +2734,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "5302276c637f855e",
@@ -2754,7 +2774,7 @@
         "CBDC"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "98a8441d4deb34aa",
@@ -2774,7 +2794,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f7c91a8508340646",
@@ -2794,7 +2814,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "e5fadb8437a9ce13",
@@ -2814,7 +2834,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "d7f5ea104a91f433",
@@ -2834,7 +2854,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "754c0e51b1f4d5ab",
@@ -2854,7 +2874,7 @@
         "open banking/finance"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "17c4e84197726e37",
@@ -2874,7 +2894,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "ccaaea37ce1a795f",
@@ -2894,7 +2914,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "7a983a01f42ddbcf",
@@ -2914,7 +2934,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "6f9d3053910969ba",
@@ -2934,7 +2954,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "756644c2c6b0d0b1",
@@ -2954,7 +2974,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "5f0cfb401c57cec1",
@@ -2974,7 +2994,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "935ef95fac66f5d5",
@@ -2994,7 +3014,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "3eafbc49a745b403",
@@ -3014,7 +3034,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "051c8ef051cca22a",
@@ -3034,7 +3054,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "ae537424c11ddf92",
@@ -3054,7 +3074,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "577cd83a18176140",
@@ -3074,7 +3094,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "ac060cb069927754",
@@ -3094,7 +3114,7 @@
         "regulatory sandbox"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "1622db365032cff7",
@@ -3114,7 +3134,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "66797cd85e5265e1",
@@ -3134,7 +3154,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "3e75eeeeff4fe6e8",
@@ -3154,7 +3174,7 @@
         "cloud"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f55634f5d7e8cadb",
@@ -3175,7 +3195,7 @@
         "regulatory sandbox"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "28f76e85f4f81cdb",
@@ -3195,7 +3215,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f47f0deec677a808",
@@ -3215,7 +3235,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "33257f8787f73b8a",
@@ -3255,7 +3275,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f8a1b41d5e33c941",
@@ -3275,7 +3295,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "952d61fa7e9e5888",
@@ -3295,7 +3315,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f53286789193e276",
@@ -3335,7 +3355,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "5b88c71ead5142b5",
@@ -3355,7 +3375,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "78ca83e7f980a896",
@@ -3375,7 +3395,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f235a27bb18d0d73",
@@ -3395,7 +3415,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "bfa7ec0b9cfbbd26",
@@ -3415,7 +3435,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "dc81bf06fe790025",
@@ -3435,7 +3455,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "17749317d09b9908",
@@ -3455,7 +3475,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "ea63dc43d54838ce",
@@ -3475,7 +3495,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "94b54b503bd75f07",
@@ -3495,7 +3515,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "6a8c8bf96821a99b",
@@ -3515,7 +3535,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "040a954bd3aa4c26",
@@ -3535,7 +3555,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "97936ed0804e0aeb",
@@ -3555,7 +3575,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "4641f92bb97bb230",
@@ -3575,7 +3595,7 @@
         "cloud"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "67ead2c5f5e03b82",
@@ -3595,7 +3615,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "664e95fdd0aeedf2",
@@ -3617,7 +3637,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "46d06ec5d571a8c0",
@@ -3637,7 +3657,7 @@
         "cybersecurity"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f9f80db99ac03f69",
@@ -3657,7 +3677,7 @@
         "information security"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "bb35c6e29bf83ddd",
@@ -3677,7 +3697,27 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
+    },
+    {
+      "id": "cc834acbaafe3e79",
+      "source_id": "cbe",
+      "regulator": "CBE",
+      "authority": "Central Bank of Egypt",
+      "jurisdiction": "Egypt",
+      "title": "Payment Systems and Services Oversight Framework",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbHZMNEJWQkNQWVFySHFaenRESUNIdkoyQjBqU0Z6N21zaVAtTEZGMEQ1anBIZGpBWUdyNXdwTHZNSEl3U2xJUVhLR1d6bFdiYnhtb3BPY3YwSm96d00wWEgxZWxUUlBwdEc2VjJEU0NVRWtfS3EyajZQaE1JaWJvY2ZZeXpjRlhKdnRHN0hHMlR1UU5LVGpWTkFMNHhYMGp0bzdCUXN3a2ROUV9vMzNzbklESVBsaW9DMi1lYUlGOU1zTm1JbHFTNUxGellKWTVqSFhFMUZvUnIxeTNPSFBQTXBUR3FPRXozNXpwTXRIX1ptZm01LVFhaVhldFY5Zk16cVE?oc=5",
+      "source_publisher": "البنك المركزي المصري",
+      "published_at": "2024-03-10T18:48:53+00:00",
+      "published_date": "2024-03-10",
+      "categories": [
+        "Digital Banking & Payments"
+      ],
+      "matched_keywords": [
+        "payments technology"
+      ],
+      "summary": "",
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "a0d2479adf18bd40",
@@ -3697,7 +3737,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f3e54b8c784c54e1",
@@ -3718,7 +3758,7 @@
         "payment rails"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "946f192e3a6482a9",
@@ -3738,7 +3778,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "f0bf94ef08055cae",
@@ -3758,7 +3798,7 @@
         "operational resilience"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "e657b01d92f2ea31",
@@ -3778,7 +3818,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "6703c4fb798b369c",
@@ -3798,7 +3838,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "9ccf25c49d435c0f",
@@ -3838,7 +3878,7 @@
         "FinTech"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "09c22a63d3fabda0",
@@ -3858,7 +3898,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "7b7250b5e5a11afc",
@@ -3878,7 +3918,7 @@
         "artificial intelligence"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "b690ccf77a78b322",
@@ -3898,7 +3938,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "080c4ca94f969178",
@@ -3919,7 +3959,7 @@
         "information security"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T09:27:53+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "1c9f2264051706f6",
@@ -3939,7 +3979,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "311b2b3d8e32a062",
@@ -3960,7 +4000,7 @@
         "CBDC/DLT/VASP"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "628c5a875400fcdb",
@@ -3980,7 +4020,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "1917724c75f77f26",
@@ -4000,7 +4040,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "329a24e863c82bc0",
@@ -4020,7 +4060,7 @@
         "API/eKYC/biometrics"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "9b09fdfefd0eccbe",
@@ -4040,7 +4080,7 @@
         "payments technology"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "0a91bdcc3a384da5",
@@ -4060,7 +4100,7 @@
         "regulatory sandbox"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "d11bf046e960faa6",
@@ -4080,7 +4120,7 @@
         "virtual assets/tokenization"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "2e2d577d631934b9",
@@ -4101,7 +4141,7 @@
         "operational resilience"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "835e633a48f77a17",
@@ -4121,7 +4161,7 @@
         "cloud"
       ],
       "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
+      "fetched_at": "2027-01-01T09:48:09+00:00"
     },
     {
       "id": "3916389685a02e70",
@@ -4142,46 +4182,6 @@
       ],
       "summary": "",
       "fetched_at": "2026-12-31T09:27:53+00:00"
-    },
-    {
-      "id": "2544f76f25f8fbe0",
-      "source_id": "cbb",
-      "regulator": "CBB",
-      "authority": "Central Bank of Bahrain",
-      "jurisdiction": "Bahrain",
-      "title": "Point of Sale (POS) and Payment Systems Statistics infographic for July 2023",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFlPSjhUV2ZycDlXcjRrdlZIWWdTVjQ5YWFSMDUycXJmcHJSSm5ROGZ0el8tR0l3NzZUNGNDeTJIY3hGUzh3azBtcmJFUDdyUTZyYWt5ZGNpX0NuSHhQRmVseTlXM1RVQk93SGQ4VGJCbHRDVnBiZjFCalRxaFdpUEVqenJGUFJkeWRuNDQ5NzZnd2xvMFhVaVhwVllFQ0xBWWgzNlZMQUpVQ2psUkp5LQ?oc=5",
-      "source_publisher": "Central Bank of Bahrain",
-      "published_at": "2023-08-09T07:00:00+00:00",
-      "published_date": "2023-08-09",
-      "categories": [
-        "Digital Banking & Payments"
-      ],
-      "matched_keywords": [
-        "payments technology"
-      ],
-      "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
-    },
-    {
-      "id": "b19502b09a8a0daf",
-      "source_id": "cbuae",
-      "regulator": "CBUAE",
-      "authority": "Central Bank of the UAE",
-      "jurisdiction": "UAE",
-      "title": "Retail Payment Services and Card Schemes Regulation",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa09WVW9ZaDdEeXoxRFY4c3laeXkwd3QtTXA2bDhqUzRQVmZMa3h2S0RvZWt3QlRhRlFLWTEzMEoyRGpfOTEyY1VCTnloMFJIenZJaEFMT0I3dXV1QThfOTFJaTJ2NkRGZnYxT1VXd1VWMnRweGJORXRHbm9QSmlKR1ZMZXRNZnljMFNscWZzZVhvRS1RZm9YRGxyYw?oc=5",
-      "source_publisher": "Rulebook CBUAE",
-      "published_at": "2023-07-10T19:47:45+00:00",
-      "published_date": "2023-07-10",
-      "categories": [
-        "Digital Banking & Payments"
-      ],
-      "matched_keywords": [
-        "payments technology"
-      ],
-      "summary": "",
-      "fetched_at": "2026-12-31T20:55:38+00:00"
     }
   ]
 }
