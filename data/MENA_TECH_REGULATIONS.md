@@ -1,6 +1,6 @@
 # 🏦 MENA Banking IT, AI & Technology Regulations Archive
 
-> 🕒 **Last synced:** `2027-01-01 09:48 UTC` (`2027-01-01 13:48 Asia/Dubai`) &nbsp;•&nbsp; 📡 **Active feeds:** `10/10` &nbsp;•&nbsp; 📚 **Tracked items:** `200` (capped at 200 newest)
+> 🕒 **Last synced:** `2027-01-01 21:19 UTC` (`2027-01-02 01:19 Asia/Dubai`) &nbsp;•&nbsp; 📡 **Active feeds:** `10/10` &nbsp;•&nbsp; 📚 **Tracked items:** `200` (capped at 200 newest)
 
 Automated archive of IT, AI, cybersecurity, cloud, open banking, digital payments, and FinTech regulatory developments from MENA central banks and financial regulators. Built using the same automated regulatory-intelligence approach as [CIRA](https://github.com/mabualzait/CIRA).
 
@@ -215,13 +215,13 @@ Automated archive of IT, AI, cybersecurity, cloud, open banking, digital payment
 | :--- | :--- | :--- | :--- | :--- | :---: | ---: | ---: | ---: |
 | **DFSA** | Dubai Financial Services Authority | UAE (DIFC) | Official RSS | [Portal](https://www.dfsa.ae/news) | ✅ OK (fallback) | 120 | 51 | 25 |
 | **CBUAE** | Central Bank of the UAE | UAE | Google News RSS | [Portal](https://www.centralbank.ae/en/news-and-publications/news-and-insights/) | ✅ OK | 100 | 25 | 20 |
-| **SAMA** | Saudi Central Bank | Saudi Arabia | Google News RSS | [Portal](https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx) | ✅ OK | 100 | 34 | 24 |
+| **SAMA** | Saudi Central Bank | Saudi Arabia | Google News RSS | [Portal](https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx) | ✅ OK | 100 | 35 | 24 |
 | **ADGM FSRA** | ADGM Financial Services Regulatory Authority | UAE (ADGM) | Google News RSS | [Portal](https://www.adgm.com/media/announcements) | ✅ OK | 99 | 39 | 24 |
 | **CBB** | Central Bank of Bahrain | Bahrain | Google News RSS | [Portal](https://www.cbb.gov.bh/media-center/) | ✅ OK | 100 | 56 | 11 |
 | **QCB** | Qatar Central Bank | Qatar | Google News RSS | [Portal](https://www.qcb.gov.qa/) | ✅ OK | 100 | 37 | 36 |
 | **CBK** | Central Bank of Kuwait | Kuwait | Google News RSS | [Portal](https://www.cbk.gov.kw/) | ✅ OK | 100 | 16 | 7 |
 | **CBO** | Central Bank of Oman | Oman | Google News RSS | [Portal](https://cbo.gov.om/) | ✅ OK (fallback) | 101 | 5 | 5 |
-| **CBJ** | Central Bank of Jordan | Jordan | Google News RSS | [Portal](https://www.cbj.gov.jo/) | ✅ OK | 100 | 37 | 40 |
+| **CBJ** | Central Bank of Jordan | Jordan | Google News RSS | [Portal](https://www.cbj.gov.jo/) | ✅ OK | 100 | 41 | 40 |
 | **CBE** | Central Bank of Egypt | Egypt | Google News RSS | [Portal](https://www.cbe.org.eg/) | ✅ OK | 100 | 9 | 8 |
 
 ## 🔍 Filtering & Classification Methodology
