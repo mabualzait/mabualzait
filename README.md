@@ -105,7 +105,10 @@ flowchart LR
 
 #### 🚀 Future Forem Articles
 <!-- FUTURE-POST-LIST:START -->
-_No recent Future Forem articles found — check back soon!_
+- 🚀 **[Google Play Compliance Made Simple: Fast APK Validation for Android Devs](https://dev.to/mabualzait/google-play-compliance-made-simple-fast-apk-validation-for-android-devs-1gjo)** &nbsp;·&nbsp; <sub>`Dec 31, 2026`</sub>
+- 🚀 **[Newark Data Science Boys Analyze & Win Boys Varsity Basketball @ West Side](https://dev.to/mabualzait/newark-data-science-boys-analyze-win-boys-varsity-basketball-west-side-2ij4)** &nbsp;·&nbsp; <sub>`Dec 31, 2026`</sub>
+- 🚀 **[Code Sparks: Injecting AI into Your Applications](https://dev.to/mabualzait/code-sparks-injecting-ai-into-your-applications-5c2a)** &nbsp;·&nbsp; <sub>`Dec 20, 2026`</sub>
+- 🚀 **[Cracking Google Play: Ensure Compliance for Your Android App](https://dev.to/mabualzait/cracking-google-play-ensure-compliance-for-your-android-app-2pd9)** &nbsp;·&nbsp; <sub>`Dec 17, 2026`</sub>
 <!-- FUTURE-POST-LIST:END -->
 
 <br>
