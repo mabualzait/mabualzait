@@ -217,7 +217,7 @@ This paper introduces an automated, high-accuracy diagnostic framework for detec
 Live regulatory intelligence tracking IT, AI, cybersecurity, cloud, open banking, digital payments, and FinTech developments across MENA central banks and financial regulators — **DFSA (UAE-DIFC)**, **CBUAE (UAE)**, **SAMA (Saudi Arabia)**, **ADGM FSRA (UAE-ADGM)**, **CBB (Bahrain)**, **QCB (Qatar)**, **CBK (Kuwait)**, **CBO (Oman)**, **CBJ (Jordan)**, and **CBE (Egypt)**. Automatically synced twice daily via GitHub Actions and strictly filtered from general monetary, treasury, and administrative notices, powered by the same automated monitoring architecture developed for [CIRA](https://github.com/mabualzait/CIRA).
 
 <!-- MENA_TECH_REGULATIONS:START -->
-> 🕒 **Last synced:** `2027-01-01 21:19 UTC` (`2027-01-02 01:19 Asia/Dubai`) &nbsp;•&nbsp; 📡 **Active feeds:** `10/10` &nbsp;•&nbsp; 📚 **Tracked items:** `200`
+> 🕒 **Last synced:** `2027-01-02 09:10 UTC` (`2027-01-02 13:10 Asia/Dubai`) &nbsp;•&nbsp; 📡 **Active feeds:** `10/10` &nbsp;•&nbsp; 📚 **Tracked items:** `200`
 
 | Date | Regulator | Jurisdiction | Category | Announcement |
 | :--- | :--- | :--- | :--- | :--- |
